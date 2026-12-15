@@ -26,5 +26,26 @@
     "genetiivi": "Askolan",
     "lahde": "https://askola.oncloudos.com/",
     "tila": "mukana"
+  },
+  {
+    "slug": "orimattila",
+    "nimi": "Orimattila",
+    "genetiivi": "Orimattilan",
+    "lahde": "https://orimattilad10.oncloudos.com/",
+    "tila": "mukana"
+  },
+  {
+    "slug": "tuusula",
+    "nimi": "Tuusula",
+    "genetiivi": "Tuusulan",
+    "lahde": "https://tuusula.oncloudos.com/",
+    "tila": "mukana"
+  },
+  {
+    "slug": "porvoo",
+    "nimi": "Porvoo",
+    "genetiivi": "Porvoon",
+    "lahde": "https://porvoofi.oncloudos.com/",
+    "tila": "mukana"
   }
 ]

@@ -105,6 +105,11 @@ def laskuri():
             'async src="//gc.zgo.at/count.js"></script>')
 
 
+def luettelo(sanat):
+    """[a, b, c] -> "a, b ja c"."""
+    return sanat[0] if len(sanat) == 1 else ", ".join(sanat[:-1]) + " ja " + sanat[-1]
+
+
 def lue_tulossa(slug):
     f = ROOT / "content" / slug / "tulossa.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
@@ -246,7 +251,7 @@ def main():
   <nav class="kuntalista">{''.join(f'<a class="kuntanappi" href="{k["slug"]}/tulossa.html">{esc(k["nimi"])}</a>' for k in KUNNAT)}</nav>
 </section>"""
     (OUT / "index.html").write_text(sivu(f"{SITE_NAME} – {TAGLINE}", etusivu, "", aktiivinen="",
-         kuvaus="Mäntsälän, Nurmijärven, Sipoon ja Askolan kuntien päätökset selkokielellä: mitä päätettiin ja mitä se tarkoittaa asukkaalle.",
+         kuvaus=f"{luettelo([k['genetiivi'] for k in KUNNAT])} kuntien päätökset selkokielellä: mitä päätettiin ja mitä se tarkoittaa asukkaalle.",
          jsonld={"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME,
                  "url": BASE_URL + "/", "inLanguage": "fi", "description": TAGLINE}), encoding="utf-8")
 
@@ -336,7 +341,7 @@ def main():
 <h2>Kävijämäärät</h2>
 <p>Sivusto laskee kävijämääriä Cloudflare Web Analytics -palvelulla. Se ei käytä evästeitä eikä tunnista yksittäisiä kävijöitä. Tilastoista näkyy vain, montako kertaa sivuja on avattu ja mistä kävijät ovat tulleet.</p>
 """ + f"""<h2>Ylläpito</h2>
-<p>Suomeksi sanottuna on yksityishenkilön ylläpitämä palvelu. Se ei ole Mäntsälän, Nurmijärven, Sipoon tai Askolan kunnan virallinen palvelu. Julkaisija ja vastaava toimittaja: {JULKAISIJA}.</p>"""
+<p>Suomeksi sanottuna on yksityishenkilön ylläpitämä palvelu. Se ei ole minkään kunnan virallinen palvelu. Julkaisija ja vastaava toimittaja: {JULKAISIJA}.</p>"""
     paatos = (ROOT / "sivut" / "paatoksenteko.html").read_text(encoding="utf-8")
     (OUT / "paatoksenteko.html").write_text(
         sivu(f"Miten kunnassa päätetään? – {SITE_NAME}", paatos, "",

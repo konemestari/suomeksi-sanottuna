@@ -24,7 +24,7 @@ Rakenna ennen committia: `python3 build.py`
 
 ## Aineiston haku
 
-Kaikki neljä kuntaa käyttävät Dynasty-julkaisua (`<kunta>.oncloudos.com`):
+Kaikki mukana olevat kunnat (`kunnat.json`) käyttävät Dynasty-julkaisua (`<kunta>.oncloudos.com`):
 
 - Uusimmat kokousasiat RSS:nä: `/cgi/DREQUEST.PHP?page=rss/meetingitems&show=50`
 - Kokouslista (esityslista vai pöytäkirja): `/cgi/DREQUEST.PHP?page=meeting_frames`
