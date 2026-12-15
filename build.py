@@ -163,8 +163,7 @@ def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi=
 {sisalto}
 </main>
 <footer>
-  <p>Tekstit on laadittu tekoälyn avulla kuntien julkisista pöytäkirjoista. Jokaisessa jutussa on linkki alkuperäiseen asiakirjaan – se on aina ratkaiseva.</p>
-  <p>Ei kuntien virallinen palvelu. Julkaisija ja vastaava toimittaja: {JULKAISIJA}.</p>
+  <p>Tekstit perustuvat kuntien julkisiin pöytäkirjoihin, ja jokaisessa jutussa on linkki alkuperäiseen asiakirjaan. Sivusto ei ole kuntien virallinen palvelu.</p>
   <p><a href="{juuri}paatoksenteko.html">Miten kunnassa päätetään?</a> · <a href="{juuri}tietoa.html">Tietoa sivustosta</a></p>
 </footer>
 <script src="{juuri}sivu.js"></script>{laskuri()}
@@ -318,15 +317,12 @@ def main():
                 encoding="utf-8")
 
     # Tietoa-sivu
-    tietoa = f"""<h1>Tietoa sivustosta</h1>
-<h2>Julkaisija</h2>
-<p>Julkaisija ja vastaava toimittaja: <strong>{JULKAISIJA}</strong>, Mäntsälä.</p>
-<p>Suomeksi sanottuna on yksityishenkilön ylläpitämä palvelu. Se ei ole Mäntsälän, Nurmijärven, Sipoon tai Askolan kunnan virallinen palvelu, eikä kunnat ole osallistuneet sen tekemiseen.</p>""" + """
+    tietoa = """<h1>Tietoa sivustosta</h1>
 <p>Suomeksi sanottuna kertoo kuntien päätöksistä tavallisella kielellä. Sivu on tehty asukkaalle: jutuiksi valitaan päätökset, jotka vaikuttavat asukkaiden arkeen, ja jokainen juttu kertoo ensin, mitä päätös tarkoittaa sinulle.</p>
 <h2>Mistä tieto tulee?</h2>
 <p>Kaikki perustuu kuntien omiin, julkisiin pöytäkirjoihin ja viranhaltijapäätöksiin. Jokaisessa jutussa on linkki alkuperäiseen asiakirjaan.</p>
 <h2>Miten tekstit tehdään?</h2>
-<p>Tekoäly kirjoittaa tekstit, ja erillinen tekoälytarkistaja vertaa jokaisen luvun, päivämäärän, nimen ja väitteen alkuperäiseen asiakirjaan ennen julkaisua. Juttua ei julkaista, jos tarkistuksessa jää epäselvyyksiä. Tekoäly voi silti erehtyä, ja myös pöytäkirjoissa on joskus virheitä. Alkuperäinen asiakirja on aina ratkaiseva.</p>
+<p>Tekoäly kirjoittaa tekstit, ja erillinen tekoälytarkistaja vertaa jokaisen luvun, päivämäärän, nimen ja väitteen alkuperäiseen asiakirjaan ennen julkaisua. Juttua ei julkaista, jos tarkistuksessa jää epäselvyyksiä. Tekoäly voi silti erehtyä, ja myös pöytäkirjoissa on joskus virheitä. Virallinen tieto on aina alkuperäisessä asiakirjassa.</p>
 <h2>Korjaukset ja oikaisut</h2>
 <p>Virheet korjataan heti, kun ne huomataan, ja korjaus merkitään näkyvästi juttuun. Jos huomaat virheen, käytä jutun alla olevaa lomaketta tai alla olevaa palautelomaketta. Kerro, mikä kohta on väärin. Oikaisupyynnöt käsitellään sananvapauslain mukaisesti.</p>
 <h2>Puolueettomuus</h2>
@@ -334,11 +330,13 @@ def main():
 <h2>Mitä sivulla ei ole?</h2>
 <p>Toistaiseksi mukana ovat vain kuntien omat päätökset. Hyvinvointialueen, kuntayhtymien ja kunnan yhtiöiden päätöksiä ei vielä käsitellä.</p>
 <h2 id="tietosuoja">Tietosuoja</h2>
-<p>Kun lähetät palautetta, viesti, valitsemasi aihe, sivu, jolta lähetit sen, ja antamasi yhteystieto tallennetaan yksityiseen arkistoon. Tietoja käytetään vain palautteen käsittelyyn, virheiden korjaamiseen ja tarvittaessa sinulle vastaamiseen. Yhteystieto on vapaaehtoinen. Tietoja ei luovuteta eteenpäin. Palaute käsitellään osin tekoälyn avulla. Rekisterinpitäjä on julkaisija. Voit pyytää omien tietojesi poistamista palautelomakkeella.</p>
+<p>Kun lähetät palautetta, viesti, valitsemasi aihe, sivu, jolta lähetit sen, ja antamasi yhteystieto tallennetaan yksityiseen arkistoon. Tietoja käytetään vain palautteen käsittelyyn, virheiden korjaamiseen ja tarvittaessa sinulle vastaamiseen. Yhteystieto on vapaaehtoinen. Tietoja ei luovuteta eteenpäin. Palaute käsitellään osin tekoälyn avulla. Rekisterinpitäjä on sivuston julkaisija (ks. Ylläpito). Voit pyytää omien tietojesi poistamista palautelomakkeella.</p>
 <h2>Muistaako sivu minut?</h2>
-<p>Sivu muistaa vain viimeksi katsomasi kunnan, jotta näet sen uutiset ensin. Tieto on tallessa vain omassa selaimessasi, eikä sitä lähetetä minnekään. Sivulla ei ole mainoksia.</p>""" + ("""
+<p>Sivu muistaa vain viimeksi katsomasi kunnan, jotta näet sen uutiset ensin. Tieto on tallessa vain omassa selaimessasi, eikä sitä lähetetä minnekään. Sivulla ei ole mainoksia.</p>
 <h2>Kävijämäärät</h2>
-<p>Sivu laskee kävijämääriä GoatCounter-palvelulla. Se ei käytä evästeitä eikä tallenna tietoja, joista sinut voisi tunnistaa. Näemme vain, montako kertaa sivuja on avattu ja mistä kävijät ovat tulleet, esimerkiksi Facebookista.</p>""" if GOATCOUNTER else "")
+<p>Sivusto laskee kävijämääriä Cloudflare Web Analytics -palvelulla. Se ei käytä evästeitä eikä tunnista yksittäisiä kävijöitä. Tilastoista näkyy vain, montako kertaa sivuja on avattu ja mistä kävijät ovat tulleet.</p>
+""" + f"""<h2>Ylläpito</h2>
+<p>Suomeksi sanottuna on yksityishenkilön ylläpitämä palvelu. Se ei ole Mäntsälän, Nurmijärven, Sipoon tai Askolan kunnan virallinen palvelu. Julkaisija ja vastaava toimittaja: {JULKAISIJA}.</p>"""
     paatos = (ROOT / "sivut" / "paatoksenteko.html").read_text(encoding="utf-8")
     (OUT / "paatoksenteko.html").write_text(
         sivu(f"Miten kunnassa päätetään? – {SITE_NAME}", paatos, "",
