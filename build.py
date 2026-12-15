@@ -19,6 +19,8 @@ ROOT = Path(__file__).parent
 OUT = ROOT / "docs"
 SITE_NAME = "Suomeksi sanottuna"
 TAGLINE = "Kuntasi päätökset selkokielellä"
+# Julkaisija ja vastaava toimittaja (sananvapauslaki 4 §)
+JULKAISIJA = "Olavi Sorvari"
 # GoatCounter-kävijälaskurin tunnus (esim. "suomeksisanottuna"). Tyhjä = ei laskuria.
 GOATCOUNTER = ""
 # Sivuston juuriosoite. Vaihdetaan omaan verkkotunnukseen, kun se on hankittu.
@@ -129,6 +131,7 @@ def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi=
 </main>
 <footer>
   <p>Tekstit on laadittu tekoälyn avulla kuntien julkisista pöytäkirjoista. Jokaisessa jutussa on linkki alkuperäiseen asiakirjaan – se on aina ratkaiseva.</p>
+  <p>Ei kuntien virallinen palvelu. Julkaisija ja vastaava toimittaja: {JULKAISIJA}.</p>
   <p><a href="{juuri}paatoksenteko.html">Miten kunnassa päätetään?</a> · <a href="{juuri}tietoa.html">Tietoa sivustosta</a></p>
 </footer>
 <script src="{juuri}sivu.js"></script>{laskuri()}
@@ -265,7 +268,10 @@ def main():
                 encoding="utf-8")
 
     # Tietoa-sivu
-    tietoa = """<h1>Tietoa sivustosta</h1>
+    tietoa = f"""<h1>Tietoa sivustosta</h1>
+<h2>Julkaisija</h2>
+<p>Julkaisija ja vastaava toimittaja: <strong>{JULKAISIJA}</strong>, Mäntsälä.</p>
+<p>Suomeksi sanottuna on yksityishenkilön ylläpitämä palvelu. Se ei ole Mäntsälän, Nurmijärven, Sipoon tai Askolan kunnan virallinen palvelu, eikä kunnat ole osallistuneet sen tekemiseen.</p>""" + """
 <p>Suomeksi sanottuna kertoo kuntien päätöksistä tavallisella kielellä. Sivu on tehty asukkaalle: jutuiksi valitaan päätökset, jotka vaikuttavat asukkaiden arkeen, ja jokainen juttu kertoo ensin, mitä päätös tarkoittaa sinulle.</p>
 <h2>Mistä tieto tulee?</h2>
 <p>Kaikki perustuu kuntien omiin, julkisiin pöytäkirjoihin ja viranhaltijapäätöksiin. Jokaisessa jutussa on linkki alkuperäiseen asiakirjaan.</p>

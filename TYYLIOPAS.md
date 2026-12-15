@@ -36,6 +36,7 @@ Asukas on keskiössä. Palvelu tehdään asukkaalle, ei kunnalle, puolueille tai
 - **Aloitteet:** kerrotaan aloitteen jättänyt valtuustoryhmä tai nimetyt valtuutetut sellaisina kuin asiakirja ne kertoo. Allekirjoittajia ei arvata käsialasta, eikä ”ym.”-lyhennettä käytetä.
 - **Äänestykset:** jos pöytäkirjassa on nimenhuutoäänestys, kerrotaan tulos (esim. 20–3) ja **puolueittain**, miten kukin puolue äänesti. Jos puolueen valtuutetut äänestivät eri tavoin, se kerrotaan (esim. ”Kokoomuksen valtuutetuista neljä äänesti esityksen puolesta ja yksi vastaan”). Puoluetieto otetaan kunnan virallisesta vaalitulos- tai jäsenluettelosta. Jos jonkun puoluetta ei saada varmistettua, puoluekooste jätetään pois ja kerrotaan vain tulos.
 - Kaikkia puolueita kohdellaan samoin. Kenenkään kantaa ei arvioida.
+- Yksittäisten luottamushenkilöiden äänestyksiä ei koota henkilökohtaisiksi äänestyshistorioiksi, profiileiksi tai haettaviksi tietokannoiksi. Äänestykset kerrotaan aina jutun asian yhteydessä.
 
 ## 6. Mitä ei tehdä
 
