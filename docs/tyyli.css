@@ -80,3 +80,8 @@ h1 { font-size: 1.55rem; line-height: 1.25; margin: 22px 0 8px; }
 footer { border-top: 1px solid var(--raja); margin-top: 40px; padding-top: 12px; padding-bottom: 40px; font-size: .85rem; color: var(--toissijainen); }
 .ylapalkki .kuntalista { margin: 10px 0 0; gap: 6px; }
 .ylapalkki .kuntanappi { white-space: nowrap; font-size: .88rem; padding: 5px 12px; }
+/* Koko rivi avaa jutun, ei vain otsikko */
+.rivi { position: relative; }
+.rivi h2 a::after { content: ""; position: absolute; inset: 0; }
+.rivi:active { background: var(--korostus-tausta); }
+.selitys { border-left: 3px solid var(--korostus); padding-left: 12px; }

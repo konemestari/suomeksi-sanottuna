@@ -99,7 +99,7 @@ def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi=
 </main>
 <footer>
   <p>Tekstit on laadittu tekoälyn avulla kuntien julkisista pöytäkirjoista. Jokaisessa jutussa on linkki alkuperäiseen asiakirjaan – se on aina ratkaiseva.</p>
-  <p><a href="{juuri}tietoa.html">Tietoa sivustosta</a></p>
+  <p><a href="{juuri}paatoksenteko.html">Miten kunnassa päätetään?</a> · <a href="{juuri}tietoa.html">Tietoa sivustosta</a></p>
 </footer>
 <script src="{juuri}sivu.js"></script>
 </body>
@@ -157,7 +157,7 @@ def main():
     # Etusivu
     etusivu = f"""<section class="alku">
   <h1>Mitä kunnassasi päätettiin?</h1>
-  <p>Kuntien päätökset ovat julkisia, mutta pöytäkirjoja on vaikea lukea. Täällä ne kerrotaan suomeksi sanottuna – ja ensin se, mitä päätös tarkoittaa sinulle.</p>
+  <p>Kuntien päätökset ovat julkisia, mutta pöytäkirjoja on vaikea lukea. Täällä ne kerrotaan suomeksi sanottuna – ja aina myös se, mitä päätös tarkoittaa sinulle. <a href="paatoksenteko.html">Miten kunnassa päätetään?</a></p>
   <p class="oma-kunta" hidden>Näytetään kuntasi <strong></strong> uutiset. <button class="linkkinappi" data-unohda>Näytä kaikki kunnat</button></p>
 </section>
 <section>
@@ -196,8 +196,8 @@ def main():
   <p class="meta"><a class="kunta" href="index.html">{esc(k['nimi'])}</a> · {esc(n['toimielin'])} {esc(n['pykala'])} · {pvm_teksti(n['pvm'])}</p>
   <h1>{esc(n['otsikko'])}</h1>
   <p class="ingressi">{inline(n['ingressi'])}</p>
-  <aside class="merkitys"><h2>Mitä tämä tarkoittaa sinulle?</h2><p>{inline(n['merkitys'])}</p></aside>
   {kappaleet(n['teksti'])}
+  <aside class="merkitys"><h2>Mitä tämä tarkoittaa sinulle?</h2><p>{inline(n['merkitys'])}</p></aside>
   <p class="aihemerkit">{aihelinkit}</p>
   <div class="toiminnot">
     <a class="nappi" href="{esc(n['lahteet'][0]['url'])}">Alkuperäinen pöytäkirja</a>
@@ -222,6 +222,11 @@ def main():
 <p>Toistaiseksi mukana ovat vain kuntien omat päätökset. Hyvinvointialueen, kuntayhtymien ja kunnan yhtiöiden päätöksiä ei vielä käsitellä.</p>
 <h2>Muistaako sivu minut?</h2>
 <p>Sivu muistaa vain viimeksi katsomasi kunnan, jotta näet sen uutiset ensin. Tieto on tallessa vain omassa selaimessasi, eikä sitä lähetetä minnekään. Sivulla ei ole seurantaa eikä mainoksia.</p>"""
+    paatos = (ROOT / "sivut" / "paatoksenteko.html").read_text(encoding="utf-8")
+    (OUT / "paatoksenteko.html").write_text(
+        sivu(f"Miten kunnassa päätetään? – {SITE_NAME}", paatos, "",
+             "Kuka kunnassa päättää mistäkin, ja miten asukas voi vaikuttaa.",
+             f"{BASE_URL}/paatoksenteko.html"), encoding="utf-8")
     (OUT / "tietoa.html").write_text(sivu(f"Tietoa – {SITE_NAME}", tietoa, ""), encoding="utf-8")
 
     print(f"Valmis: {len(nostot)} juttua, {sum(1 for k in kunnat_lista if k['tila'] == 'mukana')} kuntaa -> {OUT}")
