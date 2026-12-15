@@ -15,15 +15,17 @@
 
   function paivita() {
     var rivit = document.querySelectorAll(".lista .rivi");
+    var juttuja = 0;
     var nakyvia = 0;
     rivit.forEach(function (r) {
       var ok = (!valittuKunta || r.dataset.kunta === valittuKunta) &&
                (!valittuAihe || (" " + r.dataset.aiheet + " ").indexOf(" " + valittuAihe + " ") >= 0);
       r.hidden = !ok;
+      if (ok && !r.classList.contains("tulossa-rivi")) juttuja++;
       if (ok) nakyvia++;
     });
     var tyhja = document.querySelector(".tyhja");
-    if (tyhja) tyhja.hidden = nakyvia > 0 || rivit.length === 0;
+    if (tyhja) tyhja.hidden = juttuja > 0;
   }
 
   // "Kaikki kunnat" unohtaa muistetun kunnan.
@@ -54,6 +56,19 @@
       paivita();
     });
   });
+
+  // Tulossa-osion tila päivämäärän mukaan. Yli 3 viikkoa vanhat piilotetaan.
+  var tanaan = new Date(); tanaan.setHours(0, 0, 0, 0);
+  document.querySelectorAll(".tulossa-rivi").forEach(function (r) {
+    var p = r.dataset.pvm.split("-"), d = new Date(+p[0], +p[1] - 1, +p[2]);
+    var pv = Math.round((d - tanaan) / 86400000), tila = r.querySelector(".tila");
+    var teksti = d.getDate() + "." + (d.getMonth() + 1) + ".";
+    if (pv > 0) tila.textContent = "Kokous " + teksti;
+    else if (pv === 0) tila.textContent = "Kokous tänään";
+    else tila.textContent = "Käsitelty " + teksti + " – pöytäkirjaa odotetaan";
+    if (pv < -21) r.remove();
+  });
+  document.querySelectorAll(".tulossa").forEach(function (s) { if (!s.querySelector(".rivi")) s.remove(); });
 
   paivita();
 

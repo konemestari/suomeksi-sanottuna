@@ -32,3 +32,13 @@ Kaikki neljä kuntaa käyttävät Dynasty-julkaisua (`<kunta>.oncloudos.com`):
 - `python3 tools/hae_pykala.py <host> <id>` tulostaa pykälän tekstin
 
 Juttuja tehdään vain pöytäkirjoista eli jo tehdyistä päätöksistä, ei esityslistoista.
+
+## Tulossa päätettäväksi
+
+`content/<kunta>/tulossa.json` – esityslistojen asukkaalle tärkeät asiat. Sivu näyttää tilan päivämäärän mukaan ja piilottaa yli kolme viikkoa vanhat. Kun pöytäkirja julkaistaan, asia poistetaan listalta ja siitä kirjoitetaan juttu.
+
+## Ennen julkista julkaisua
+
+- Palautekanava jokaiseen juttuun ("Huomasitko virheen?")
+- Oma verkkotunnus (päivitä `BASE_URL`)
+- Kävijälaskuri: aseta `GOATCOUNTER`-tunnus `build.py`:ssä

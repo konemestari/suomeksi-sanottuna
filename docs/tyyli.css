@@ -85,3 +85,9 @@ footer { border-top: 1px solid var(--raja); margin-top: 40px; padding-top: 12px;
 .rivi h2 a::after { content: ""; position: absolute; inset: 0; }
 .rivi:active { background: var(--korostus-tausta); }
 .selitys { border-left: 3px solid var(--korostus); padding-left: 12px; }
+.tulossa { margin-top: 30px; }
+.tulossa .huomio { font-size: .88rem; color: var(--toissijainen); background: var(--korostus-tausta); border-radius: 8px; padding: 8px 12px; }
+.tulossa-rivi h3 { font-size: 1.02rem; line-height: 1.35; margin: 2px 0 4px; }
+.tulossa-rivi h3 a { color: var(--teksti); text-decoration: none; }
+.tulossa-rivi h3 a::after { content: ""; position: absolute; inset: 0; }
+.tulossa-rivi .tila { font-weight: 600; }

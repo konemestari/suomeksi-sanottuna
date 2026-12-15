@@ -19,6 +19,8 @@ ROOT = Path(__file__).parent
 OUT = ROOT / "docs"
 SITE_NAME = "Suomeksi sanottuna"
 TAGLINE = "Kuntasi päätökset selkokielellä"
+# GoatCounter-kävijälaskurin tunnus (esim. "suomeksisanottuna"). Tyhjä = ei laskuria.
+GOATCOUNTER = ""
 # Sivuston juuriosoite. Vaihdetaan omaan verkkotunnukseen, kun se on hankittu.
 BASE_URL = "https://konemestari.github.io/suomeksi-sanottuna"
 
@@ -72,6 +74,36 @@ def kuntapalkki(juuri, aktiivinen):
     return f'<nav class="kuntalista" aria-label="Valitse kunta">{"".join(napit)}</nav>'
 
 
+def laskuri():
+    if not GOATCOUNTER:
+        return ""
+    return (f'\n<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" '
+            'async src="//gc.zgo.at/count.js"></script>')
+
+
+def lue_tulossa(slug):
+    f = ROOT / "content" / slug / "tulossa.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+
+
+def tulossa_osio(asiat, kunnat, nayta_kunta):
+    if not asiat:
+        return ""
+    rivit = []
+    for t in sorted(asiat, key=lambda t: t["pvm"]):
+        kunta = f'<span class="kunta">{esc(kunnat[t["kunta"]]["nimi"])}</span> · ' if nayta_kunta else ""
+        rivit.append(f"""<article class="rivi tulossa-rivi" data-kunta="{t['kunta']}" data-aiheet="{' '.join(t.get('aiheet', []))}" data-pvm="{t['pvm']}">
+  <p class="meta">{kunta}{esc(t['toimielin'])} · <span class="tila">{pvm_lyhyt(t['pvm'])}</span></p>
+  <h3><a href="{esc(t['url'])}">{esc(t['otsikko'])}</a></h3>
+  <p>{inline(t['kuvaus'])}</p>
+</article>""")
+    return f"""<section class="tulossa">
+  <h2 class="osio">Tulossa päätettäväksi</h2>
+  <p class="huomio">Nämä ovat esityslistan ehdotuksia. Päätös voi vielä muuttua kokouksessa. Kun päätös on tehty, siitä kirjoitetaan juttu.</p>
+  <div class="lista">{''.join(rivit)}</div>
+</section>"""
+
+
 def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi="website", aktiivinen=None):
     return f"""<!DOCTYPE html>
 <html lang="fi">
@@ -101,7 +133,7 @@ def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi=
   <p>Tekstit on laadittu tekoälyn avulla kuntien julkisista pöytäkirjoista. Jokaisessa jutussa on linkki alkuperäiseen asiakirjaan – se on aina ratkaiseva.</p>
   <p><a href="{juuri}paatoksenteko.html">Miten kunnassa päätetään?</a> · <a href="{juuri}tietoa.html">Tietoa sivustosta</a></p>
 </footer>
-<script src="{juuri}sivu.js"></script>
+<script src="{juuri}sivu.js"></script>{laskuri()}
 </body>
 </html>
 """
@@ -132,6 +164,8 @@ def aihenapit(aiheet_lista):
 def lue_nostot():
     nostot = []
     for f in sorted((ROOT / "content").glob("*/*.json")):
+        if f.name == "tulossa.json":
+            continue
         n = json.loads(f.read_text(encoding="utf-8"))
         n["id"] = f.stem
         nostot.append(n)
@@ -154,6 +188,12 @@ def main():
         shutil.copy(ROOT / f, OUT / f)
     (OUT / ".nojekyll").write_text("")
 
+    kaikki_tulossa = []
+    for k in kunnat_lista:
+        for t in lue_tulossa(k["slug"]):
+            t["kunta"] = k["slug"]
+            kaikki_tulossa.append(t)
+
     # Etusivu
     etusivu = f"""<section class="alku">
   <h1>Mitä kunnassasi päätettiin?</h1>
@@ -165,7 +205,8 @@ def main():
   {aihenapit(aiheet_lista)}
   <div class="lista">{''.join(rivi(n, kunnat, aiheet, '') for n in nostot[:30])}</div>
   <p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>
-</section>"""
+</section>
+{tulossa_osio(kaikki_tulossa, kunnat, True)}"""
     (OUT / "index.html").write_text(sivu(f"{SITE_NAME} – {TAGLINE}", etusivu, "", aktiivinen=""), encoding="utf-8")
 
     # Kuntasivut ja juttusivut
@@ -181,7 +222,8 @@ def main():
 <p class="ingressi">{esc(k['genetiivi'])} päätökset selkokielellä. Alkuperäiset asiakirjat löytyvät {esc(k['genetiivi'])} <a href="{esc(k['lahde'])}">päätösjulkaisusta</a>.</p>
 {aihenapit(aiheet_lista)}
 <div class="lista">{''.join(rivi(n, kunnat, aiheet, '../') for n in omat)}</div>
-<p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>"""
+<p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>
+{tulossa_osio([t for t in kaikki_tulossa if t["kunta"] == k["slug"]], kunnat, False)}"""
         (kansio / "index.html").write_text(
             sivu(otsikko, kuntasivu, "../", f"{k['genetiivi']} päätökset selkokielellä",
                  f"{BASE_URL}/{k['slug']}/", aktiivinen=k["slug"]), encoding="utf-8")
@@ -221,7 +263,9 @@ def main():
 <h2>Mitä sivulla ei ole?</h2>
 <p>Toistaiseksi mukana ovat vain kuntien omat päätökset. Hyvinvointialueen, kuntayhtymien ja kunnan yhtiöiden päätöksiä ei vielä käsitellä.</p>
 <h2>Muistaako sivu minut?</h2>
-<p>Sivu muistaa vain viimeksi katsomasi kunnan, jotta näet sen uutiset ensin. Tieto on tallessa vain omassa selaimessasi, eikä sitä lähetetä minnekään. Sivulla ei ole seurantaa eikä mainoksia.</p>"""
+<p>Sivu muistaa vain viimeksi katsomasi kunnan, jotta näet sen uutiset ensin. Tieto on tallessa vain omassa selaimessasi, eikä sitä lähetetä minnekään. Sivulla ei ole mainoksia.</p>""" + ("""
+<h2>Kävijämäärät</h2>
+<p>Sivu laskee kävijämääriä GoatCounter-palvelulla. Se ei käytä evästeitä eikä tallenna tietoja, joista sinut voisi tunnistaa. Näemme vain, montako kertaa sivuja on avattu ja mistä kävijät ovat tulleet, esimerkiksi Facebookista.</p>""" if GOATCOUNTER else "")
     paatos = (ROOT / "sivut" / "paatoksenteko.html").read_text(encoding="utf-8")
     (OUT / "paatoksenteko.html").write_text(
         sivu(f"Miten kunnassa päätetään? – {SITE_NAME}", paatos, "",
