@@ -11,20 +11,20 @@
     "nimi": "Nurmijärvi",
     "genetiivi": "Nurmijärven",
     "lahde": "https://nurmijarvi10.oncloudos.com/",
-    "tila": "tulossa"
+    "tila": "mukana"
   },
   {
     "slug": "sipoo",
     "nimi": "Sipoo",
     "genetiivi": "Sipoon",
     "lahde": "https://sipoofi.oncloudos.com/",
-    "tila": "tulossa"
+    "tila": "mukana"
   },
   {
     "slug": "askola",
     "nimi": "Askola",
     "genetiivi": "Askolan",
     "lahde": "https://askola.oncloudos.com/",
-    "tila": "tulossa"
+    "tila": "mukana"
   }
 ]

@@ -1,0 +1,27 @@
+{
+  "kunta": "askola",
+  "pvm": "2026-11-11",
+  "toimielin": "Kunnanvaltuusto",
+  "pykala": "§ 40",
+  "aiheet": ["talous"],
+  "otsikko": "Askolan kunnallisvero ja kiinteistöverot pysyvät ensi vuonna ennallaan",
+  "ingressi": "Tuloveroprosentti on vuonna 2027 edelleen 9,2. Valtuustossa esitettiin myös korotusta 9,9 prosenttiin, mutta se hävisi äänestyksessä.",
+  "teksti": [
+    "Valtuusto päätti, että Askolan **tuloveroprosentti vuonna 2027 on 9,2**, sama kuin tänä vuonna. Kunta arvioi saavansa tuloveroja ensi vuonna noin 10,8 miljoonaa euroa.",
+    "Kokouksessa esitettiin vastaehdotuksena tuloveron nostamista 9,9 prosenttiin. Äänestyksessä kunnanhallituksen esitys voitti äänin **20–3**.",
+    "Myös kiinteistöveroprosentit pysyvät ennallaan:",
+    "- vakituiset asunnot 0,70 %\n- muut asuinrakennukset, kuten vapaa-ajan asunnot, 1,50 %\n- rakennukset yleensä 1,10 %\n- maapohja 1,30 %\n- rakentamaton rakennuspaikka 5,00 %\n- voimalaitokset 3,10 %\n- yleishyödylliset yhteisöt 0,00 %",
+    "Kiinteistöveroja kunta arvioi kertyvän noin 1,3 miljoonaa euroa."
+  ],
+  "merkitys": "Kunnan prosentit eivät muutu, joten tuloverosi ja kiinteistöverosi eivät nouse kunnan päätöksen takia. Maksettavaan summaan voivat silti vaikuttaa esimerkiksi tulojen muutos, valtion verotus ja kiinteistön verotusarvo.",
+  "lahteet": [
+    {
+      "nimi": "Kunnanvaltuusto 11.11.2026 § 40 (verkkosivu)",
+      "url": "https://askola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026444-9"
+    },
+    {
+      "nimi": "Kunnanvaltuusto 11.11.2026 § 40 (PDF)",
+      "url": "https://askola.oncloudos.com/kokous/2026444-9.PDF"
+    }
+  ]
+}
