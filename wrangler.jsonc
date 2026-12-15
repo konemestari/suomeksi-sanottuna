@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers -julkaisu: palvelee valmiin sivuston docs/-kansiosta.
+  "name": "suomeksi-sanottuna",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./docs",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

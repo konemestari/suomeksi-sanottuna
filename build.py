@@ -319,6 +319,10 @@ def main():
         sivu(f"Miten kunnassa päätetään? – {SITE_NAME}", paatos, "",
              "Kuka kunnassa päättää mistäkin, ja miten asukas voi vaikuttaa.",
              f"{BASE_URL}/paatoksenteko.html"), encoding="utf-8")
+    (OUT / "404.html").write_text(
+        sivu(f"Sivua ei löytynyt – {SITE_NAME}", (ROOT / "sivut" / "404.html").read_text(encoding="utf-8"),
+             BASE_URL + "/", url=f"{BASE_URL}/404.html"), encoding="utf-8")
+    SIVUKARTTA.pop()
     (OUT / "tietoa.html").write_text(sivu(f"Tietoa – {SITE_NAME}", tietoa, "", "Kuka sivua tekee, miten tekstit laaditaan ja tarkistetaan.", f"{BASE_URL}/tietoa.html"), encoding="utf-8")
 
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
