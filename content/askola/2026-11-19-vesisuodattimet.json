@@ -1,0 +1,31 @@
+{
+  "kunta": "askola",
+  "pvm": "2026-11-19",
+  "julkaistu": "2026-12-15",
+  "toimielin": "Elinympäristölautakunta",
+  "pykala": "§ 127",
+  "aiheet": [
+    "ymparisto"
+  ],
+  "otsikko": "Askolan vesilaitos asentaa vesisuodattimen vain, jos vesitutkimus löytää ongelman",
+  "ingressi": "Vesilaitos ei enää asenna vedensuodattimia pelkästä pyynnöstä. Jos tutkimus osoittaa veden olevan kunnossa, tutkimuksen maksaa kiinteistön omistaja.",
+  "teksti": [
+    "Elinympäristölautakunta hyväksyi 19.11.2026 Askolan vesihuoltolaitokselle uudet ohjeet vedensuodattimien asentamisesta ja kustannuksista kiinteistöillä.",
+    "Vesilaitos on tähän asti asentanut omalla kustannuksellaan suodattimia, kun asiakas on kertonut vedessä olevan ylimääräisiä hiukkasia. Suodattimia on asennettu pääasiassa Vahijärven vedenottamon jakelualueella, jossa veden mangaanipitoisuus oli aiemmin korkea.",
+    "Vahijärvelle on rakennettu mangaanin poistolaitteet useita vuosia sitten. Tutkimusten mukaan vesi täyttää nyt talousveden kemialliset laatutavoitteet, ja mangaania on huomattavasti alle raja-arvojen.",
+    "Uusien ohjeiden mukaan:",
+    "- suodatinta tai sen uusimista pitää hakea perustellen\n- vesilaitos tutkii kiinteistön veden arkipäivänä kello 7–15\n- jos vesi täyttää vaatimukset, omistaja maksaa tutkimuksen eikä vesilaitos asenna suodatinta kustannuksellaan\n- jos vesi ei täytä vaatimuksia tai mangaanin tai raudan määrä ylittää raja-arvot, vesilaitos maksaa tutkimuksen ja asentaa suodattimen",
+    "Suodatin asennetaan määräajaksi. Kun määräaika päättyy, vesilaitos tutkii veden uudelleen omalla kustannuksellaan ja päättää, jatketaanko suodattimen käyttöä vai poistetaanko se."
+  ],
+  "merkitys": "Jos epäilet kotisi vedessä olevan jotain vikaa ja haluat suodattimen, varaudu siihen, että joudut maksamaan vesitutkimuksen, jos vesi osoittautuu kunnolliseksi. Jos vedessä on ongelma, vesilaitos maksaa sekä tutkimuksen että suodattimen.",
+  "lahteet": [
+    {
+      "nimi": "Elinympäristölautakunta 19.11.2026 § 127 (verkkosivu)",
+      "url": "https://askola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026448-7"
+    },
+    {
+      "nimi": "Elinympäristölautakunta 19.11.2026 § 127 (PDF)",
+      "url": "https://askola.oncloudos.com/kokous/2026448-7.PDF"
+    }
+  ]
+}

@@ -3,14 +3,17 @@
   "pvm": "2025-09-22",
   "toimielin": "Kunnanhallitus",
   "pykala": "§ 195",
-  "aiheet": ["ymparisto", "talous"],
-  "otsikko": "Ympäristölupien käsittelyä halutaan nopeammaksi – kunta hyväksyi samalla ympäristökeskuksen hinnankorotuksen",
+  "aiheet": [
+    "ymparisto",
+    "talous"
+  ],
+  "otsikko": "Mäntsälä vaatii ympäristölupien käsittelyä nopeammaksi – maksu ympäristökeskukselle nousee",
   "ingressi": "Mäntsälä vaatii, että ympäristöluvan hakija saa tietää, milloin päätös on tulossa. Kunnan maksu ympäristökeskukselle nousee vuonna 2026.",
   "teksti": [
     "Mäntsälä ostaa ympäristönsuojelun ja ympäristöterveydenhuollon palvelut Keski-Uudenmaan ympäristökeskukselta, jonka isäntäkunta on Tuusula. Mäntsälän maksuosuus vuodelle 2026 on yhteensä **561 357 euroa**. Pöytäkirjan mukaan nousu on 17 377 euroa eli 3,2 prosenttia.",
-    "Osa noususta johtuu muutosta: ympäristökeskus muuttaa vuoden 2026 lopulla Tuusulan Särmän palvelukeskukseen. Muuttokulut ovat 130 000 euroa, ja uusi tilavuokra on noin 70 000 euroa vuodessa nykyistä suurempi.",
-    "Kunnanhallitus hyväksyi talousarvion ja palvelusopimuksen vuosille 2026–2028, mutta lausui samalla, että:",
-    "- ympäristölupien käsittelyä pitää nopeuttaa, ja hakijalle pitää kertoa, milloin päätös on tulossa\n- järvikunnostuksia pitää jatkaa, ja uusia hankkeita halutaan käynnistää erityisesti Sahajärvellä ja Mustijoella\n- isäntäkunnan tukipalvelujen kustannusnousu on kohtuuton ja sen pitää jatkossa olla selvästi pienempi\n- muuttokulujen pitää jäädä kertaluonteisiksi"
+    "Ympäristökeskus muuttaa vuoden 2026 loppupuolella Tuusulan Särmän palvelukeskukseen. Ympäristökeskuksen osuus uusien tilojen vuokrasta, kalustamisesta ja muuttokuluista vuonna 2026 on 130 000 euroa, ja jatkossa sen tilavuokra on noin 70 000 euroa nykyistä suurempi.",
+    "Kunnanhallitus antoi ympäristökeskuksen talousarviosta ja palvelusopimuksesta lausunnon Tuusulan kunnanhallitukselle. Lausunnon mukaan Mäntsälä hyväksyy osaltaan vuoden 2026 talousarvioesityksen ja palvelusopimuksen vuosille 2026–2028. Lisäksi Mäntsälä lausui, että:",
+    "- ympäristölupien käsittelyä pitää nopeuttaa, ja hakijalle pitää kertoa, milloin päätös on tulossa\n- järvikunnostuksia pitää jatkaa, ja uusia hankkeita halutaan käynnistää erityisesti Sahajärvellä ja Mustijoella\n- isäntäkunnan tukipalvelujen kustannusnousu on kohtuuton ja sen pitää jatkossa olla selvästi pienempi\n- muuttokulujen pitää jäädä kertaluonteisiksi\n- palvelusopimukseen pitää kirjata, että Helsingin yliopiston Saaren eläinklinikka tuottaa lakisääteiset eläinlääkintähuollon palvelut Mäntsälässä"
   ],
   "merkitys": "Jos haet ympäristölupaa, kunta on vaatinut käsittelyaikoihin parannusta. Jos asut Sahajärven tai Mustijoen lähellä, kunta haluaa uusia kunnostushankkeita juuri sinne.",
   "lahteet": [
@@ -18,5 +21,7 @@
       "nimi": "Kunnanhallitus 22.9.2025 § 195 (PDF)",
       "url": "https://mantsalad10.oncloudos.com/kokous/2025442-5.PDF"
     }
-  ]
+  ],
+  "muokattu": "2026-12-15",
+  "korjaus": "15.12.2026: Jutussa luki virheellisesti, että muuttokulut ovat 130 000 euroa ja että osa Mäntsälän maksun noususta johtuu muutosta. 130 000 euroa on ympäristökeskuksen osuus uusien tilojen vuokrasta, kalustamisesta ja muuttokuluista vuonna 2026, eikä lähde kytke sitä Mäntsälän maksun nousuun. Lisäksi tarkennettiin, että kyse on lausunnosta Tuusulan kunnanhallitukselle, lyhennettiin otsikkoa ja lisättiin lausunnosta puuttunut kohta eläinlääkintähuollosta."
 }

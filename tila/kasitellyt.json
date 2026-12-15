@@ -1,5 +1,265 @@
 {
-  "kokoukset": [],
+  "kokoukset": [
+    {
+      "kunta": "askola",
+      "id": "2026452",
+      "pvm": "2026-11-16",
+      "toimielin": "Vammaisneuvosto",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "askola",
+      "id": "2026448",
+      "pvm": "2026-11-19",
+      "toimielin": "Elinympäristölautakunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "askola",
+      "id": "2026425",
+      "pvm": "2026-11-19",
+      "toimielin": "Osaaminen ja elämänlaatu -lautakunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "askola",
+      "id": "2026453",
+      "pvm": "2026-11-25",
+      "toimielin": "Kunnanhallitus",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "askola",
+      "id": "2026450",
+      "pvm": "2026-12-03",
+      "toimielin": "Rakennus- ja ympäristöjaosto",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "askola",
+      "id": "2026454",
+      "pvm": "2026-12-09",
+      "toimielin": "Kunnanhallitus",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "mantsala",
+      "id": "2026584",
+      "pvm": "2026-11-16",
+      "toimielin": "Kunnanvaltuusto",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "mantsala",
+      "id": "2026574",
+      "pvm": "2026-11-23",
+      "toimielin": "Kunnanhallitus",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "mantsala",
+      "id": "2026616",
+      "pvm": "2026-11-24",
+      "toimielin": "Sivistyslautakunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "mantsala",
+      "id": "2026546",
+      "pvm": "2026-11-24",
+      "toimielin": "Hyvinvointilautakunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "mantsala",
+      "id": "2026630",
+      "pvm": "2026-12-02",
+      "toimielin": "Tarkastuslautakunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "mantsala",
+      "id": "2026585",
+      "pvm": "2026-12-07",
+      "toimielin": "Kunnanvaltuusto",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "mantsala",
+      "id": "2026612",
+      "pvm": "2026-12-08",
+      "toimielin": "Tekninen ja elinvoimalautakunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "mantsala",
+      "id": "2026498",
+      "pvm": "2026-12-09",
+      "toimielin": "Kuntakehityslautakunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "nurmijarvi",
+      "id": "20261026",
+      "pvm": "2026-11-16",
+      "toimielin": "Kunnanhallitus",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "nurmijarvi",
+      "id": "20261024",
+      "pvm": "2026-11-17",
+      "toimielin": "Sivistyslautakunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "nurmijarvi",
+      "id": "20261025",
+      "pvm": "2026-11-18",
+      "toimielin": "Tarkastuslautakunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "nurmijarvi",
+      "id": "20261027",
+      "pvm": "2026-11-23",
+      "toimielin": "Tulevaisuusvaliokunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "nurmijarvi",
+      "id": "2026972",
+      "pvm": "2026-11-26",
+      "toimielin": "Tekninen lautakunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "nurmijarvi",
+      "id": "20261029",
+      "pvm": "2026-11-30",
+      "toimielin": "Kunnanhallitus",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "nurmijarvi",
+      "id": "2026987",
+      "pvm": "2026-12-01",
+      "toimielin": "Liikelaitosten johtokunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "nurmijarvi",
+      "id": "2026985",
+      "pvm": "2026-12-01",
+      "toimielin": "Maankäyttölautakunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "nurmijarvi",
+      "id": "20261032",
+      "pvm": "2026-12-02",
+      "toimielin": "Vammaisneuvosto",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261177",
+      "pvm": "2026-11-16",
+      "toimielin": "Kunnanhallitus",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261175",
+      "pvm": "2026-11-16",
+      "toimielin": "Valtuusto",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261166",
+      "pvm": "2026-11-17",
+      "toimielin": "Varhaiskasvatusvaliokunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261174",
+      "pvm": "2026-11-18",
+      "toimielin": "Koulutusvaliokunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261162",
+      "pvm": "2026-11-19",
+      "toimielin": "Rakennus- ja ympäristövaliokunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261178",
+      "pvm": "2026-11-23",
+      "toimielin": "Kunnanhallitus",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261173",
+      "pvm": "2026-11-24",
+      "toimielin": "Arjen ja vapaa-ajan valiokunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261184",
+      "pvm": "2026-12-01",
+      "toimielin": "Maankäyttö- ja elinkeinojaosto",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261161",
+      "pvm": "2026-12-02",
+      "toimielin": "Sipoon Vesi -liikelaitoksen johtokunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261183",
+      "pvm": "2026-12-02",
+      "toimielin": "Suomenkielinen koulutusjaosto",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261186",
+      "pvm": "2026-12-02",
+      "toimielin": "Tarkastuslautakunta",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261185",
+      "pvm": "2026-12-03",
+      "toimielin": "Svenska utbildningssektionen",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261187",
+      "pvm": "2026-12-07",
+      "toimielin": "Kunnanhallitus",
+      "kasitelty": "2026-12-15"
+    },
+    {
+      "kunta": "sipoo",
+      "id": "20261181",
+      "pvm": "2026-12-10",
+      "toimielin": "Rakennus- ja ympäristövaliokunta",
+      "kasitelty": "2026-12-15"
+    }
+  ],
   "taydennys": {
     "alku": "2026-10-16",
     "loppu": "2026-11-14",

@@ -1,0 +1,39 @@
+{
+  "kunta": "sipoo",
+  "pvm": "2026-11-16",
+  "julkaistu": "2026-12-15",
+  "toimielin": "Valtuusto",
+  "pykala": "§ 94–95",
+  "aiheet": [
+    "talous"
+  ],
+  "otsikko": "Sipoon kiinteistöverot nousevat vuonna 2027, tulovero pysyy ennallaan",
+  "ingressi": "Valtuusto nosti useimpia kiinteistöveroprosentteja 0,05 prosenttiyksikköä äänin 22–20. Tuloveroprosentti on ensi vuonna edelleen 6,8.",
+  "teksti": [
+    "Sipoon valtuusto päätti 16.11.2026 ensi vuoden veroprosenteista. **Tuloveroprosentti pysyy 6,8:ssa.** Päätös oli yksimielinen. Kunta arvioi saavansa tuloveroa vuonna 2027 noin 49,1 miljoonaa euroa.",
+    "Kiinteistöveroprosentit nousevat vuonna 2027 näin:",
+    "- vakituiset asuinrakennukset 0,50 % → 0,55 %\n- muut asuinrakennukset 1,10 % → 1,15 %\n- rakennukset yleensä 1,00 % → 1,05 %\n- maapohja 1,30 % → 1,35 %\n- rakentamaton rakennuspaikka pysyy 6,00 %:ssa, joka on lain sallima enimmäismäärä",
+    "Lisäksi voimalaitosrakennuksille määrättiin ensimmäistä kertaa oma 3,10 prosentin veroprosentti. Se koskee yli 10 megawatin voimalaitoksia, joita Sipoossa ei nyt ole. Yleishyödyllisille yhteisöille ei määrätty omaa, alempaa prosenttia.",
+    "Korotettujen kiinteistöverojen arvioidaan tuottavan vuonna 2027 noin 13,9 miljoonaa euroa. Korotuksen osuus tästä on noin 750 000 euroa.",
+    "Valtuutettu teki vastaehdotuksen, jonka mukaan kiinteistöveroa ei olisi korotettu. Ehdotusta kannatti muun muassa Kokoomuksen valtuustoryhmä. Perusteluna oli, että korotus nostaa suoraan asumisen kustannuksia. Äänestyksessä kunnanhallituksen ehdotus voitti äänin **22–20**, ja yksi valtuutettu äänesti tyhjää."
+  ],
+  "merkitys": "Jos omistat Sipoossa asuinrakennuksen, muun rakennuksen tai maata, sen kiinteistöveroprosentti nousee ensi vuonna 0,05 prosenttiyksikköä. Rakentamattoman rakennuspaikan prosentti pysyy ennallaan. Kunnan tuloveroprosentti ei muutu.",
+  "lahteet": [
+    {
+      "nimi": "Valtuusto 16.11.2026 § 95, kiinteistöveroprosentit (verkkosivu)",
+      "url": "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-17"
+    },
+    {
+      "nimi": "Valtuusto 16.11.2026 § 95, kiinteistöveroprosentit (PDF)",
+      "url": "https://sipoofi.oncloudos.com/kokous/20261175-17.PDF"
+    },
+    {
+      "nimi": "Valtuusto 16.11.2026 § 94, tuloveroprosentti (verkkosivu)",
+      "url": "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-16"
+    },
+    {
+      "nimi": "Valtuusto 16.11.2026 § 94, tuloveroprosentti (PDF)",
+      "url": "https://sipoofi.oncloudos.com/kokous/20261175-16.PDF"
+    }
+  ]
+}
