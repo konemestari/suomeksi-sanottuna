@@ -252,6 +252,7 @@ def main():
   <p class="ingressi">{inline(n['ingressi'])}</p>
   {kappaleet(n['teksti'])}
   <aside class="merkitys"><h2>Mitä tämä tarkoittaa sinulle?</h2><p>{inline(n['merkitys'])}</p></aside>
+  {f'<p class="korjaus"><strong>Korjaus:</strong> {inline(n["korjaus"])}</p>' if n.get("korjaus") else ""}
   <p class="aihemerkit">{aihelinkit}</p>
   <div class="toiminnot">
     <a class="nappi" href="{esc(n['lahteet'][0]['url'])}">Alkuperäinen pöytäkirja</a>
@@ -269,7 +270,9 @@ def main():
 <h2>Mistä tieto tulee?</h2>
 <p>Kaikki perustuu kuntien omiin, julkisiin pöytäkirjoihin ja viranhaltijapäätöksiin. Jokaisessa jutussa on linkki alkuperäiseen asiakirjaan.</p>
 <h2>Miten tekstit tehdään?</h2>
-<p>Tekstit laaditaan tekoälyn avulla, ja ne tarkistetaan ennen julkaisua. Tekoäly voi silti erehtyä, ja myös pöytäkirjoissa on joskus virheitä. Alkuperäinen asiakirja on aina ratkaiseva.</p>
+<p>Tekoäly kirjoittaa tekstit, ja erillinen tekoälytarkistaja vertaa jokaisen luvun, päivämäärän, nimen ja väitteen alkuperäiseen asiakirjaan ennen julkaisua. Juttua ei julkaista, jos tarkistuksessa jää epäselvyyksiä. Tekoäly voi silti erehtyä, ja myös pöytäkirjoissa on joskus virheitä. Alkuperäinen asiakirja on aina ratkaiseva.</p>
+<h2>Korjaukset</h2>
+<p>Virheet korjataan heti, kun ne huomataan, ja korjaus merkitään näkyvästi juttuun.</p>
 <h2>Puolueettomuus</h2>
 <p>Sivusto ei ota kantaa päätöksiin eikä suosi ketään. Valtuustoaloitteiden yhteydessä kerrotaan aloitteen tehneet puolueet, koska se on julkista tietoa ja auttaa ymmärtämään, kuka asiaa on vienyt eteenpäin. Yksityishenkilöiden nimiä ei nosteta otsikoihin.</p>
 <h2>Mitä sivulla ei ole?</h2>

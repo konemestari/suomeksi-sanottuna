@@ -96,3 +96,4 @@ main > .huomio, .huomio { font-size: .88rem; color: var(--toissijainen); backgro
 .tulossa-laatikko span { font-size: .92rem; color: var(--toissijainen); }
 .tulossa-linkit { margin-top: 30px; }
 .tulossa-linkit p { color: var(--toissijainen); font-size: .95rem; margin: 0; }
+.korjaus { font-size: .9rem; background: var(--korostus-tausta); border-radius: 8px; padding: 8px 12px; }

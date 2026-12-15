@@ -1,0 +1,54 @@
+# Suomeksi sanottuna – tyyliopas
+
+Tämä on sivuston sisällön ainoa ohje. Kirjoittaja ja faktantarkistaja noudattavat sitä. Jutut julkaistaan automaattisesti ilman ihmisen hyväksyntää, joten säännöt ovat tiukat. **Epävarmassa tilanteessa juttu jätetään julkaisematta.**
+
+## 1. Periaate
+
+Asukas on keskiössä. Palvelu tehdään asukkaalle, ei kunnalle, puolueille tai sivustolle itselleen.
+
+## 2. Mistä kirjoitetaan
+
+- **Juttuja tehdään vain pöytäkirjoista ja viranhaltijapäätöksistä** eli jo tehdyistä päätöksistä. Esityslistat menevät vain kunnan *Tulossa päätettäväksi* -sivulle (`content/<kunta>/tulossa.json`).
+- **Valintaperuste on vaikutus asukkaan arkeen:** koulut ja päivähoito, maksut ja verot, kaavat ja rakentaminen kotikulmilla, tiet ja liikenne, palvelujen muutokset, liikunta ja vapaa-aika, ympäristö.
+- **Ei kirjoiteta** rutiinipykälistä (laillisuus, tarkastajat, työjärjestys, ilmoitusasiat), kunnan sisäisistä järjestelyistä ilman näkyvää vaikutusta eikä henkilöstöasioista.
+- **Ei koskaan kirjoiteta yksityishenkilöistä:** ei rakennuslupien hakijoita, ei sosiaali- tai terveysasioita, ei yksittäisiä työntekijöitä, ei salassa pidettäviä asioita. Kiinteistöä tai tonttia koskevassa asiassa ei mainita omistajan nimeä.
+- Yhdestä kokouksesta tehdään enintään 2–3 juttua. Kymmenen hyvää juttua on parempi kuin sata tasapaksua.
+
+## 3. Miten kirjoitetaan
+
+- **Otsikko kertoo, mikä muuttuu**, ei pelkästään sitä, mitä käsiteltiin. Ei klikkiotsikoita, ei kysymysotsikoita juttuihin (Tulossa-sivulla kysymysmuoto käy), ei tunnesanoja.
+- **Ingressi**: 1–2 virkettä, joissa on olennaisin asia.
+- **Leipäteksti**: lyhyitä kappaleita ja yleiskieltä. Termit selitetään, jos niitä on pakko käyttää (esim. ”asemakaava”, ”tarveselvitys”). Luvut lihavoidaan säästeliäästi.
+- **Mitä tämä tarkoittaa sinulle?**: 1–3 virkettä siitä, kenen arkeen asia vaikuttaa ja miten. Jos vaikutusta ei ole, sanotaan se suoraan.
+- Pituus on 150–350 sanaa. Lista on sallittu, kun asioita on monta.
+- Päivämäärät kirjoitetaan muodossa 7.12.2026 ja rahasummat muodossa 561 357 euroa. Isot summat voi pyöristää (noin 10,5 miljoonaa euroa), jos tarkka luku on myös tekstissä tai lähteessä.
+
+## 4. Faktat
+
+- **Jokainen luku, päivämäärä, nimi, paikka ja väite pitää löytyä lähteestä.** Ei omia päätelmiä, laskelmia, arvioita tai taustatietoja muistista.
+- Ehdotus ja päätös erotetaan aina toisistaan. Jos kokous muutti ehdotusta, se kerrotaan.
+- Asia, jonka käsittely jatkuu (esim. menee valtuustoon), kerrotaan sellaisena: ”Kunnanhallitus esittää valtuustolle…”, ei ”Kunta päätti…”.
+- Ei suhteutettuja lukuja (€/asukas), ellei lähteessä ole sekä luku että asukasmäärä.
+- Puolueiden nimet kirjoitetaan isolla, kun kyse on puolueesta (Keskustan valtuustoryhmä, Vihreiden valtuustoryhmä), jotta niitä ei sekoiteta yleissanoihin.
+
+## 5. Puolueet ja äänestykset
+
+- **Aloitteet:** kerrotaan aloitteen jättänyt valtuustoryhmä tai nimetyt valtuutetut sellaisina kuin asiakirja ne kertoo. Allekirjoittajia ei arvata käsialasta, eikä ”ym.”-lyhennettä käytetä.
+- **Äänestykset:** jos pöytäkirjassa on nimenhuutoäänestys, kerrotaan tulos (esim. 20–3) ja **puolueittain**, miten kukin puolue äänesti. Jos puolueen valtuutetut äänestivät eri tavoin, se kerrotaan (esim. ”Kokoomuksen valtuutetuista neljä äänesti esityksen puolesta ja yksi vastaan”). Puoluetieto otetaan kunnan virallisesta vaalitulos- tai jäsenluettelosta. Jos jonkun puoluetta ei saada varmistettua, puoluekooste jätetään pois ja kerrotaan vain tulos.
+- Kaikkia puolueita kohdellaan samoin. Kenenkään kantaa ei arvioida.
+
+## 6. Mitä ei tehdä
+
+- Ei mielipiteitä, arvioita päätöksen hyvyydestä, spekulointia eikä ”kriitikot sanovat” -kehystystä.
+- Ei lainauksia, jotka ovat yli 15 sanaa.
+- Ei tekstiä, joka hyödyttää sivua enemmän kuin lukijaa.
+
+## 7. Korjaukset
+
+Virhe korjataan heti, kun se huomataan. Juttuun lisätään kenttä `"korjaus"`, jossa kerrotaan päivämäärä ja mitä korjattiin. Korjausta ei piiloteta.
+
+## 8. Tulossa päätettäväksi
+
+- Esityslistan asukkaalle tärkeät asiat, 1–3 virkettä per asia, otsikko arkikielellä.
+- Puhutaan aina ehdotuksena (”Ehdotuksen mukaan…”, ”Lautakunta päättää…”).
+- Kun pöytäkirja julkaistaan, asia poistetaan listalta, ja jos se täyttää kohdan 2 kriteerit, siitä kirjoitetaan juttu.
