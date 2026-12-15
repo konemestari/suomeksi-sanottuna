@@ -60,7 +60,19 @@ def kappaleet(lohkot):
     return "\n".join(out)
 
 
-def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi="website"):
+KUNNAT = []  # täytetään main()-funktiossa
+
+
+def kuntapalkki(juuri, aktiivinen):
+    """Kuntavalinta jokaisen sivun yläreunaan. aktiivinen: kunnan slug, '' = kaikki."""
+    napit = [f'<a class="kuntanappi{' valittu' if aktiivinen == '' else ''}" data-kunta="" href="{juuri}index.html?kaikki">Kaikki kunnat</a>']
+    for k in KUNNAT:
+        luokka = " valittu" if aktiivinen == k["slug"] else ""
+        napit.append(f'<a class="kuntanappi{luokka}" data-kunta="{k["slug"]}" href="{juuri}{k["slug"]}/index.html">{esc(k["nimi"])}</a>')
+    return f'<nav class="kuntalista" aria-label="Valitse kunta">{"".join(napit)}</nav>'
+
+
+def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi="website", aktiivinen=None):
     return f"""<!DOCTYPE html>
 <html lang="fi">
 <head>
@@ -80,6 +92,7 @@ def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi=
 <header class="ylapalkki">
   <a class="logo" href="{juuri}index.html">Suomeksi <span>sanottuna</span></a>
   <p class="tagline">{TAGLINE}</p>
+  {kuntapalkki(juuri, aktiivinen)}
 </header>
 <main>
 {sisalto}
@@ -129,6 +142,7 @@ def lue_nostot():
 def main():
     kunnat_lista = json.loads((ROOT / "kunnat.json").read_text(encoding="utf-8"))
     kunnat = {k["slug"]: k for k in kunnat_lista}
+    KUNNAT[:] = [k for k in kunnat_lista if k["tila"] == "mukana"]
     aiheet_lista = json.loads((ROOT / "aiheet.json").read_text(encoding="utf-8"))
     aiheet = {a["slug"]: a for a in aiheet_lista}
     nostot = lue_nostot()
@@ -141,16 +155,9 @@ def main():
     (OUT / ".nojekyll").write_text("")
 
     # Etusivu
-    kuntalinkit = []
-    for k in kunnat_lista:
-        if k["tila"] == "mukana":
-            kuntalinkit.append(f'<a class="kuntanappi" data-kunta="{k["slug"]}" href="{k["slug"]}/index.html">{esc(k["nimi"])}</a>')
-        else:
-            kuntalinkit.append(f'<span class="kuntanappi tulossa">{esc(k["nimi"])} <small>tulossa</small></span>')
     etusivu = f"""<section class="alku">
   <h1>Mitä kunnassasi päätettiin?</h1>
   <p>Kuntien päätökset ovat julkisia, mutta pöytäkirjoja on vaikea lukea. Täällä ne kerrotaan suomeksi sanottuna – ja ensin se, mitä päätös tarkoittaa sinulle.</p>
-  <nav class="kuntalista" aria-label="Kunnat">{''.join(kuntalinkit)}</nav>
   <p class="oma-kunta" hidden>Näytetään kuntasi <strong></strong> uutiset. <button class="linkkinappi" data-unohda>Näytä kaikki kunnat</button></p>
 </section>
 <section>
@@ -159,7 +166,7 @@ def main():
   <div class="lista">{''.join(rivi(n, kunnat, aiheet, '') for n in nostot[:30])}</div>
   <p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>
 </section>"""
-    (OUT / "index.html").write_text(sivu(f"{SITE_NAME} – {TAGLINE}", etusivu, ""), encoding="utf-8")
+    (OUT / "index.html").write_text(sivu(f"{SITE_NAME} – {TAGLINE}", etusivu, "", aktiivinen=""), encoding="utf-8")
 
     # Kuntasivut ja juttusivut
     for k in kunnat_lista:
@@ -177,7 +184,7 @@ def main():
 <p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>"""
         (kansio / "index.html").write_text(
             sivu(otsikko, kuntasivu, "../", f"{k['genetiivi']} päätökset selkokielellä",
-                 f"{BASE_URL}/{k['slug']}/"), encoding="utf-8")
+                 f"{BASE_URL}/{k['slug']}/", aktiivinen=k["slug"]), encoding="utf-8")
 
         for n in omat:
             lahteet = "".join(f'<li><a href="{esc(l["url"])}">{esc(l["nimi"])}</a></li>' for l in n["lahteet"])
@@ -199,7 +206,7 @@ def main():
   <section class="lahteet"><h2>Lähteet</h2><ul>{lahteet}</ul></section>
 </article>"""
             (kansio / f"{n['id']}.html").write_text(
-                sivu(f"{k['nimi']}: {n['otsikko']}", juttu, "../", n["ingressi"], url, "article"),
+                sivu(f"{k['nimi']}: {n['otsikko']}", juttu, "../", n["ingressi"], url, "article", aktiivinen=k["slug"]),
                 encoding="utf-8")
 
     # Tietoa-sivu

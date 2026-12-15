@@ -78,3 +78,5 @@ h1 { font-size: 1.55rem; line-height: 1.25; margin: 22px 0 8px; }
 .lahteet { font-size: .9rem; }
 
 footer { border-top: 1px solid var(--raja); margin-top: 40px; padding-top: 12px; padding-bottom: 40px; font-size: .85rem; color: var(--toissijainen); }
+.ylapalkki .kuntalista { margin: 10px 0 0; gap: 6px; }
+.ylapalkki .kuntanappi { white-space: nowrap; font-size: .88rem; padding: 5px 12px; }

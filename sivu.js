@@ -26,6 +26,9 @@
     if (tyhja) tyhja.hidden = nakyvia > 0 || rivit.length === 0;
   }
 
+  // "Kaikki kunnat" unohtaa muistetun kunnan.
+  if (/[?&]kaikki\b/.test(location.search)) unohda();
+
   // Etusivulla näytetään muistetun kunnan uutiset ensin.
   var oma = document.querySelector(".oma-kunta");
   var muisti = lue();
@@ -33,12 +36,13 @@
     valittuKunta = muisti.slug;
     oma.querySelector("strong").textContent = muisti.nimi;
     oma.hidden = false;
+    document.querySelectorAll(".kuntanappi.valittu").forEach(function (n) { n.classList.remove("valittu"); });
     document.querySelector('.kuntanappi[data-kunta="' + muisti.slug + '"]').classList.add("valittu");
     oma.querySelector("[data-unohda]").addEventListener("click", function () {
       unohda();
       valittuKunta = "";
       oma.hidden = true;
-      document.querySelectorAll(".kuntanappi.valittu").forEach(function (n) { n.classList.remove("valittu"); });
+      document.querySelectorAll(".kuntanappi").forEach(function (n) { n.classList.toggle("valittu", n.dataset.kunta === ""); });
       paivita();
     });
   }
