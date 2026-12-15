@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+"""Rakentaa Suomeksi sanottuna -sivuston.
+
+Lukee kunnat.json-, aiheet.json- ja content/<kunta>/*.json-tiedostot ja
+kirjoittaa valmiin staattisen sivuston docs/-kansioon, josta GitHub Pages
+julkaisee sen.
+
+Käyttö:  python3 build.py
+Ei ulkoisia riippuvuuksia.
+"""
+import html
+import json
+import re
+import shutil
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+OUT = ROOT / "docs"
+SITE_NAME = "Suomeksi sanottuna"
+TAGLINE = "Kuntasi päätökset selkokielellä"
+# Sivuston juuriosoite. Vaihdetaan omaan verkkotunnukseen, kun se on hankittu.
+BASE_URL = "https://konemestari.github.io/suomeksi-sanottuna"
+
+KUUKAUDET = ["tammikuuta", "helmikuuta", "maaliskuuta", "huhtikuuta", "toukokuuta",
+             "kesäkuuta", "heinäkuuta", "elokuuta", "syyskuuta", "lokakuuta",
+             "marraskuuta", "joulukuuta"]
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+def pvm_teksti(iso):
+    d = date.fromisoformat(iso)
+    return f"{d.day}. {KUUKAUDET[d.month - 1]} {d.year}"
+
+
+def pvm_lyhyt(iso):
+    d = date.fromisoformat(iso)
+    return f"{d.day}.{d.month}.{d.year}"
+
+
+def inline(s):
+    s = esc(s)
+    # Lukujen välilyönnit sitoviksi, ettei "130 000" katkea riviltä toiselle.
+    s = re.sub(r"(?<=\d) (?=\d{3}\b)", " ", s)
+    return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+
+
+def kappaleet(lohkot):
+    """Muuntaa tekstilohkot HTML:ksi. Lohko, jonka rivit alkavat '- ', on lista."""
+    out = []
+    for lohko in lohkot:
+        rivit = lohko.split("\n")
+        if all(r.startswith("- ") for r in rivit):
+            out.append("<ul>" + "".join(f"<li>{inline(r[2:])}</li>" for r in rivit) + "</ul>")
+        else:
+            out.append(f"<p>{inline(lohko)}</p>")
+    return "\n".join(out)
+
+
+def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi="website"):
+    return f"""<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(otsikko)}</title>
+<meta name="description" content="{esc(kuvaus)}">
+<meta property="og:site_name" content="{SITE_NAME}">
+<meta property="og:title" content="{esc(otsikko)}">
+<meta property="og:description" content="{esc(kuvaus)}">
+<meta property="og:type" content="{og_tyyppi}">
+<meta property="og:url" content="{esc(url)}">
+<meta property="og:locale" content="fi_FI">
+<link rel="stylesheet" href="{juuri}tyyli.css">
+</head>
+<body>
+<header class="ylapalkki">
+  <a class="logo" href="{juuri}index.html">Suomeksi <span>sanottuna</span></a>
+  <p class="tagline">{TAGLINE}</p>
+</header>
+<main>
+{sisalto}
+</main>
+<footer>
+  <p>Tekstit on laadittu tekoälyn avulla kuntien julkisista pöytäkirjoista. Jokaisessa jutussa on linkki alkuperäiseen asiakirjaan – se on aina ratkaiseva.</p>
+  <p><a href="{juuri}tietoa.html">Tietoa sivustosta</a></p>
+</footer>
+<script src="{juuri}sivu.js"></script>
+</body>
+</html>
+"""
+
+
+def rivi(n, kunnat, aiheet, juuri):
+    """Yksi juttu listassa: meta, otsikko ja ingressi."""
+    k = kunnat[n["kunta"]]
+    href = f"{juuri}{n['kunta']}/{n['id']}.html"
+    aihedata = " ".join(n.get("aiheet", []))
+    return f"""<article class="rivi" data-kunta="{n['kunta']}" data-aiheet="{aihedata}">
+  <p class="meta"><span class="kunta">{esc(k['nimi'])}</span> · {esc(lyhyt_toimielin(n['toimielin']))} · {pvm_lyhyt(n['pvm'])}</p>
+  <h2><a href="{href}">{esc(n['otsikko'])}</a></h2>
+  <p>{inline(n['ingressi'])}</p>
+</article>"""
+
+
+def lyhyt_toimielin(t):
+    return "Viranhaltija" if "viranhaltija" in t.lower() else t
+
+
+def aihenapit(aiheet_lista):
+    napit = ['<button class="aihe valittu" data-aihe="">Kaikki</button>']
+    napit += [f'<button class="aihe" data-aihe="{a["slug"]}">{esc(a["nimi"])}</button>' for a in aiheet_lista]
+    return f'<nav class="aiheet" aria-label="Aiheet">{"".join(napit)}</nav>'
+
+
+def lue_nostot():
+    nostot = []
+    for f in sorted((ROOT / "content").glob("*/*.json")):
+        n = json.loads(f.read_text(encoding="utf-8"))
+        n["id"] = f.stem
+        nostot.append(n)
+    nostot.sort(key=lambda n: n["pvm"], reverse=True)
+    return nostot
+
+
+def main():
+    kunnat_lista = json.loads((ROOT / "kunnat.json").read_text(encoding="utf-8"))
+    kunnat = {k["slug"]: k for k in kunnat_lista}
+    aiheet_lista = json.loads((ROOT / "aiheet.json").read_text(encoding="utf-8"))
+    aiheet = {a["slug"]: a for a in aiheet_lista}
+    nostot = lue_nostot()
+
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir()
+    for f in ("tyyli.css", "sivu.js"):
+        shutil.copy(ROOT / f, OUT / f)
+    (OUT / ".nojekyll").write_text("")
+
+    # Etusivu
+    kuntalinkit = []
+    for k in kunnat_lista:
+        if k["tila"] == "mukana":
+            kuntalinkit.append(f'<a class="kuntanappi" data-kunta="{k["slug"]}" href="{k["slug"]}/index.html">{esc(k["nimi"])}</a>')
+        else:
+            kuntalinkit.append(f'<span class="kuntanappi tulossa">{esc(k["nimi"])} <small>tulossa</small></span>')
+    etusivu = f"""<section class="alku">
+  <h1>Mitä kunnassasi päätettiin?</h1>
+  <p>Kuntien päätökset ovat julkisia, mutta pöytäkirjoja on vaikea lukea. Täällä ne kerrotaan suomeksi sanottuna – ja ensin se, mitä päätös tarkoittaa sinulle.</p>
+  <nav class="kuntalista" aria-label="Kunnat">{''.join(kuntalinkit)}</nav>
+  <p class="oma-kunta" hidden>Näytetään kuntasi <strong></strong> uutiset. <button class="linkkinappi" data-unohda>Näytä kaikki kunnat</button></p>
+</section>
+<section>
+  <h2 class="osio">Uusimmat</h2>
+  {aihenapit(aiheet_lista)}
+  <div class="lista">{''.join(rivi(n, kunnat, aiheet, '') for n in nostot[:30])}</div>
+  <p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>
+</section>"""
+    (OUT / "index.html").write_text(sivu(f"{SITE_NAME} – {TAGLINE}", etusivu, ""), encoding="utf-8")
+
+    # Kuntasivut ja juttusivut
+    for k in kunnat_lista:
+        if k["tila"] != "mukana":
+            continue
+        kansio = OUT / k["slug"]
+        kansio.mkdir()
+        omat = [n for n in nostot if n["kunta"] == k["slug"]]
+        otsikko = f"{k['nimi']} suomeksi sanottuna"
+        kuntasivu = f"""<div data-tallenna-kunta="{k['slug']}" data-kunta-nimi="{esc(k['nimi'])}"></div>
+<h1>{esc(otsikko)}</h1>
+<p class="ingressi">{esc(k['genetiivi'])} päätökset selkokielellä. Alkuperäiset asiakirjat löytyvät {esc(k['genetiivi'])} <a href="{esc(k['lahde'])}">päätösjulkaisusta</a>.</p>
+{aihenapit(aiheet_lista)}
+<div class="lista">{''.join(rivi(n, kunnat, aiheet, '../') for n in omat)}</div>
+<p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>"""
+        (kansio / "index.html").write_text(
+            sivu(otsikko, kuntasivu, "../", f"{k['genetiivi']} päätökset selkokielellä",
+                 f"{BASE_URL}/{k['slug']}/"), encoding="utf-8")
+
+        for n in omat:
+            lahteet = "".join(f'<li><a href="{esc(l["url"])}">{esc(l["nimi"])}</a></li>' for l in n["lahteet"])
+            aihelinkit = " ".join(f'<span class="aihemerkki">{esc(aiheet[a]["nimi"])}</span>'
+                                  for a in n.get("aiheet", []) if a in aiheet)
+            url = f"{BASE_URL}/{k['slug']}/{n['id']}.html"
+            juttu = f"""<div data-tallenna-kunta="{k['slug']}" data-kunta-nimi="{esc(k['nimi'])}"></div>
+<article class="juttu">
+  <p class="meta"><a class="kunta" href="index.html">{esc(k['nimi'])}</a> · {esc(n['toimielin'])} {esc(n['pykala'])} · {pvm_teksti(n['pvm'])}</p>
+  <h1>{esc(n['otsikko'])}</h1>
+  <p class="ingressi">{inline(n['ingressi'])}</p>
+  <aside class="merkitys"><h2>Mitä tämä tarkoittaa sinulle?</h2><p>{inline(n['merkitys'])}</p></aside>
+  {kappaleet(n['teksti'])}
+  <p class="aihemerkit">{aihelinkit}</p>
+  <div class="toiminnot">
+    <a class="nappi" href="{esc(n['lahteet'][0]['url'])}">Alkuperäinen pöytäkirja</a>
+    <button class="nappi" data-jaa data-url="{esc(url)}" data-otsikko="{esc(n['otsikko'])}">Jaa</button>
+  </div>
+  <section class="lahteet"><h2>Lähteet</h2><ul>{lahteet}</ul></section>
+</article>"""
+            (kansio / f"{n['id']}.html").write_text(
+                sivu(f"{k['nimi']}: {n['otsikko']}", juttu, "../", n["ingressi"], url, "article"),
+                encoding="utf-8")
+
+    # Tietoa-sivu
+    tietoa = """<h1>Tietoa sivustosta</h1>
+<p>Suomeksi sanottuna kertoo kuntien päätöksistä tavallisella kielellä. Sivu on tehty asukkaalle: jutuiksi valitaan päätökset, jotka vaikuttavat asukkaiden arkeen, ja jokainen juttu kertoo ensin, mitä päätös tarkoittaa sinulle.</p>
+<h2>Mistä tieto tulee?</h2>
+<p>Kaikki perustuu kuntien omiin, julkisiin pöytäkirjoihin ja viranhaltijapäätöksiin. Jokaisessa jutussa on linkki alkuperäiseen asiakirjaan.</p>
+<h2>Miten tekstit tehdään?</h2>
+<p>Tekstit laaditaan tekoälyn avulla, ja ne tarkistetaan ennen julkaisua. Tekoäly voi silti erehtyä, ja myös pöytäkirjoissa on joskus virheitä. Alkuperäinen asiakirja on aina ratkaiseva.</p>
+<h2>Puolueettomuus</h2>
+<p>Sivusto ei ota kantaa päätöksiin eikä suosi ketään. Valtuustoaloitteiden yhteydessä kerrotaan aloitteen tehneet puolueet, koska se on julkista tietoa ja auttaa ymmärtämään, kuka asiaa on vienyt eteenpäin. Yksityishenkilöiden nimiä ei nosteta otsikoihin.</p>
+<h2>Mitä sivulla ei ole?</h2>
+<p>Toistaiseksi mukana ovat vain kuntien omat päätökset. Hyvinvointialueen, kuntayhtymien ja kunnan yhtiöiden päätöksiä ei vielä käsitellä.</p>
+<h2>Muistaako sivu minut?</h2>
+<p>Sivu muistaa vain viimeksi katsomasi kunnan, jotta näet sen uutiset ensin. Tieto on tallessa vain omassa selaimessasi, eikä sitä lähetetä minnekään. Sivulla ei ole seurantaa eikä mainoksia.</p>"""
+    (OUT / "tietoa.html").write_text(sivu(f"Tietoa – {SITE_NAME}", tietoa, ""), encoding="utf-8")
+
+    print(f"Valmis: {len(nostot)} juttua, {sum(1 for k in kunnat_lista if k['tila'] == 'mukana')} kuntaa -> {OUT}")
+
+
+if __name__ == "__main__":
+    main()

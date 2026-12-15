@@ -1,0 +1,21 @@
+{
+  "kunta": "mantsala",
+  "pvm": "2025-10-15",
+  "toimielin": "Tekninen johtaja (viranhaltijapäätös)",
+  "pykala": "§ 22/2025",
+  "aiheet": ["liikenne", "talous"],
+  "otsikko": "Katutöiden laatua valvotaan jatkossakin samalla järjestelmällä – hankinta tehtiin ilman kilpailutusta",
+  "ingressi": "Kunta jatkaa nykyisen laadunvalvontajärjestelmän käyttöä noin 13 900 eurolla vuodessa.",
+  "teksti": [
+    "Kunta valvoo katujen ja muun infran rakentamista sähköisellä laadunhallintajärjestelmällä. Käytössä on jo Buildie-järjestelmä, ja kunta jatkaa sillä myös vuodesta 2026 eteenpäin.",
+    "Hinta on arviolta **noin 13 900 euroa vuodessa** (alv 0 %). Kulu riippuu käyttäjälisenssien määrästä, ja lisenssejä pidetään vain aktiivisille käyttäjille. Palvelun laajuus arvioidaan vuosittain.",
+    "Hankinta tehtiin ilman kilpailutusta. Perusteluna on, että järjestelmä toimii hyvin, henkilöstö osaa käyttää sitä ja vaihtaminen toiseen aiheuttaisi riskejä laadunvalvonnalle."
+  ],
+  "merkitys": "Arkeesi tämä ei suoraan vaikuta. Se kertoo, miten kunta varmistaa katutöiden laadun ja milloin hankintoja tehdään ilman kilpailutusta.",
+  "lahteet": [
+    {
+      "nimi": "Viranhaltijapäätös, tekninen johtaja 15.10.2025 § 22/2025 (PDF)",
+      "url": "https://mantsalad10.oncloudos.com/vhp/202521720.PDF"
+    }
+  ]
+}

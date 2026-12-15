@@ -1,0 +1,8 @@
+[
+  {"slug": "koulut", "nimi": "Koulut ja päivähoito"},
+  {"slug": "liikenne", "nimi": "Liikenne ja tiet"},
+  {"slug": "rakentaminen", "nimi": "Rakentaminen ja kaavat"},
+  {"slug": "talous", "nimi": "Maksut ja talous"},
+  {"slug": "vapaa-aika", "nimi": "Liikunta ja vapaa-aika"},
+  {"slug": "ymparisto", "nimi": "Ympäristö"}
+]

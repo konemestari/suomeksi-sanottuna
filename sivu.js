@@ -1,0 +1,70 @@
+// Suomeksi sanottuna: kunnan muistaminen, aihesuodatus ja jakaminen.
+(function () {
+  var AVAIN = "ss-kunta";
+
+  function lue() { try { return JSON.parse(localStorage.getItem(AVAIN)); } catch (e) { return null; } }
+  function tallenna(v) { try { localStorage.setItem(AVAIN, JSON.stringify(v)); } catch (e) {} }
+  function unohda() { try { localStorage.removeItem(AVAIN); } catch (e) {} }
+
+  // Kunta- ja juttusivu tallentavat kunnan muistiin.
+  var merkki = document.querySelector("[data-tallenna-kunta]");
+  if (merkki) tallenna({ slug: merkki.dataset.tallennaKunta, nimi: merkki.dataset.kuntaNimi });
+
+  var valittuKunta = "";
+  var valittuAihe = "";
+
+  function paivita() {
+    var rivit = document.querySelectorAll(".lista .rivi");
+    var nakyvia = 0;
+    rivit.forEach(function (r) {
+      var ok = (!valittuKunta || r.dataset.kunta === valittuKunta) &&
+               (!valittuAihe || (" " + r.dataset.aiheet + " ").indexOf(" " + valittuAihe + " ") >= 0);
+      r.hidden = !ok;
+      if (ok) nakyvia++;
+    });
+    var tyhja = document.querySelector(".tyhja");
+    if (tyhja) tyhja.hidden = nakyvia > 0 || rivit.length === 0;
+  }
+
+  // Etusivulla näytetään muistetun kunnan uutiset ensin.
+  var oma = document.querySelector(".oma-kunta");
+  var muisti = lue();
+  if (oma && muisti && document.querySelector('.kuntanappi[data-kunta="' + muisti.slug + '"]')) {
+    valittuKunta = muisti.slug;
+    oma.querySelector("strong").textContent = muisti.nimi;
+    oma.hidden = false;
+    document.querySelector('.kuntanappi[data-kunta="' + muisti.slug + '"]').classList.add("valittu");
+    oma.querySelector("[data-unohda]").addEventListener("click", function () {
+      unohda();
+      valittuKunta = "";
+      oma.hidden = true;
+      document.querySelectorAll(".kuntanappi.valittu").forEach(function (n) { n.classList.remove("valittu"); });
+      paivita();
+    });
+  }
+
+  document.querySelectorAll(".aiheet .aihe").forEach(function (nappi) {
+    nappi.addEventListener("click", function () {
+      valittuAihe = nappi.dataset.aihe;
+      document.querySelectorAll(".aiheet .aihe").forEach(function (n) { n.classList.toggle("valittu", n === nappi); });
+      paivita();
+    });
+  });
+
+  paivita();
+
+  // Jaa-nappi: puhelimen oma jakovalikko, muuten linkki leikepöydälle.
+  document.querySelectorAll("[data-jaa]").forEach(function (nappi) {
+    nappi.addEventListener("click", function () {
+      var url = nappi.dataset.url, otsikko = nappi.dataset.otsikko;
+      if (navigator.share) {
+        navigator.share({ title: otsikko, url: url }).catch(function () {});
+      } else if (navigator.clipboard) {
+        navigator.clipboard.writeText(url).then(function () {
+          nappi.textContent = "Linkki kopioitu";
+          setTimeout(function () { nappi.textContent = "Jaa"; }, 2000);
+        });
+      }
+    });
+  });
+})();

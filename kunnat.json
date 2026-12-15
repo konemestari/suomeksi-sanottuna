@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "mantsala",
+    "nimi": "Mäntsälä",
+    "genetiivi": "Mäntsälän",
+    "lahde": "https://mantsalad10.oncloudos.com/",
+    "tila": "mukana"
+  },
+  {
+    "slug": "nurmijarvi",
+    "nimi": "Nurmijärvi",
+    "genetiivi": "Nurmijärven",
+    "lahde": "https://nurmijarvi10.oncloudos.com/",
+    "tila": "tulossa"
+  },
+  {
+    "slug": "sipoo",
+    "nimi": "Sipoo",
+    "genetiivi": "Sipoon",
+    "lahde": "https://sipoofi.oncloudos.com/",
+    "tila": "tulossa"
+  },
+  {
+    "slug": "askola",
+    "nimi": "Askola",
+    "genetiivi": "Askolan",
+    "lahde": "https://askola.oncloudos.com/",
+    "tila": "tulossa"
+  }
+]

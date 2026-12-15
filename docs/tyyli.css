@@ -1,0 +1,80 @@
+:root {
+  --tausta: #ffffff;
+  --teksti: #1a1a1a;
+  --toissijainen: #5c5c5c;
+  --raja: #e3e3e3;
+  --korostus: #0b5c8a;
+  --korostus-tausta: #eaf3f9;
+  --nappi-teksti: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tausta: #141414;
+    --teksti: #ececec;
+    --toissijainen: #a6a6a6;
+    --raja: #2e2e2e;
+    --korostus: #6cb6e4;
+    --korostus-tausta: #16283a;
+    --nappi-teksti: #0d1a24;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--tausta);
+  color: var(--teksti);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--korostus); }
+main, .ylapalkki, footer { max-width: 680px; margin: 0 auto; padding: 0 18px; }
+
+.ylapalkki { padding-top: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--raja); }
+.logo { font-size: 1.3rem; font-weight: 650; color: var(--teksti); text-decoration: none; }
+.logo span { color: var(--korostus); }
+.tagline { margin: 0; font-size: .85rem; color: var(--toissijainen); }
+
+h1 { font-size: 1.55rem; line-height: 1.25; margin: 22px 0 8px; }
+.ingressi { font-size: 1.08rem; color: var(--toissijainen); }
+.osio { font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; color: var(--toissijainen); margin: 26px 0 8px; }
+
+.kuntalista, .aiheet { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.kuntanappi, .aihe {
+  font: inherit; font-size: .92rem; padding: 6px 14px; border-radius: 999px;
+  border: 1px solid var(--raja); background: none; color: var(--teksti); text-decoration: none; cursor: pointer;
+}
+.kuntanappi { border-color: var(--korostus); color: var(--korostus); }
+.kuntanappi.valittu, .aihe.valittu { background: var(--korostus); border-color: var(--korostus); color: var(--nappi-teksti); }
+.kuntanappi.tulossa { border-color: var(--raja); color: var(--toissijainen); cursor: default; }
+.kuntanappi small { font-size: .75rem; }
+.aiheet { overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; }
+.aihe { white-space: nowrap; font-size: .85rem; padding: 5px 12px; }
+
+.oma-kunta { font-size: .92rem; color: var(--toissijainen); }
+.linkkinappi { font: inherit; background: none; border: 0; padding: 0; color: var(--korostus); text-decoration: underline; cursor: pointer; }
+
+.rivi { border-top: 1px solid var(--raja); padding: 14px 0; }
+.rivi h2 { font-size: 1.1rem; line-height: 1.35; margin: 2px 0 4px; }
+.rivi h2 a { color: var(--teksti); text-decoration: none; }
+.rivi p { margin: 0; color: var(--toissijainen); font-size: .95rem; }
+.meta { font-size: .82rem; color: var(--toissijainen); margin: 0; }
+.meta .kunta { font-weight: 600; color: var(--korostus); text-decoration: none; }
+.tyhja { color: var(--toissijainen); }
+
+.juttu .meta { margin-top: 18px; }
+.merkitys { background: var(--korostus-tausta); border-radius: 10px; padding: 12px 16px; margin: 18px 0; }
+.merkitys h2 { font-size: 1rem; margin: 0 0 4px; color: var(--korostus); }
+.merkitys p { margin: 0; }
+.juttu ul { padding-left: 20px; }
+.juttu li { margin-bottom: 8px; }
+.aihemerkit { margin: 18px 0 0; }
+.aihemerkki { display: inline-block; font-size: .78rem; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--raja); color: var(--toissijainen); margin: 0 4px 4px 0; }
+.toiminnot { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+.nappi {
+  font: inherit; font-size: .95rem; padding: 10px 16px; border-radius: 10px;
+  border: 1px solid var(--korostus); background: none; color: var(--korostus); text-decoration: none; cursor: pointer;
+}
+.lahteet h2 { font-size: .95rem; margin-bottom: 4px; }
+.lahteet { font-size: .9rem; }
+
+footer { border-top: 1px solid var(--raja); margin-top: 40px; padding-top: 12px; padding-bottom: 40px; font-size: .85rem; color: var(--toissijainen); }
