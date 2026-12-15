@@ -21,7 +21,7 @@
       var ok = (!valittuKunta || r.dataset.kunta === valittuKunta) &&
                (!valittuAihe || (" " + r.dataset.aiheet + " ").indexOf(" " + valittuAihe + " ") >= 0);
       r.hidden = !ok;
-      if (ok && !r.classList.contains("tulossa-rivi")) juttuja++;
+      if (ok) juttuja++;
       if (ok) nakyvia++;
     });
     var tyhja = document.querySelector(".tyhja");
@@ -68,7 +68,8 @@
     else tila.textContent = "Käsitelty " + teksti + " – pöytäkirjaa odotetaan";
     if (pv < -21) r.remove();
   });
-  document.querySelectorAll(".tulossa").forEach(function (s) { if (!s.querySelector(".rivi")) s.remove(); });
+  var tl = document.querySelector(".tulossa-lista");
+  if (tl && !tl.querySelector(".rivi")) document.querySelector(".tyhja-tulossa").hidden = false;
 
   paivita();
 

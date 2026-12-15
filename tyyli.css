@@ -85,9 +85,14 @@ footer { border-top: 1px solid var(--raja); margin-top: 40px; padding-top: 12px;
 .rivi h2 a::after { content: ""; position: absolute; inset: 0; }
 .rivi:active { background: var(--korostus-tausta); }
 .selitys { border-left: 3px solid var(--korostus); padding-left: 12px; }
-.tulossa { margin-top: 30px; }
-.tulossa .huomio { font-size: .88rem; color: var(--toissijainen); background: var(--korostus-tausta); border-radius: 8px; padding: 8px 12px; }
+main > .huomio, .huomio { font-size: .88rem; color: var(--toissijainen); background: var(--korostus-tausta); border-radius: 8px; padding: 8px 12px; }
 .tulossa-rivi h3 { font-size: 1.02rem; line-height: 1.35; margin: 2px 0 4px; }
 .tulossa-rivi h3 a { color: var(--teksti); text-decoration: none; }
 .tulossa-rivi h3 a::after { content: ""; position: absolute; inset: 0; }
 .tulossa-rivi .tila { font-weight: 600; }
+.tulossa-lista .tulossa-rivi { border-left: 3px solid var(--korostus); border-top: 0; padding: 10px 0 10px 12px; margin: 12px 0; }
+.tulossa-laatikko { display: block; border: 1px solid var(--korostus); border-radius: 10px; padding: 10px 14px; margin: 14px 0 4px; text-decoration: none; color: var(--teksti); }
+.tulossa-laatikko strong { display: block; color: var(--korostus); }
+.tulossa-laatikko span { font-size: .92rem; color: var(--toissijainen); }
+.tulossa-linkit { margin-top: 30px; }
+.tulossa-linkit p { color: var(--toissijainen); font-size: .95rem; margin: 0; }

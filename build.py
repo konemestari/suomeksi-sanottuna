@@ -97,11 +97,9 @@ def tulossa_osio(asiat, kunnat, nayta_kunta):
   <h3><a href="{esc(t['url'])}">{esc(t['otsikko'])}</a></h3>
   <p>{inline(t['kuvaus'])}</p>
 </article>""")
-    return f"""<section class="tulossa">
-  <h2 class="osio">Tulossa päätettäväksi</h2>
-  <p class="huomio">Nämä ovat esityslistan ehdotuksia. Päätös voi vielä muuttua kokouksessa. Kun päätös on tehty, siitä kirjoitetaan juttu.</p>
-  <div class="lista">{''.join(rivit)}</div>
-</section>"""
+    return f"""<p class="huomio">Nämä ovat kokousten esityslistoilta poimittuja ehdotuksia. Mikään niistä ei ole vielä päätös, ja kokous voi muuttaa niitä. Kun päätös on tehty, siitä kirjoitetaan juttu.</p>
+<div class="tulossa-lista">{''.join(rivit)}</div>
+<p class="tyhja-tulossa" hidden>Tällä hetkellä ei ole tiedossa tulevia asioita.</p>"""
 
 
 def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi="website", aktiivinen=None):
@@ -206,7 +204,11 @@ def main():
   <div class="lista">{''.join(rivi(n, kunnat, aiheet, '') for n in nostot[:30])}</div>
   <p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>
 </section>
-{tulossa_osio(kaikki_tulossa, kunnat, True)}"""
+<section class="tulossa-linkit">
+  <h2 class="osio">Tulossa päätettäväksi</h2>
+  <p>Mistä kunnassasi päätetään seuraavaksi? Tulevat asiat on koottu kunnittain.</p>
+  <nav class="kuntalista">{''.join(f'<a class="kuntanappi" href="{k["slug"]}/tulossa.html">{esc(k["nimi"])}</a>' for k in KUNNAT)}</nav>
+</section>"""
     (OUT / "index.html").write_text(sivu(f"{SITE_NAME} – {TAGLINE}", etusivu, "", aktiivinen=""), encoding="utf-8")
 
     # Kuntasivut ja juttusivut
@@ -220,13 +222,23 @@ def main():
         kuntasivu = f"""<div data-tallenna-kunta="{k['slug']}" data-kunta-nimi="{esc(k['nimi'])}"></div>
 <h1>{esc(otsikko)}</h1>
 <p class="ingressi">{esc(k['genetiivi'])} päätökset selkokielellä. Alkuperäiset asiakirjat löytyvät {esc(k['genetiivi'])} <a href="{esc(k['lahde'])}">päätösjulkaisusta</a>.</p>
+<a class="tulossa-laatikko" href="tulossa.html"><strong>Tulossa päätettäväksi</strong><span>Mistä {esc(k['nimi'])} päättää seuraavaksi →</span></a>
+<h2 class="osio">Päätetyt</h2>
 {aihenapit(aiheet_lista)}
 <div class="lista">{''.join(rivi(n, kunnat, aiheet, '../') for n in omat)}</div>
-<p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>
-{tulossa_osio([t for t in kaikki_tulossa if t["kunta"] == k["slug"]], kunnat, False)}"""
+<p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>"""
         (kansio / "index.html").write_text(
             sivu(otsikko, kuntasivu, "../", f"{k['genetiivi']} päätökset selkokielellä",
                  f"{BASE_URL}/{k['slug']}/", aktiivinen=k["slug"]), encoding="utf-8")
+
+        tsivu = f"""<div data-tallenna-kunta="{k['slug']}" data-kunta-nimi="{esc(k['nimi'])}"></div>
+<p class="meta"><a class="kunta" href="index.html">{esc(otsikko)}</a></p>
+<h1>Tulossa päätettäväksi: {esc(k['nimi'])}</h1>
+{tulossa_osio([t for t in kaikki_tulossa if t["kunta"] == k["slug"]], kunnat, False) or '<p>Tällä hetkellä ei ole tiedossa tulevia asioita.</p>'}"""
+        (kansio / "tulossa.html").write_text(
+            sivu(f"Tulossa päätettäväksi: {k['nimi']} – {SITE_NAME}", tsivu, "../",
+                 f"Mistä {k['nimi']} päättää seuraavaksi", f"{BASE_URL}/{k['slug']}/tulossa.html",
+                 aktiivinen=k["slug"]), encoding="utf-8")
 
         for n in omat:
             lahteet = "".join(f'<li><a href="{esc(l["url"])}">{esc(l["nimi"])}</a></li>' for l in n["lahteet"])
