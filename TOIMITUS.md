@@ -37,3 +37,7 @@ Raporttiin kirjataan aina palautteiden tiivistelmä: montako tuli, mitä niissä
 ## Ensimmäinen ajo
 
 `tila/kasitellyt.json` on tyhjä. Ensimmäisellä kerralla käsitellään kunkin kunnan viimeisen 30 päivän pöytäkirjat, ja nykyisten juttujen aiheita ei kirjoiteta uudelleen. Lisäksi jo julkaistut jutut ajetaan faktantarkistuksen läpi, ja virheet korjataan korjausmerkinnällä.
+
+## Takautuva täydennys
+
+`tila/kasitellyt.json`-tiedoston kentässä `taydennys` on aikaväli, jonka pöytäkirjat käsitellään kerran jälkikäteen. Jos `tehty` on `false` **eikä ajo ole ensimmäinen ajo** (eli `kokoukset`-lista ei ole tyhjä), käsittele normaalin työn lisäksi kaikkien kuntien pöytäkirjat ajalta `alku`–`loppu` samoilla säännöillä ja faktantarkistuksella. Merkitse sen jälkeen `tehty: true`. Vanhemmat kokoukset löytyvät toimielinkohtaisista listoista (`…/cgi/DREQUEST.PHP?page=meetings&id=<toimielimen numero>`, numerot kokouslistan sivulta), koska etusivun kokouslista näyttää vain uusimmat. Tulossa-sivuja täydennys ei koske.
