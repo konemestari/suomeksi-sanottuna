@@ -17,6 +17,8 @@ Asukas on keskiössä. Palvelu tehdään asukkaalle, ei kunnalle, puolueille tai
 ## 3. Miten kirjoitetaan
 
 - **Otsikko kertoo, mikä muuttuu**, ei pelkästään sitä, mitä käsiteltiin. Ei klikkiotsikoita, ei kysymysotsikoita juttuihin (Tulossa-sivulla kysymysmuoto käy), ei tunnesanoja.
+- **Hakusanat:** otsikossa ja ingressissä käytetään sanoja, joilla asukas hakisi asiaa: paikan, koulun, tien tai palvelun nimi ja arkikielinen ilmaus (”eskari”, ”kunnallisvero”, ”katutyöt”), ei hallinnon termejä (”vuosiluokan hallinnollinen siirto”). Otsikossa on aina vähintään yksi konkreettinen paikka tai asia. Kunnan nimi lisätään sivun otsikkoon automaattisesti, joten sitä ei tarvitse toistaa jutun otsikossa, ellei se ole luonteva.
+- Otsikon pituus on enintään noin 90 merkkiä, jotta se näkyy hakutuloksissa kokonaan.
 - **Ingressi**: 1–2 virkettä, joissa on olennaisin asia.
 - **Leipäteksti**: lyhyitä kappaleita ja yleiskieltä. Termit selitetään, jos niitä on pakko käyttää (esim. ”asemakaava”, ”tarveselvitys”). Luvut lihavoidaan säästeliäästi.
 - **Mitä tämä tarkoittaa sinulle?**: 1–3 virkettä siitä, kenen arkeen asia vaikuttaa ja miten. Jos vaikutusta ei ole, sanotaan se suoraan.

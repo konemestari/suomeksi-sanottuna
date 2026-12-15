@@ -11,7 +11,7 @@ Ajastettu tehtävä ajaa tämän prosessin kerran päivässä. Ihminen ei hyväk
    - Käsitellyt kokoukset kirjataan tiedostoon `tila/kasitellyt.json`, ettei samaa asiaa käsitellä kahdesti.
 2. **Päivitä Tulossa päätettäväksi:** poista asiat, joiden kokouksesta on julkaistu pöytäkirja, ja lisää uusien esityslistojen asukkaalle tärkeät asiat.
 3. **Valitse jutut** uusista pöytäkirjoista tyylioppaan kohdan 2 mukaan.
-4. **Kirjoita** jutut tiedostoiksi `content/<kunta>/<pvm>-<lyhyt-nimi>.json`. Pvm on kokouksen päivä.
+4. **Kirjoita** jutut tiedostoiksi `content/<kunta>/<pvm>-<lyhyt-nimi>.json`. Pvm on kokouksen päivä. Lisää kenttä `"julkaistu"` (julkaisupäivä, VVVV-KK-PP). Korjauksen yhteydessä lisätään `"muokattu"` samassa muodossa. Hakukoneet käyttävät näitä päivämääriä.
 5. **Faktantarkistus:** jokaisesta jutusta käynnistetään erillinen agentti, joka ei ole nähnyt kirjoitusvaihetta. Se saa jutun JSON-tiedoston, lähdepykälän tekstin ja tyylioppaan. Agentti
    - listaa jokaisen jutun väitteen (luku, päivämäärä, nimi, paikka, päätöksen sisältö) ja merkitsee sen: *lähteessä* / *ei lähteessä* / *ristiriidassa*
    - tarkistaa tyylioppaan säännöt (ehdotus vs. päätös, yksityishenkilöt, puolueet, mielipiteet)

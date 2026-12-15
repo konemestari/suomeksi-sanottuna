@@ -104,7 +104,13 @@ def tulossa_osio(asiat, kunnat, nayta_kunta):
 <p class="tyhja-tulossa" hidden>Tällä hetkellä ei ole tiedossa tulevia asioita.</p>"""
 
 
-def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi="website", aktiivinen=None):
+SIVUKARTTA = []  # (url, lastmod)
+
+
+def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi="website", aktiivinen=None,
+         kuva="jako.png", jsonld=None, lastmod=None):
+    SIVUKARTTA.append((url, lastmod))
+    ld = f'\n<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     return f"""<!DOCTYPE html>
 <html lang="fi">
 <head>
@@ -118,6 +124,11 @@ def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi=
 <meta property="og:type" content="{og_tyyppi}">
 <meta property="og:url" content="{esc(url)}">
 <meta property="og:locale" content="fi_FI">
+<meta property="og:image" content="{BASE_URL}/kuvat/{kuva}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{esc(url)}">{ld}
 <link rel="stylesheet" href="{juuri}tyyli.css">
 </head>
 <body>
@@ -188,6 +199,7 @@ def main():
     for f in ("tyyli.css", "sivu.js"):
         shutil.copy(ROOT / f, OUT / f)
     (OUT / ".nojekyll").write_text("")
+    shutil.copytree(ROOT / "kuvat", OUT / "kuvat")
 
     kaikki_tulossa = []
     for k in kunnat_lista:
@@ -212,7 +224,10 @@ def main():
   <p>Mistä kunnassasi päätetään seuraavaksi? Tulevat asiat on koottu kunnittain.</p>
   <nav class="kuntalista">{''.join(f'<a class="kuntanappi" href="{k["slug"]}/tulossa.html">{esc(k["nimi"])}</a>' for k in KUNNAT)}</nav>
 </section>"""
-    (OUT / "index.html").write_text(sivu(f"{SITE_NAME} – {TAGLINE}", etusivu, "", aktiivinen=""), encoding="utf-8")
+    (OUT / "index.html").write_text(sivu(f"{SITE_NAME} – {TAGLINE}", etusivu, "", aktiivinen="",
+         kuvaus="Mäntsälän, Nurmijärven, Sipoon ja Askolan kuntien päätökset selkokielellä: mitä päätettiin ja mitä se tarkoittaa asukkaalle.",
+         jsonld={"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME,
+                 "url": BASE_URL + "/", "inLanguage": "fi", "description": TAGLINE}), encoding="utf-8")
 
     # Kuntasivut ja juttusivut
     for k in kunnat_lista:
@@ -231,8 +246,10 @@ def main():
 <div class="lista">{''.join(rivi(n, kunnat, aiheet, '../') for n in omat)}</div>
 <p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>"""
         (kansio / "index.html").write_text(
-            sivu(otsikko, kuntasivu, "../", f"{k['genetiivi']} päätökset selkokielellä",
-                 f"{BASE_URL}/{k['slug']}/", aktiivinen=k["slug"]), encoding="utf-8")
+            sivu(f"{k['genetiivi']} kunnan päätökset selkokielellä – {SITE_NAME}", kuntasivu, "../",
+                 f"Mitä {k['genetiivi']} kunnassa päätettiin? {k['genetiivi']} valtuuston, hallituksen ja lautakuntien päätökset selkokielellä.",
+                 f"{BASE_URL}/{k['slug']}/", aktiivinen=k["slug"], kuva=f"jako-{k['slug']}.png",
+                 lastmod=omat[0]["pvm"] if omat else None), encoding="utf-8")
 
         tsivu = f"""<div data-tallenna-kunta="{k['slug']}" data-kunta-nimi="{esc(k['nimi'])}"></div>
 <p class="meta"><a class="kunta" href="index.html">{esc(otsikko)}</a></p>
@@ -241,7 +258,7 @@ def main():
         (kansio / "tulossa.html").write_text(
             sivu(f"Tulossa päätettäväksi: {k['nimi']} – {SITE_NAME}", tsivu, "../",
                  f"Mistä {k['nimi']} päättää seuraavaksi", f"{BASE_URL}/{k['slug']}/tulossa.html",
-                 aktiivinen=k["slug"]), encoding="utf-8")
+                 aktiivinen=k["slug"], kuva=f"jako-{k['slug']}.png"), encoding="utf-8")
 
         for n in omat:
             lahteet = "".join(f'<li><a href="{esc(l["url"])}">{esc(l["nimi"])}</a></li>' for l in n["lahteet"])
@@ -264,7 +281,17 @@ def main():
   <section class="lahteet"><h2>Lähteet</h2><ul>{lahteet}</ul></section>
 </article>"""
             (kansio / f"{n['id']}.html").write_text(
-                sivu(f"{k['nimi']}: {n['otsikko']}", juttu, "../", n["ingressi"], url, "article", aktiivinen=k["slug"]),
+                sivu(f"{k['nimi']}: {n['otsikko']}", juttu, "../", n["ingressi"], url, "article", aktiivinen=k["slug"],
+                     kuva=f"jako-{k['slug']}.png", lastmod=n.get("muokattu", n["pvm"]),
+                     jsonld={"@context": "https://schema.org", "@type": "NewsArticle",
+                             "headline": n["otsikko"][:110], "description": n["ingressi"],
+                             "datePublished": n.get("julkaistu", n["pvm"]),
+                             "dateModified": n.get("muokattu", n.get("julkaistu", n["pvm"])),
+                             "inLanguage": "fi", "mainEntityOfPage": url,
+                             "image": [f"{BASE_URL}/kuvat/jako-{k['slug']}.png"],
+                             "contentLocation": {"@type": "Place", "name": f"{k['nimi']}, Suomi"},
+                             "author": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL + "/"},
+                             "publisher": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL + "/"}}),
                 encoding="utf-8")
 
     # Tietoa-sivu
@@ -292,7 +319,14 @@ def main():
         sivu(f"Miten kunnassa päätetään? – {SITE_NAME}", paatos, "",
              "Kuka kunnassa päättää mistäkin, ja miten asukas voi vaikuttaa.",
              f"{BASE_URL}/paatoksenteko.html"), encoding="utf-8")
-    (OUT / "tietoa.html").write_text(sivu(f"Tietoa – {SITE_NAME}", tietoa, ""), encoding="utf-8")
+    (OUT / "tietoa.html").write_text(sivu(f"Tietoa – {SITE_NAME}", tietoa, "", "Kuka sivua tekee, miten tekstit laaditaan ja tarkistetaan.", f"{BASE_URL}/tietoa.html"), encoding="utf-8")
+
+    xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for u, lm in SIVUKARTTA:
+        xml.append(f"  <url><loc>{esc(u)}</loc>" + (f"<lastmod>{lm}</lastmod>" if lm else "") + "</url>")
+    xml.append("</urlset>")
+    (OUT / "sitemap.xml").write_text("\n".join(xml) + "\n", encoding="utf-8")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}/sitemap.xml\n", encoding="utf-8")
 
     print(f"Valmis: {len(nostot)} juttua, {sum(1 for k in kunnat_lista if k['tila'] == 'mukana')} kuntaa -> {OUT}")
 
