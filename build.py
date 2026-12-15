@@ -68,12 +68,18 @@ KUNNAT = []  # täytetään main()-funktiossa
 
 
 def kuntapalkki(juuri, aktiivinen):
-    """Kuntavalinta jokaisen sivun yläreunaan. aktiivinen: kunnan slug, '' = kaikki."""
-    napit = [f'<a class="kuntanappi{' valittu' if aktiivinen == '' else ''}" data-kunta="" href="{juuri}index.html?kaikki">Kaikki kunnat</a>']
-    for k in KUNNAT:
+    """Kuntavalinta jokaisen sivun yläreunaan: yksi painike, josta aukeaa kuntalista.
+    aktiivinen: kunnan slug, '' = kaikki, None = ei valintaa."""
+    valittu = next((k["nimi"] for k in KUNNAT if k["slug"] == aktiivinen), "Kaikki kunnat")
+    napit = [f'<a class="kuntanappi kaikki{' valittu' if aktiivinen == '' else ''}" data-kunta="" href="{juuri}index.html?kaikki">Kaikki kunnat</a>']
+    for k in sorted(KUNNAT, key=lambda k: k["nimi"]):
         luokka = " valittu" if aktiivinen == k["slug"] else ""
-        napit.append(f'<a class="kuntanappi{luokka}" data-kunta="{k["slug"]}" href="{juuri}{k["slug"]}/index.html">{esc(k["nimi"])}</a>')
-    return f'<nav class="kuntalista" aria-label="Valitse kunta">{"".join(napit)}</nav>'
+        nyky = ' aria-current="page"' if aktiivinen == k["slug"] else ""
+        napit.append(f'<a class="kuntanappi{luokka}" data-kunta="{k["slug"]}" href="{juuri}{k["slug"]}/index.html"{nyky}>{esc(k["nimi"])}</a>')
+    return f"""<details class="kuntavalinta">
+  <summary><span class="kv-otsake">Kunta:</span> <span class="kv-nimi">{esc(valittu)}</span><span class="kv-nuoli" aria-hidden="true"></span></summary>
+  <nav class="kv-paneeli" aria-label="Valitse kunta">{"".join(napit)}</nav>
+</details>"""
 
 
 def palautelomake(url, otsikko="", oletus="virhe"):

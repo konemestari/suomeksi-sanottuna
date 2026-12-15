@@ -78,8 +78,25 @@ h1 { font-size: 1.55rem; line-height: 1.25; margin: 22px 0 8px; }
 .lahteet { font-size: .9rem; }
 
 footer { border-top: 1px solid var(--raja); margin-top: 40px; padding-top: 12px; padding-bottom: 40px; font-size: .85rem; color: var(--toissijainen); }
-.ylapalkki .kuntalista { margin: 10px 0 0; gap: 6px; }
-.ylapalkki .kuntanappi { white-space: nowrap; font-size: .88rem; padding: 5px 12px; }
+/* Kuntavalinta: yksi painike, josta aukeaa kuntalista */
+.kuntavalinta { position: relative; margin: 10px 0 0; }
+.kuntavalinta summary {
+  display: inline-flex; align-items: center; gap: 6px; list-style: none; cursor: pointer;
+  font-size: .95rem; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--korostus); color: var(--korostus);
+}
+.kuntavalinta summary::-webkit-details-marker { display: none; }
+.kuntavalinta .kv-otsake { color: var(--toissijainen); }
+.kuntavalinta .kv-nimi { font-weight: 600; }
+.kuntavalinta .kv-nuoli { width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); margin: -3px 2px 0 4px; transition: transform .15s; }
+.kuntavalinta[open] .kv-nuoli { transform: rotate(225deg); margin-top: 3px; }
+.kuntavalinta[open] summary { background: var(--korostus-tausta); }
+.kv-paneeli {
+  position: absolute; z-index: 10; top: calc(100% + 6px); left: 0; width: min(340px, calc(100vw - 32px));
+  display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 10px;
+  background: var(--tausta, #fff); border: 1px solid var(--raja); border-radius: 12px; box-shadow: 0 6px 24px rgba(0,0,0,.14);
+}
+.kv-paneeli .kuntanappi { text-align: center; padding: 9px 10px; font-size: .95rem; }
+.kv-paneeli .kaikki { grid-column: 1 / -1; }
 /* Koko rivi avaa jutun, ei vain otsikko */
 .rivi { position: relative; }
 .rivi h2 a::after { content: ""; position: absolute; inset: 0; }

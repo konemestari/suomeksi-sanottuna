@@ -10,6 +10,13 @@
   var merkki = document.querySelector("[data-tallenna-kunta]");
   if (merkki) tallenna({ slug: merkki.dataset.tallennaKunta, nimi: merkki.dataset.kuntaNimi });
 
+  // Kuntavalinta: sulkeutuu, kun napautetaan muualle tai painetaan Esc.
+  var kv = document.querySelector(".kuntavalinta");
+  if (kv) {
+    document.addEventListener("click", function (e) { if (kv.open && !kv.contains(e.target)) kv.open = false; });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && kv.open) { kv.open = false; kv.querySelector("summary").focus(); } });
+  }
+
   var valittuKunta = "";
   var valittuAihe = "";
 
@@ -25,7 +32,10 @@
       if (ok) nakyvia++;
     });
     var tyhja = document.querySelector(".tyhja");
-    if (tyhja) tyhja.hidden = juttuja > 0;
+    if (tyhja) {
+      tyhja.hidden = juttuja > 0;
+      tyhja.textContent = valittuAihe ? "Tästä aiheesta ei ole vielä juttuja." : "Juttuja ei ole vielä.";
+    }
   }
 
   // "Kaikki kunnat" unohtaa muistetun kunnan.
@@ -40,11 +50,13 @@
     oma.hidden = false;
     document.querySelectorAll(".kuntanappi.valittu").forEach(function (n) { n.classList.remove("valittu"); });
     document.querySelector('.kuntanappi[data-kunta="' + muisti.slug + '"]').classList.add("valittu");
+    if (kv) kv.querySelector(".kv-nimi").textContent = muisti.nimi;
     oma.querySelector("[data-unohda]").addEventListener("click", function () {
       unohda();
       valittuKunta = "";
       oma.hidden = true;
       document.querySelectorAll(".kuntanappi").forEach(function (n) { n.classList.toggle("valittu", n.dataset.kunta === ""); });
+      if (kv) kv.querySelector(".kv-nimi").textContent = "Kaikki kunnat";
       paivita();
     });
   }
