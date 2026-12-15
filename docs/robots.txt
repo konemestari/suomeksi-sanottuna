@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://konemestari.github.io/suomeksi-sanottuna/sitemap.xml
+Sitemap: https://suomeksisanottuna.fi/sitemap.xml

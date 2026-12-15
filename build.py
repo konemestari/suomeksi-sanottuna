@@ -24,7 +24,7 @@ JULKAISIJA = "Olavi Sorvari"
 # GoatCounter-kävijälaskurin tunnus (esim. "suomeksisanottuna"). Tyhjä = ei laskuria.
 GOATCOUNTER = ""
 # Sivuston juuriosoite. Vaihdetaan omaan verkkotunnukseen, kun se on hankittu.
-BASE_URL = "https://konemestari.github.io/suomeksi-sanottuna"
+BASE_URL = "https://suomeksisanottuna.fi"
 
 KUUKAUDET = ["tammikuuta", "helmikuuta", "maaliskuuta", "huhtikuuta", "toukokuuta",
              "kesäkuuta", "heinäkuuta", "elokuuta", "syyskuuta", "lokakuuta",
