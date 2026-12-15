@@ -76,6 +76,28 @@ def kuntapalkki(juuri, aktiivinen):
     return f'<nav class="kuntalista" aria-label="Valitse kunta">{"".join(napit)}</nav>'
 
 
+def palautelomake(url, otsikko="", oletus="virhe"):
+    valinta = lambda t: " selected" if t == oletus else ""
+    return f"""<details class="palaute"{' open' if oletus == 'muu' else ''}>
+  <summary>{'Huomasitko virheen? Kerro meille' if oletus == 'virhe' else 'Lähetä palautetta'}</summary>
+  <form class="palautelomake" data-sivu="{esc(url)}" data-otsikko="{esc(otsikko)}">
+    <label>Aihe
+      <select name="tyyppi"><option value="virhe"{valinta('virhe')}>Virhe jutussa</option><option value="muu"{valinta('muu')}>Muu palaute</option></select>
+    </label>
+    <label>Viesti
+      <textarea name="viesti" rows="4" maxlength="3000" required placeholder="Mikä kohta on väärin, ja mitä alkuperäisessä asiakirjassa lukee?"></textarea>
+    </label>
+    <label>Yhteystieto (vapaaehtoinen)
+      <input name="yhteys" maxlength="200" placeholder="Sähköposti, jos haluat vastauksen">
+    </label>
+    <input class="piilo" name="kotisivu" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="nappi" type="submit">Lähetä</button>
+    <p class="palaute-tila" role="status"></p>
+    <p class="pieni">Palaute tallennetaan yksityiseen arkistoon ja käytetään vain sivuston korjaamiseen ja kehittämiseen. <a href="{BASE_URL}/tietoa.html#tietosuoja">Tietosuoja</a></p>
+  </form>
+</details>"""
+
+
 def laskuri():
     if not GOATCOUNTER:
         return ""
@@ -279,6 +301,7 @@ def main():
     <button class="nappi" data-jaa data-url="{esc(url)}" data-otsikko="{esc(n['otsikko'])}">Jaa</button>
   </div>
   <section class="lahteet"><h2>Lähteet</h2><ul>{lahteet}</ul></section>
+  {palautelomake(url, n['otsikko'])}
 </article>"""
             (kansio / f"{n['id']}.html").write_text(
                 sivu(f"{k['nimi']}: {n['otsikko']}", juttu, "../", n["ingressi"], url, "article", aktiivinen=k["slug"],
@@ -304,12 +327,14 @@ def main():
 <p>Kaikki perustuu kuntien omiin, julkisiin pöytäkirjoihin ja viranhaltijapäätöksiin. Jokaisessa jutussa on linkki alkuperäiseen asiakirjaan.</p>
 <h2>Miten tekstit tehdään?</h2>
 <p>Tekoäly kirjoittaa tekstit, ja erillinen tekoälytarkistaja vertaa jokaisen luvun, päivämäärän, nimen ja väitteen alkuperäiseen asiakirjaan ennen julkaisua. Juttua ei julkaista, jos tarkistuksessa jää epäselvyyksiä. Tekoäly voi silti erehtyä, ja myös pöytäkirjoissa on joskus virheitä. Alkuperäinen asiakirja on aina ratkaiseva.</p>
-<h2>Korjaukset</h2>
-<p>Virheet korjataan heti, kun ne huomataan, ja korjaus merkitään näkyvästi juttuun.</p>
+<h2>Korjaukset ja oikaisut</h2>
+<p>Virheet korjataan heti, kun ne huomataan, ja korjaus merkitään näkyvästi juttuun. Jos huomaat virheen, käytä jutun alla olevaa lomaketta tai alla olevaa palautelomaketta. Kerro, mikä kohta on väärin. Oikaisupyynnöt käsitellään sananvapauslain mukaisesti.</p>
 <h2>Puolueettomuus</h2>
 <p>Sivusto ei ota kantaa päätöksiin eikä suosi ketään. Valtuustoaloitteiden yhteydessä kerrotaan aloitteen tehneet puolueet, koska se on julkista tietoa ja auttaa ymmärtämään, kuka asiaa on vienyt eteenpäin. Yksityishenkilöiden nimiä ei nosteta otsikoihin.</p>
 <h2>Mitä sivulla ei ole?</h2>
 <p>Toistaiseksi mukana ovat vain kuntien omat päätökset. Hyvinvointialueen, kuntayhtymien ja kunnan yhtiöiden päätöksiä ei vielä käsitellä.</p>
+<h2 id="tietosuoja">Tietosuoja</h2>
+<p>Kun lähetät palautetta, viesti, valitsemasi aihe, sivu, jolta lähetit sen, ja antamasi yhteystieto tallennetaan yksityiseen arkistoon. Tietoja käytetään vain palautteen käsittelyyn, virheiden korjaamiseen ja tarvittaessa sinulle vastaamiseen. Yhteystieto on vapaaehtoinen. Tietoja ei luovuteta eteenpäin. Palaute käsitellään osin tekoälyn avulla. Rekisterinpitäjä on julkaisija. Voit pyytää omien tietojesi poistamista palautelomakkeella.</p>
 <h2>Muistaako sivu minut?</h2>
 <p>Sivu muistaa vain viimeksi katsomasi kunnan, jotta näet sen uutiset ensin. Tieto on tallessa vain omassa selaimessasi, eikä sitä lähetetä minnekään. Sivulla ei ole mainoksia.</p>""" + ("""
 <h2>Kävijämäärät</h2>
@@ -323,6 +348,7 @@ def main():
         sivu(f"Sivua ei löytynyt – {SITE_NAME}", (ROOT / "sivut" / "404.html").read_text(encoding="utf-8"),
              BASE_URL + "/", url=f"{BASE_URL}/404.html"), encoding="utf-8")
     SIVUKARTTA.pop()
+    tietoa += "<h2>Palaute</h2>" + palautelomake(f"{BASE_URL}/tietoa.html", "Tietoa-sivu", "muu")
     (OUT / "tietoa.html").write_text(sivu(f"Tietoa – {SITE_NAME}", tietoa, "", "Kuka sivua tekee, miten tekstit laaditaan ja tarkistetaan.", f"{BASE_URL}/tietoa.html"), encoding="utf-8")
 
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

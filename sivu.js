@@ -73,6 +73,28 @@
 
   paivita();
 
+  // Palautelomake: lähetys /api/palaute-osoitteeseen.
+  var alku = Date.now();
+  document.querySelectorAll(".palautelomake").forEach(function (f) {
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var tila = f.querySelector(".palaute-tila"), nappi = f.querySelector("button");
+      nappi.disabled = true; tila.textContent = "Lähetetään…";
+      fetch("/api/palaute", {
+        method: "POST", headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          tyyppi: f.tyyppi.value, viesti: f.viesti.value, yhteys: f.yhteys.value,
+          kotisivu: f.kotisivu.value, sivu: f.dataset.sivu, otsikko: f.dataset.otsikko,
+          aika: Date.now() - alku
+        })
+      }).then(function (r) { return r.json(); }).then(function (d) {
+        if (d.ok) { f.reset(); tila.textContent = "Kiitos! Palaute on vastaanotettu."; }
+        else { tila.textContent = d.virhe || "Lähetys epäonnistui."; }
+      }).catch(function () { tila.textContent = "Lähetys epäonnistui. Yritä myöhemmin uudelleen."; })
+        .then(function () { nappi.disabled = false; });
+    });
+  });
+
   // Jaa-nappi: puhelimen oma jakovalikko, muuten linkki leikepöydälle.
   document.querySelectorAll("[data-jaa]").forEach(function (nappi) {
     nappi.addEventListener("click", function () {

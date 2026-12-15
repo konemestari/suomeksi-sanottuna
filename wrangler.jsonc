@@ -1,10 +1,17 @@
 {
-  // Cloudflare Workers -julkaisu: palvelee valmiin sivuston docs/-kansiosta.
+  // Cloudflare Workers -julkaisu: palvelee valmiin sivuston docs/-kansiosta
+  // ja käsittelee palautteen (src/index.js).
   "name": "suomeksi-sanottuna",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./docs",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    "PALAUTE_REPO": "konemestari/suomeksi-sanottuna-palaute"
   }
 }

@@ -97,3 +97,14 @@ main > .huomio, .huomio { font-size: .88rem; color: var(--toissijainen); backgro
 .tulossa-linkit { margin-top: 30px; }
 .tulossa-linkit p { color: var(--toissijainen); font-size: .95rem; margin: 0; }
 .korjaus { font-size: .9rem; background: var(--korostus-tausta); border-radius: 8px; padding: 8px 12px; }
+.palaute { margin: 22px 0 8px; border-top: 1px solid var(--raja); padding-top: 12px; }
+.palaute summary { cursor: pointer; color: var(--korostus); font-weight: 600; }
+.palautelomake label { display: block; margin: 12px 0 0; font-size: .92rem; }
+.palautelomake select, .palautelomake textarea, .palautelomake input {
+  display: block; width: 100%; margin-top: 4px; font: inherit; font-size: 1rem; padding: 8px 10px;
+  border: 1px solid var(--raja); border-radius: 8px; background: var(--tausta); color: var(--teksti);
+}
+.palautelomake .nappi { margin-top: 12px; }
+.palautelomake .piilo { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.palaute-tila { font-weight: 600; }
+.pieni { font-size: .8rem; color: var(--toissijainen); }

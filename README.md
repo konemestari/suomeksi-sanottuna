@@ -39,6 +39,9 @@ Juttuja tehdään vain pöytäkirjoista eli jo tehdyistä päätöksistä, ei es
 
 ## Ennen julkista julkaisua
 
-- Palautekanava jokaiseen juttuun ("Huomasitko virheen?")
 - Oma verkkotunnus (päivitä `BASE_URL`)
 - Kävijälaskuri: aseta `GOATCOUNTER`-tunnus `build.py`:ssä
+
+## Palaute
+
+Lomake lähettää viestin Workerille (`src/index.js`, polku `/api/palaute`), joka tallentaa sen yksityiseen repoon `konemestari/suomeksi-sanottuna-palaute` issueksi. Worker tarvitsee Cloudflaressa salaisuuden `GITHUB_TOKEN` (fine-grained token, vain palaute-repo, oikeus Issues: Read and write).
