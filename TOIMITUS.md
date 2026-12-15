@@ -14,7 +14,7 @@ Ajastettu tehtävä ajaa tämän prosessin kerran päivässä. Ihminen ei hyväk
 4. **Kirjoita** jutut tiedostoiksi `content/<kunta>/<pvm>-<lyhyt-nimi>.json`. Pvm on kokouksen päivä. Lisää kenttä `"julkaistu"` (julkaisupäivä, VVVV-KK-PP). Korjauksen yhteydessä lisätään `"muokattu"` samassa muodossa. Hakukoneet käyttävät näitä päivämääriä.
 5. **Faktantarkistus:** jokaisesta jutusta käynnistetään erillinen agentti, joka ei ole nähnyt kirjoitusvaihetta. Se saa jutun JSON-tiedoston, lähdepykälän tekstin ja tyylioppaan. Agentti
    - listaa jokaisen jutun väitteen (luku, päivämäärä, nimi, paikka, päätöksen sisältö) ja merkitsee sen: *lähteessä* / *ei lähteessä* / *ristiriidassa*
-   - tarkistaa tyylioppaan säännöt (ehdotus vs. päätös, yksityishenkilöt, puolueet, mielipiteet)
+   - tarkistaa tyylioppaan säännöt (ehdotus vs. päätös, yksityishenkilöt, puolueet, mielipiteet, ”Mitä tämä tarkoittaa sinulle?” -osion ymmärrettävyys pelkän otsikon ja ingressin perusteella)
    - palauttaa tuloksen OK tai listan poikkeamista.
 6. **Korjaa ja tarkista uudelleen** kerran. Jos poikkeamia on vielä, **juttua ei julkaista**. Se kirjataan tiedostoon `tila/hylatyt.md` syineen.
 7. **Rakenna ja testaa:** `python3 build.py`, ja varmista, ettei sivuilla ole JavaScript-virheitä.

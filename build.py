@@ -291,8 +291,8 @@ def main():
   <p class="meta"><a class="kunta" href="index.html">{esc(k['nimi'])}</a> · {esc(n['toimielin'])} {esc(n['pykala'])} · {pvm_teksti(n['pvm'])}</p>
   <h1>{esc(n['otsikko'])}</h1>
   <p class="ingressi">{inline(n['ingressi'])}</p>
-  {kappaleet(n['teksti'])}
   <aside class="merkitys"><h2>Mitä tämä tarkoittaa sinulle?</h2><p>{inline(n['merkitys'])}</p></aside>
+  {kappaleet(n['teksti'])}
   {f'<p class="korjaus"><strong>Korjaus:</strong> {inline(n["korjaus"])}</p>' if n.get("korjaus") else ""}
   <p class="aihemerkit">{aihelinkit}</p>
   <div class="toiminnot">

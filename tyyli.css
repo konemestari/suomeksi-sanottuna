@@ -62,7 +62,7 @@ h1 { font-size: 1.55rem; line-height: 1.25; margin: 22px 0 8px; }
 .tyhja { color: var(--toissijainen); }
 
 .juttu .meta { margin-top: 18px; }
-.merkitys { background: var(--korostus-tausta); border-radius: 10px; padding: 12px 16px; margin: 18px 0; }
+.merkitys { background: var(--korostus-tausta); border-radius: 10px; padding: 12px 16px; margin: 14px 0 20px; }
 .merkitys h2 { font-size: 1rem; margin: 0 0 4px; color: var(--korostus); }
 .merkitys p { margin: 0; }
 .juttu ul { padding-left: 20px; }
