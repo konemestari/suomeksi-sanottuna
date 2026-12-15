@@ -16,6 +16,8 @@ Asukas on keskiössä. Palvelu tehdään asukkaalle, ei kunnalle, puolueille tai
 
 ## 3. Miten kirjoitetaan
 
+- **Sävy on ammattimainen, ymmärrettävä ja kansantajuinen.** Kirjoita kuin hyvä paikallislehden toimittaja: asiallisesti, selkeästi ja lukijaa kunnioittaen. Ei virkakieltä, mutta ei myöskään puhekieltä, sloganeita, huudahduksia, vitsejä tai ”meidän” korostamista. Sama koskee sivuston kiinteitä tekstejä, kuten alatunnistetta, lomakkeita ja Tietoa-sivua.
+
 - **Otsikko kertoo, mikä muuttuu**, ei pelkästään sitä, mitä käsiteltiin. Ei klikkiotsikoita, ei kysymysotsikoita juttuihin (Tulossa-sivulla kysymysmuoto käy), ei tunnesanoja.
 - **Hakusanat:** otsikossa ja ingressissä käytetään sanoja, joilla asukas hakisi asiaa: paikan, koulun, tien tai palvelun nimi ja arkikielinen ilmaus (”eskari”, ”kunnallisvero”, ”katutyöt”), ei hallinnon termejä (”vuosiluokan hallinnollinen siirto”). Otsikossa on aina vähintään yksi konkreettinen paikka tai asia. Kunnan nimi lisätään sivun otsikkoon automaattisesti, joten sitä ei tarvitse toistaa jutun otsikossa, ellei se ole luonteva.
 - Otsikon pituus on enintään noin 90 merkkiä, jotta se näkyy hakutuloksissa kokonaan.
