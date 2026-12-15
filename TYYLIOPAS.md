@@ -24,7 +24,7 @@ Asukas on keskiössä. Palvelu tehdään asukkaalle, ei kunnalle, puolueille tai
 - **Ingressi**: 1–2 virkettä, joissa on olennaisin asia.
 - **Leipäteksti**: lyhyitä kappaleita ja yleiskieltä. Termit selitetään, jos niitä on pakko käyttää (esim. ”asemakaava”, ”tarveselvitys”). Luvut lihavoidaan säästeliäästi.
 - **Mitä tämä tarkoittaa sinulle?**: 1–3 virkettä siitä, kenen arkeen asia vaikuttaa ja miten. Jos vaikutusta ei ole, sanotaan se suoraan. Osio näkyy heti ingressin jälkeen ennen leipätekstiä, joten sen pitää olla ymmärrettävä pelkän otsikon ja ingressin perusteella. Se ei saa viitata leipätekstin asioihin, joita lukija ei vielä tiedä (esim. ”edellä mainittu”, ”listalla oleva”).
-- Pituus on 150–350 sanaa. Lista on sallittu, kun asioita on monta.
+- Pituustavoite on 150–350 sanaa. Lyhyempi on sallittu, jos asiassa ei ole enempää kerrottavaa; täytettä ei lisätä. Lista on sallittu, kun asioita on monta.
 - Päivämäärät kirjoitetaan muodossa 7.12.2026 ja rahasummat muodossa 561 357 euroa. Isot summat voi pyöristää (noin 10,5 miljoonaa euroa), jos tarkka luku on myös tekstissä tai lähteessä.
 
 ## 4. Faktat

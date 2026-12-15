@@ -10,13 +10,14 @@ Ajastettu tehtävä ajaa tämän prosessin kerran päivässä. Ihminen ei hyväk
    - viranhaltijapäätökset `…?page=official_frames`
    - Käsitellyt kokoukset kirjataan tiedostoon `tila/kasitellyt.json`, ettei samaa asiaa käsitellä kahdesti.
 2. **Päivitä Tulossa päätettäväksi:** poista asiat, joiden kokouksesta on julkaistu pöytäkirja, ja lisää uusien esityslistojen asukkaalle tärkeät asiat.
-3. **Valitse jutut** uusista pöytäkirjoista tyylioppaan kohdan 2 mukaan.
+3. **Valitse jutut** uusista pöytäkirjoista tyylioppaan kohdan 2 mukaan. Ota mukaan myös `tila/hylatyt.md`-tiedoston jutut, joihin on merkitty, että ne kirjoitetaan uudelleen, ja poista merkintä, kun juttu on julkaistu.
 4. **Kirjoita** jutut tiedostoiksi `content/<kunta>/<pvm>-<lyhyt-nimi>.json`. Pvm on kokouksen päivä. Lisää kenttä `"julkaistu"` (julkaisupäivä, VVVV-KK-PP). Korjauksen yhteydessä lisätään `"muokattu"` samassa muodossa. Hakukoneet käyttävät näitä päivämääriä.
 5. **Faktantarkistus:** jokaisesta jutusta käynnistetään erillinen agentti, joka ei ole nähnyt kirjoitusvaihetta. Se saa jutun JSON-tiedoston, lähdepykälän tekstin ja tyylioppaan. Agentti
-   - listaa jokaisen jutun väitteen (luku, päivämäärä, nimi, paikka, päätöksen sisältö) ja merkitsee sen: *lähteessä* / *ei lähteessä* / *ristiriidassa*
+   - listaa jokaisen jutun väitteen (luku, päivämäärä, nimi, paikka, päätöksen sisältö) ja merkitsee sen: *lähteessä* / *ei lähteessä* / *ristiriidassa* / *päätelmä* (kirjoittajan oma päättely, jota lähteessä ei sanota suoraan, esim. valmistelu esitettynä päätöksenä tai seuraus, jota lähde ei mainitse). Päätelmä on poikkeama. Otsikko, ingressi ja ”Mitä tämä tarkoittaa sinulle?” -osio tarkistetaan yhtä tiukasti kuin muu teksti.
    - tarkistaa tyylioppaan säännöt (ehdotus vs. päätös, yksityishenkilöt, puolueet, mielipiteet, ”Mitä tämä tarkoittaa sinulle?” -osion ymmärrettävyys pelkän otsikon ja ingressin perusteella)
    - palauttaa tuloksen OK tai listan poikkeamista.
-6. **Korjaa ja tarkista uudelleen** kerran. Jos poikkeamia on vielä, **juttua ei julkaista**. Se kirjataan tiedostoon `tila/hylatyt.md` syineen.
+6. **Korjaa ja tarkista uudelleen** kerran. Jos faktapoikkeamia (*ei lähteessä*, *ristiriidassa*, *päätelmä*) tai puolueettomuuteen, yksityishenkilöihin tai mielipiteisiin liittyviä poikkeamia on vielä, **juttua ei julkaista**. Se kirjataan tiedostoon `tila/hylatyt.md` syineen. Pituus ja muut muotoseikat ovat tavoitteita: ne korjataan, jos voidaan, mutta ne eivät estä julkaisua.
+   - Tarkistuksen tulokset ovat toimituksen sisäistä aineistoa. Niitä ei näytetä sivustolla eikä tallenneta `content/`- tai `docs/`-kansioon. Lukijalle näkyy vain korjausmerkintä, kun julkaistua juttua korjataan.
 7. **Rakenna ja testaa:** `python3 build.py`, ja varmista, ettei sivuilla ole JavaScript-virheitä.
 8. **Julkaise:** commit ja push main-haaraan. Commit-viestiin listataan uudet jutut ja Tulossa-muutokset.
 9. **Raportti:** lyhyt yhteenveto siitä, mitä julkaistiin, mitä hylättiin ja miksi.
