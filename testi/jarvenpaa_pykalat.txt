@@ -1,0 +1,20 @@
+$ python3 tools/hae_cloudnc.py pykalat https://jarvenpaa.cloudnc.fi/fi-FI/Toimielimet/Kaupunginhallitus/Kokous_14122026
+Tila: Pöytäkirja on tarkastettu
+Pöytäkirja PDF: https://jarvenpaa.cloudnc.fi/download/noname/{e48376c2-c578-4bd1-a173-d630c4aac820}/81257
+§ 329 Kokouksen laillisuus ja päätösvaltaisuus sekä pöytäkirjan tarkastaminen	https://jarvenpaa.cloudnc.fi/fi-FI/content/47300/16685
+§ 330 Ilmoitusasiat	https://jarvenpaa.cloudnc.fi/fi-FI/content/47301/16685
+§ 331 Kaupunginvaltuuston päätösten täytäntöönpano	https://jarvenpaa.cloudnc.fi/fi-FI/content/47298/16685
+§ 332 Kiinteistön 186-401-0011-0146 määräalan luovutuspäätös (Soolokuja)	https://jarvenpaa.cloudnc.fi/fi-FI/content/47309/16685
+§ 333 Oikaisuvaatimus / KH § 313 Mestaritoiminta Oy_n väliaikainen palvelusopimus 1.1.2027 alkaen	https://jarvenpaa.cloudnc.fi/fi-FI/content/47307/16685
+§ 334 Muutos vuoden 2026 valtionosuuspäätökseen	https://jarvenpaa.cloudnc.fi/fi-FI/content/47312/16685
+§ 335 Kiinteistö Oy Järvenpään Terveystalon lainan 2026 takauksen yksilöinti	https://jarvenpaa.cloudnc.fi/fi-FI/content/47302/16685
+§ 336 Järvenpään Veden ja Järvenpään kaupungin palvelusopimus vuodelle 2027	https://jarvenpaa.cloudnc.fi/fi-FI/content/47303/16685
+§ 337 Järvenpään kaupungin ja Keski-Uudenmaan työllisyysalueen palvelusopimus vuodelle 2027	https://jarvenpaa.cloudnc.fi/fi-FI/content/47304/16685
+§ 338 Nuorisovaltuustovaalien tulosten vahvistaminen	https://jarvenpaa.cloudnc.fi/fi-FI/content/47305/16685
+§ 339 Ero luottamustehtävästä / Valariutta Tomi	https://jarvenpaa.cloudnc.fi/fi-FI/content/47306/16685
+§ 340 Ero luottamustehtävästä / Satu Lumme	https://jarvenpaa.cloudnc.fi/fi-FI/content/47308/16685
+§ 341 Yhtiökokouskutsu 21.12.2026 / Numera Palvelut Oy (Sarastia)	https://jarvenpaa.cloudnc.fi/fi-FI/content/47310/16685
+§ 342 Valtuustoaloite / Selvitys kävelykadun osittaisesta avaamisesta yksisuuntaiselle ajoneuvoliikenteelle	https://jarvenpaa.cloudnc.fi/fi-FI/content/47311/16685
+§ 343 Kuntalain 92 §:n mukaista ottomenettelyä varten saapuneet pöytäkirjat ja päätökset	https://jarvenpaa.cloudnc.fi/fi-FI/content/47299/16685
+§ 344 Lisäpykälä / Opetuksen ja kasvatuksen sekä Hyvinvoinnin palvelualueen palvelualuejohtajan viransijaisuus (lisäpykälä)	https://jarvenpaa.cloudnc.fi/fi-FI/content/47313/16685
+[poistumiskoodi 0]

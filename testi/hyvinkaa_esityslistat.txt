@@ -1,0 +1,2 @@
+$ python3 tools/hae_ktweb.py esityslistat asianhallintavhp.hyvinkaa.fi 6859
+[poistumiskoodi 0]

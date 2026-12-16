@@ -1,0 +1,4 @@
+$ python3 tools/hae_ktweb.py teksti https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105343
+ISAPI File Transfer 
+ Tiedosto ei ole saatavilla - Filen är inte tillgänglig - File is not available
+[poistumiskoodi 0]

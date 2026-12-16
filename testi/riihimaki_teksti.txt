@@ -1,0 +1,55 @@
+$ python3 tools/hae_ktweb.py teksti https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604358
+Omavelkaisen takauksen myöntäminen Riihimäen Kotikulma Oy:lle 304 § Omavelkaisen takauksen myöntäminen Riihimäen Kotikulma Oy:lle
+ Kaupunginhallitus 30.11.2026 304 §
+ Päätös
+ Ehdotus hyväksyttiin.
+Pöytäkirja tämän asiakohdan osalta hyväksyttiin ja tarkastettiin heti kokouksessa.
+ Käsittely
+ Tämän asiakohdan käsittelyn jälkeen pidettiin tauko klo 18.56-19.08. 
+ Päätösehdotus
+ Kaupunginhallitus ehdottaa kaupunginvaltuustolle, että se päättää: 
+ myöntää Riihimäen Kotikulma Oy:lle 100 % omavelkaisen takauksen enintään 2 000 000 euron suuruiselle lainalle edellä esitetyin ehdoin;
+ että takaus on voimassa siihen saakka, kunnes taattu laina on kokonaisuudessaan maksettu;
+ valtuuttaa kaupunginjohtajan ja talousjohtajan antamaan takaukseen liittyvät tarkemmat ehdot ja allekirjoittamaan tarvittavat asiakirjat; sekä
+ että takauksen ehtona on, että Riihimäen Kotikulma Oy toimittaa kaupungille takauksen vastavakuudeksi kiinteistökiinnityksiä, joiden tulee olla vähintään lainan jäljellä olevan pääoman suuruiset
+Pöytäkirja tämän asiakohdan osalta hyväksytään ja tarkastetaan heti kokouksessa.
+ Esittelijä
+ Kaupunginjohtaja
+ Valmistelijat
+ Talousjohtaja Pekka Karvonen
+ Asiaselostus
+ Riihimäen Kotikulma Oy on Riihimäen kaupungin kokonaan omistama yleishyödyllinen yhtiö. Yhtiö toimii kaupungin strategisten tavoitteiden mukaisesti ja osana kaupunkikonsernia.
+Riihimäen Kotikulma Oy pyytää Riihimäen kaupungilta takausta enintään 2 000 000 euron suuruiselle pitkäaikaiselle lainalle. Lainalla rahoitetaan vuonna 2027 toteutettavia pitkän tähtäimen suunnitelman (PTS) mukaisia peruskorjaushankkeita valtion tukemassa asuntokannassa. Edullisimman lainan saamisen edellytyksenä on kaupungin antama 100 prosentin omavelkainen takaus. 
+Yhtiön hallitus on käsitellyt asiaa kokouksessaan 27.10.2026 ja päättänyt valmistella rahoitusjärjestelyä siten, että pankkien ja muiden rahoituslaitosten kanssa neuvotellaan enintään 2 000 000 euron peruskorjauslainasta ja lainan keskeisistä ehdoista, kuten laina-ajasta, korosta ja vakuuksista. Lainan ottamista koskeva päätös tehdään yhtiön hallituksessa sen jälkeen, kun kaupunginvaltuusto on tehnyt päätöksen takauksen myöntämisestä. 
+Riihimäen Kotikulma Oy:n pyytämän takauksen keskeiset ehdot ovat:
+ takauksen enimmäismäärä on 2 000 000 euroa
+ takaus on 100 % omavelkainen takaus
+ takaus koskee lainan pääomaa, korkoja ja mahdollisia perimiskuluja
+ laina-aika ja muut lainaehdot määräytyvät lainatarjousten perusteella
+ ainan käyttötarkoituksena ovat vuoden 2027 PTS:n mukaisten peruskorjaushankkeiden rahoittaminen valtion tukemassa asuntokannassa.
+ Takauksen myöntämisen edellytykset 
+Kaupungin myöntäessä takauksia sen tulee ottaa huomioon kuntalain sekä valtiontukisääntelyn asettamat edellytykset.
+Kuntalain mukaan kunnan myöntämä laina, takaus tai muu vakuus ei saa vaarantaa kunnan kykyä vastata sille laissa säädetyistä tehtävistä. Kunta ei saa myöntää takausta, jos siihen sisältyy merkittävä taloudellinen riski. Lisäksi kunnan edut tulee turvata riittävän kattavilla vastavakuuksilla. Kunta voi myöntää takauksen kilpailutilanteessa markkinoilla toimivan yhteisön velasta, jos yhteisö kuuluu kuntakonserniin tai on kuntien tai kuntien ja valtion yhteisessä määräysvallassa. 
+Riihimäen Kotikulma Oy on kaupungin 100-prosenttisesti omistama yhtiö. Yhtiö toimii kaupungin omistajaohjauksen piirissä ja sen taloutta seurataan osana kaupunkikonsernin johtamista. Takauksen myöntäminen ei aiheuta kaupungille välittömiä menoja. Takaukseen sisältyy kuitenkin ehdollinen taloudellinen riski, joka realisoituu, mikäli yhtiö ei kykene suoriutumaan lainavelvoitteistaan. Yhtiön taloudellinen tilanne on tiukka, mutta yhtiö on tehnyt toimenpiteitä taloudellisen kestävyyden parantamiseksi. Tämän vuoksi voidaan katsoa, ettei takauksen myöntämiselle ole estettä.
+Kaupungin etujen turvaamiseksi Riihimäen Kotikulma Oy:n tulee toimittaa kaupungille takauksen vastavakuudeksi kiinteistökiinnityksiä, joiden tulee olla vähintään lainan jäljellä olevan pääoman suuruiset. 
+ Valtiontukisääntely 
+Takauksen myöntämisessä on lisäksi otettava huomioon Euroopan unionin valtiontukisääntely. Kunnan on otettava lisäksi huomioon, mitä Euroopan unionin toiminnasta tehdyn sopimuksen 107 ja 108 artiklassa säädetään. Tiedonannon 3.2. kohdan mukaan seuraavien edellytysten täyttyminen riittää osoittamaan, ettei yksittäinen valtiontakaus ole laitonta valtiontukea:
+1. Lainanottaja ei ole taloudellisissa vaikeuksissa
+2. Takauksen laajuus voidaan myöntämishetkellä mitata asianmukaisesti
+3. Takaus ei kata enempää kuin 80 % lainasaamisen tai muun rahoitussitoumuksen määrästä
+4. Takauksesta maksetaan markkinaperusteinen hinta
+EU-tiedonannossa on myös todettu, että jos jokin edellä mainituista edellytyksistä ei täyty, se ei tarkoita sitä, että takaus katsottaisiin automaattisesti valtiontueksi. Kun kyseessä on kaupungin vuokrataloyhtiö, ei kolmas kohta tule rajoitteeksi. Kunnalliselle vuokrataloyhtiölle annettu takaus voidaan tietyin ehdoin katsoa SGEI-tueksi (Services of general economic interest) ja se voi olla 100 % ilman, että se katsottaisiin laittomaksi valtiontueksi. SGEI-tuet koskevat tilanteita, joissa tukea saavat yhteisöt toteuttavat julkisen palvelun velvoitetta sosiaalisen asuntokannan rakennuttamisesta ja ylläpidosta.
+ARA (Asumisen rahoitus- ja kehittämiskeskus) ja Kuntaliitto ovat laatineet ohjeen nimeltä Raportointivelvollisuus EU:lle kunnan tontin luovuttamisesta sosiaaliseen asuntotuotantoon. Ohjeen mukaan "vuokra-asuntoja omistavat yhteisöt toimivat käytännössä aina kilpailuilla markkinoilla. Jos kunnan takaus annetaan sellaiselle yritykselle tai muulle yhteisölle, jonka omistamat asunnot eivät ole ARA-tukeen liittyvien käyttö- ja luovutusrajoitusten alaisia, SGEI-tuelle asetetut ehdot eivät lähtökohtaisesti täyty. Kunta voi kuitenkin itse kuntalain 131 §:n mukaisesti asettaa takauksen saavalle yritykselle kohtuuhintaista sosiaalista asuntotuotantoa koskevan julkisen palveluvelvoitteen. Tämä tapahtuu määrittämällä takauksella tuettava toiminta yleistä taloudellista etua koskevaksi palveluksi. Tällöin takauksen muodossa myönnettävä tuki voidaan katsoa SGEI-tueksi. Kunnan tulee varmistaa takauspäätöksen yhteydessä tai muuten, että takauksen kohteena olevan yrityksen tai muun yhteisön toiminta täyttää komission SGEI-päätöksessä asetetut vaatimukset. Tämä voidaan toteuttaa esimerkiksi siten, että takauspäätöksessä edellytetään takauksen saajan noudattavan omistamiensa asuntojen käytössä ja luovutuksessa ARA-tuen ehtoja (muun muassa asukkaiden valinta sosiaalisin perustein ja omakustannusperusteinen vuokranmääritys). Lisäksi takauspäätöksessä on tällöin viitattava komission SGEI-päätökseen ja kunnan on huolehdittava takauksen sisältämän tuen raportoinnista komissiolle esimerkiksi ARAn välityksellä. "
+Viitaten Euroopan unionin toiminnasta tehdyn sopimuksen 106 artiklan 2 kohdan määräysten soveltamisesta tietyille yleisiin taloudellisiin tarkoituksiin liittyviä palveluita tuottaville yrityksille korvauksena julkisesta palveluista myönnettävään valtiontukeen 20.12.2011 annetussa komission päätöksessä 2012/21/EU (EUV L7, 11.1.2012, s. 3- 10) asetettuihin edellytyksiin, Riihimäen kaupunki toteaa taattavan rahoituksen kohteena olevien Riihimäen Kotikulma Oy:n vuokratalojen omistamien asuntojen saaneen Asumisen rahoitus- ja kehittämiskeskuksen ARAn tukea (nykyinen Varke) ja yhtiön ja asuntojen olevan siten ARA-sääntelyn alaista. Kunnanvaltuuston antama takaus on ja voidaan siten lukea kunnan myöntämäksi SGEI-tueksi. Riihimäen kaupunki ilmoittaa tiedon takauksista Varkelle (entinen Asumisen rahoitus- ja kehittämiskeskus) edelleen välitettäväksi ympäristöministeriön kautta komissiolle joka toinen vuosi tehtävän jälkikäteisraportoinnin yhteydessä.
+ Toimivallan peruste
+ Kuntalain 14 §:n 2 momentin 9 kohdan mukaan valtuusto päättää takaussitoumuksen tai muun vakuuden antamisesta toisen velasta. Kuntalain 39 §:n mukaan kunnanhallitus vastaa valtuuston päätösten valmistelusta, täytäntöönpanosta ja laillisuuden valvonnasta. 
+ Liitteet
+ Lainan takaushakemus omavelkaisen takauksen myöntämisestä, Riihimäen Kotikulma Oy 13.11.2026
+ Täytäntöönpano
+ Esitys/kaupunginvaltuusto
+ Lisätietoja antaa
+ Talousjohtaja Pekka Karvonen, p. 040 615 2330
+ Muutoksenhaku
+ Ei muutoksenhakuoikeutta (KuntaL 136 §)
+ « Palaa edelliselle sivulle
+[poistumiskoodi 0]

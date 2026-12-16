@@ -1,0 +1,7 @@
+$ python3 tools/tarkista_luvut.py content/mantsala/2026-11-16-veroprosentit-2027.json
+content/mantsala/2026-11-16-veroprosentit-2027.json: ok
+  pyöristys: 44,6 <- lähteen luku 44 641
+  pyöristys: 9,6 <- lähteen luku 9 612
+[poistumiskoodi 0]
+Kunnanvaltuusto 16.11.2026 § 72 (verkkosivu) | (285, 7793, 9, True)
+Kunnanvaltuusto 16.11.2026 § 72 (PDF) | (157, 9600, 0, True)

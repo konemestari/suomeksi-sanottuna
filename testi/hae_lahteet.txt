@@ -1,0 +1,228 @@
+$ python3 tools/hae_lahteet.py /tmp/testi.json   [poistumiskoodi 0, ei stderr-tulostetta]
+Lyhennetty: kustakin lähteestä otsake, rivimäärä ja tekstin 40 ensimmäistä riviä.
+
+===== LÄHDE: Riihimäki KH 30.11.2026 § 304 (verkkosivu)
+===== https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604358
+[rivejä 53, merkkejä 8307, korvausmerkkejä (U+FFFD) 0, mojibake 'Ã' 0]
+Omavelkaisen takauksen myöntäminen Riihimäen Kotikulma Oy:lle 304 § Omavelkaisen takauksen myöntäminen Riihimäen Kotikulma Oy:lle
+ Kaupunginhallitus 30.11.2026 304 §
+ Päätös
+ Ehdotus hyväksyttiin.
+Pöytäkirja tämän asiakohdan osalta hyväksyttiin ja tarkastettiin heti kokouksessa.
+ Käsittely
+ Tämän asiakohdan käsittelyn jälkeen pidettiin tauko klo 18.56-19.08. 
+ Päätösehdotus
+ Kaupunginhallitus ehdottaa kaupunginvaltuustolle, että se päättää: 
+ myöntää Riihimäen Kotikulma Oy:lle 100 % omavelkaisen takauksen enintään 2 000 000 euron suuruiselle lainalle edellä esitetyin ehdoin;
+ että takaus on voimassa siihen saakka, kunnes taattu laina on kokonaisuudessaan maksettu;
+ valtuuttaa kaupunginjohtajan ja talousjohtajan antamaan takaukseen liittyvät tarkemmat ehdot ja allekirjoittamaan tarvittavat asiakirjat; sekä
+ että takauksen ehtona on, että Riihimäen Kotikulma Oy toimittaa kaupungille takauksen vastavakuudeksi kiinteistökiinnityksiä, joiden tulee olla vähintään lainan jäljellä olevan pääoman suuruiset
+Pöytäkirja tämän asiakohdan osalta hyväksytään ja tarkastetaan heti kokouksessa.
+ Esittelijä
+ Kaupunginjohtaja
+ Valmistelijat
+ Talousjohtaja Pekka Karvonen
+ Asiaselostus
+ Riihimäen Kotikulma Oy on Riihimäen kaupungin kokonaan omistama yleishyödyllinen yhtiö. Yhtiö toimii kaupungin strategisten tavoitteiden mukaisesti ja osana kaupunkikonsernia.
+Riihimäen Kotikulma Oy pyytää Riihimäen kaupungilta takausta enintään 2 000 000 euron suuruiselle pitkäaikaiselle lainalle. Lainalla rahoitetaan vuonna 2027 toteutettavia pitkän tähtäimen suunnitelman (PTS) mukaisia peruskorjaushankkeita valtion tukemassa asuntokannassa. Edullisimman lainan saamisen edellytyksenä on kaupungin antama 100 prosentin omavelkainen takaus. 
+Yhtiön hallitus on käsitellyt asiaa kokouksessaan 27.10.2026 ja päättänyt valmistella rahoitusjärjestelyä siten, että pankkien ja muiden rahoituslaitosten kanssa neuvotellaan enintään 2 000 000 euron peruskorjauslainasta ja lainan keskeisistä ehdoista, kuten laina-ajasta, korosta ja vakuuksista. Lainan ottamista koskeva päätös tehdään yhtiön hallituksessa sen jälkeen, kun kaupunginvaltuusto on tehnyt päätöksen takauksen myöntämisestä. 
+Riihimäen Kotikulma Oy:n pyytämän takauksen keskeiset ehdot ovat:
+ takauksen enimmäismäärä on 2 000 000 euroa
+ takaus on 100 % omavelkainen takaus
+ takaus koskee lainan pääomaa, korkoja ja mahdollisia perimiskuluja
+ laina-aika ja muut lainaehdot määräytyvät lainatarjousten perusteella
+ ainan käyttötarkoituksena ovat vuoden 2027 PTS:n mukaisten peruskorjaushankkeiden rahoittaminen valtion tukemassa asuntokannassa.
+ Takauksen myöntämisen edellytykset 
+Kaupungin myöntäessä takauksia sen tulee ottaa huomioon kuntalain sekä valtiontukisääntelyn asettamat edellytykset.
+Kuntalain mukaan kunnan myöntämä laina, takaus tai muu vakuus ei saa vaarantaa kunnan kykyä vastata sille laissa säädetyistä tehtävistä. Kunta ei saa myöntää takausta, jos siihen sisältyy merkittävä taloudellinen riski. Lisäksi kunnan edut tulee turvata riittävän kattavilla vastavakuuksilla. Kunta voi myöntää takauksen kilpailutilanteessa markkinoilla toimivan yhteisön velasta, jos yhteisö kuuluu kuntakonserniin tai on kuntien tai kuntien ja valtion yhteisessä määräysvallassa. 
+Riihimäen Kotikulma Oy on kaupungin 100-prosenttisesti omistama yhtiö. Yhtiö toimii kaupungin omistajaohjauksen piirissä ja sen taloutta seurataan osana kaupunkikonsernin johtamista. Takauksen myöntäminen ei aiheuta kaupungille välittömiä menoja. Takaukseen sisältyy kuitenkin ehdollinen taloudellinen riski, joka realisoituu, mikäli yhtiö ei kykene suoriutumaan lainavelvoitteistaan. Yhtiön taloudellinen tilanne on tiukka, mutta yhtiö on tehnyt toimenpiteitä taloudellisen kestävyyden parantamiseksi. Tämän vuoksi voidaan katsoa, ettei takauksen myöntämiselle ole estettä.
+Kaupungin etujen turvaamiseksi Riihimäen Kotikulma Oy:n tulee toimittaa kaupungille takauksen vastavakuudeksi kiinteistökiinnityksiä, joiden tulee olla vähintään lainan jäljellä olevan pääoman suuruiset. 
+ Valtiontukisääntely 
+Takauksen myöntämisessä on lisäksi otettava huomioon Euroopan unionin valtiontukisääntely. Kunnan on otettava lisäksi huomioon, mitä Euroopan unionin toiminnasta tehdyn sopimuksen 107 ja 108 artiklassa säädetään. Tiedonannon 3.2. kohdan mukaan seuraavien edellytysten täyttyminen riittää osoittamaan, ettei yksittäinen valtiontakaus ole laitonta valtiontukea:
+1. Lainanottaja ei ole taloudellisissa vaikeuksissa
+2. Takauksen laajuus voidaan myöntämishetkellä mitata asianmukaisesti
+3. Takaus ei kata enempää kuin 80 % lainasaamisen tai muun rahoitussitoumuksen määrästä
+4. Takauksesta maksetaan markkinaperusteinen hinta
+EU-tiedonannossa on myös todettu, että jos jokin edellä mainituista edellytyksistä ei täyty, se ei tarkoita sitä, että takaus katsottaisiin automaattisesti valtiontueksi. Kun kyseessä on kaupungin vuokrataloyhtiö, ei kolmas kohta tule rajoitteeksi. Kunnalliselle vuokrataloyhtiölle annettu takaus voidaan tietyin ehdoin katsoa SGEI-tueksi (Services of general economic interest) ja se voi olla 100 % ilman, että se katsottaisiin laittomaksi valtiontueksi. SGEI-tuet koskevat tilanteita, joissa tukea saavat yhteisöt toteuttavat julkisen palvelun velvoitetta sosiaalisen asuntokannan rakennuttamisesta ja ylläpidosta.
+[...]
+
+===== LÄHDE: Riihimäki KH 30.11.2026 § 304 (PDF)
+===== https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=3&docid=604358
+[rivejä 174, merkkejä 11496, korvausmerkkejä (U+FFFD) 0, mojibake 'Ã' 0]
+RIIHIMÄEN KAUPUNKI                      Pöytäkirja                                               20/2026
+Kaupunginhallitus                       Julkinen
+                                        30.11.2026
+
+
+
+KH/1715/2026
+
+304 §                Omavelkaisen takauksen myöntäminen Riihimäen Kotikulma Oy:lle
+
+
+Päätös               Ehdotus hyväksyttiin.
+
+                     Pöytäkirja tämän asiakohdan osalta hyväksyttiin ja tarkastettiin heti kokouksessa.
+
+Käsittely            Tämän asiakohdan käsittelyn jälkeen pidettiin tauko klo 18.56-19.08.
+
+Päätösehdotus        Kaupunginhallitus ehdottaa kaupunginvaltuustolle, että se päättää:
+                       1. myöntää Riihimäen Kotikulma Oy:lle 100 % omavelkaisen takauksen
+                          enintään 2 000 000 euron suuruiselle lainalle edellä esitetyin ehdoin;
+                       2. että takaus on voimassa siihen saakka, kunnes taattu laina on
+                          kokonaisuudessaan maksettu;
+                       3. valtuuttaa kaupunginjohtajan ja talousjohtajan antamaan takaukseen
+                          liittyvät tarkemmat ehdot ja allekirjoittamaan tarvittavat asiakirjat; sekä
+                       4. että takauksen ehtona on, että Riihimäen Kotikulma Oy toimittaa
+                          kaupungille takauksen vastavakuudeksi kiinteistökiinnityksiä, joiden tulee
+                          olla vähintään lainan jäljellä olevan pääoman suuruiset
+
+                     Pöytäkirja tämän asiakohdan osalta hyväksytään ja tarkastetaan heti kokouksessa.
+
+Esittelijä           Kaupunginjohtaja
+
+Valmistelijat        Talousjohtaja Pekka Karvonen
+
+Asiaselostus         Riihimäen Kotikulma Oy on Riihimäen kaupungin kokonaan omistama
+                     yleishyödyllinen yhtiö. Yhtiö toimii kaupungin strategisten tavoitteiden mukaisesti
+                     ja osana kaupunkikonsernia.
+
+                     Riihimäen Kotikulma Oy pyytää Riihimäen kaupungilta takausta enintään 2 000
+                     000 euron suuruiselle pitkäaikaiselle lainalle. Lainalla rahoitetaan vuonna 2027
+[...]
+
+===== LÄHDE: Hyvinkää KH 7.12.2026 § 339 liite: kaavaselostus
+===== https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=3&docid=1103090&version=1
+[rivejä 1665, merkkejä 139011, korvausmerkkejä (U+FFFD) 0, mojibake 'Ã' 0]
+Ak 17:039
+Oskarintie
+Kaavaselostus
+
+Hyvinkään kaupungin 17. kaupunginosan (Hyvinkäänkylä)
+korttelia 1641 sekä Välipuistoa koskeva asemakaavan muutos
+
+Selostus koskee 11.9.2026 päivättyä kaavakarttaa
+Sisällys
+
+1.   Perustiedot ........................................................................................................................ 3
+2.   Suunnittelun lähtötiedot .................................................................................................. 6
+3.   Asemakaavan tavoitteet ................................................................................................. 15
+4.   Asemakaavan suunnittelun vaiheet .............................................................................. 15
+5.   Asemakaavamuutoksen vaikutukset ............................................................................ 17
+6.   Toteutus ........................................................................................................................... 17
+1. Perustiedot
+
+  1.1.      Tunnistetiedot
+
+  •   Kaavan nimi: Oskarintie
+  •   Tunnus: 17:039
+  •   Diaarinumero: HYD/1096/10.02.03.00/2026
+  •   Asemakaavan muutos koskee 17. kaupunginosan, Hyvinkäänkylä, korttelia 1641
+      sekä Välipuistoa.
+  •   Asemakaavan muutoksella muodostuu 17. kaupunginosan, Hyvinkäänkylä, osa
+      korttelia 1640.
+  •   Kaavan laatija:
+      Hyvinkään kaupunki, Kaavoitus
+      Kankurinkatu 4–6
+      05801 HYVINKÄÄ
+  •   Yhteyshenkilöt:
+      Valmistelijat:
+      Kaavasuunnittelija Eeva-Maija Hyvärinen p. 040 155 4274
+      Kaavoitusharjoittelija Sinna Lindström (31.8.2026 asti)
+      Kaavoituspäällikkö Anitta Ojanen p. 040 155 4221
+      Kaava-avustaja Virpi Sotka p. 040 155 4218
+
+
+      etunimi.sukunimi@hyvinkaa.fi
+[...]
+
+===== LÄHDE: Järvenpää KH 14.12.2026 § 332
+===== https://jarvenpaa.cloudnc.fi/fi-FI/content/47309/16685
+[rivejä 40, merkkejä 3540, korvausmerkkejä (U+FFFD) 0, mojibake 'Ã' 0]
+Kaupunginhallitus, kokous 14.12.2026
+ Pöytäkirja on tarkastettu
+ §
+ 332
+ Kiinteistön 186-401-0011-0146 määräalan luovutuspäätös (Soolokuja)
+ JARDno-2026-1989
+ Valmistelija
+ Ville Vistbacka, maanmittausinsinööri, ville.vistbacka@jarvenpaa.fi
+ Ville Paatsola, tonttipäällikkö, ville.paatsola@jarvenpaa.fi
+ Juhana Hiironen, Maankäyttöjohtaja, juhana.hiironen@jarvenpaa.fi
+ Perustelut
+ Järvenpään kaupunki on neuvotellut Brand toimitilat Oy:n kanssa toimitilarakennuksen toteuttamisesta kiinteistön 186-401-11-146 määräalalalle (Soolokuja). Kiinteistö sijaitsee Svengin yritysalueella asemakaavan mukaisella toimitilarakennusten korttelialueella (KTY.5). Kiinteistön määräalan pinta-ala on noin 16 397 m² ja rakennusoikeus 9346 k-m².
+ Brand toimitilat Oy:n suunnitelmana on toteuttaa tontille uusi toimitilarakennus, johon sijoittuu tuotantotiloja. Määräalan rakennusoikeudesta tullaan alkuvaiheessa toteuttamaan noin puolet. Kohde sijaitsee Svengin yritysalueella sekä todennäköisesti synnyttää valmistuttuaan uusia työpaikkoja Järvenpäähän. Hankkeen tavoitteellinen rakentamisen aloitus on vuoden 2027 aikana ja kohteen arvioitu valmistuminen vuoden 2027 loppuun mennessä.
+ Määräala esitetään vuokrattavaksi Brand toimitilat Oy:lle ja samassa yhteydessä esitetään tehtäväksi kiinteistökaupan esisopimus. Esisopimus on voimassa kolme vuotta sen allekirjoittamisesta. Esisopimuksen perusteella Brand toimitilat Oy:llä on oikeus ostaa vuokraamansa määräala 654 220 euron kauppahinnalla, kun sopimuksen mukainen rakentamisvelvoite on täytetty.
+ Korttelialueen markkina-arvo on määritetty kuntalain 130 §:n mukaisesti ulkopuolisen ja puolueettoman arvioitsijan laatiman arviokirjan 27.2.2026 perusteella (salassa pidettävä), jossa rakennusoikeuden hinnaksi on määritelty 70 euroa / kerrosneliömetri (€/k-m 2 ). Tontin hinnaksi muodostuu 654 220 euroa.
+ Vuosivuokra on 5 % kohteen myyntihinnasta. Vuosivuokraksi muodostuu 32 711 euroa.
+ Lopullinen vuokrauksen/kaupan kohde määräalan sijasta voi olla myös määräalasta muodostettava lohkottu tontti.
+ Järvenpään kaupungin hallintosäännön Liite 1 -​Taloudellinen toimivalta mukaan kaupunginhallituksella on toimivalta päättää maa-​alueiden myymisestä ja vuokraamisesta, kun kauppahinta on yli 100.000 euroa ja alle 1.000.000 euroa. Täten toimivalta asiassa on kaupunginhallituksella.
+ MA
+ Ehdotus
+ Esittelijä
+ Iiris Laukkanen, kaupunginjohtaja, iiris.laukkanen@jarvenpaa.fi
+ Kaupunginhallitus päättää, että
+ Järvenpään kaupunki vuokraa Brand toimitilat Oy:lle noin 16 397 m²:n suuruisen määräalan kiinteistöstä 186-401-11-146 ja tekee samasta määräalasta kiinteistökaupan esisopimuksen liitteenä olevien sopimusluonnosten mukaisesti. Vuosivuokra on 32 711 euroa ja esisopimuksen mukainen kauppahinta 654 220 euroa.
+ Maankäyttöjohtaja ja tonttipäällikkö valtuutetaan tekemään vähäisiä muokkauksia ja täydennyksiä sopimusluonnoksiin,​ kuitenkin siten,​ ettei kaupungin asemaa sopimuskumppanina heikennetä
+ Päätös sitoo kaupunkia 15.4.2027 saakka.
+ Päätös
+ Tämä pykälä siirrettiin jatkokoukseen 21.12.2026.
+ Liitteet
+ Liite 2 Vuokrasopimusluonnos _kiinteistön 186-401-11-146 määräalan vuokraaminen Brand toimitilat Oy (ID 44057).pdf.pdf
+ (pdf, 163 kt)
+ Liite 3 Tontti 1 Määräalan 186-401-11-146 kauppakirjaluonnos.pdf.pdf
+ (pdf, 146 kt)
+ Liite 4 Tontti 1 määräalan 186-401-11-146_kartta_.pdf.pdf
+ (pdf, 752 kt)
+ Liite 1 Arviokirja Colliers (salassa pidettävä)
+ Salassa pidettävä, Julkisuuslaki (621/1999) § 24 1 mom kohta 17
+ Oheismateriaali
+ sijaintikartta määräala 186-401-11-146.pdf.pdf
+ (pdf, 817 kt)
+[...]
+
+===== LÄHDE: Järvenpää KH 14.12.2026 pöytäkirja (PDF)
+===== https://jarvenpaa.cloudnc.fi/download/noname/{e48376c2-c578-4bd1-a173-d630c4aac820}/81257
+[rivejä 5111, merkkejä 251574, korvausmerkkejä (U+FFFD) 4, mojibake 'Ã' 0]
+                   Järvenpää                                   Pöytäkirja         30/2026   1 (96)
+                   Kaupunginhallitus                           14.12.2026
+
+
+
+Tämä asiakirja on sähköisesti hyväksytty Järvenpään asianhallintajärjestelmässä
+
+Aika          14.12.2026, klo 15:03 - 17:45
+
+Paikka        Vanhankylän Kartano,​ Stålhanentie 4,​ Järvenpää
+
+Käsitellyt asiat
+
+§ 329         Kokouksen laillisuus ja päätösvaltaisuus sekä pöytäkirjan tarkastaminen
+
+§ 330         Ilmoitusasiat
+
+§ 331         Kaupunginvaltuuston päätösten täytäntöönpano
+
+§ 332         Kiinteistön 186-​401-​0011-​0146 määräalan luovutuspäätös (Soolokuja)
+
+              Oikaisuvaatimus / KH § 313 Mestaritoiminta Oy_​n väliaikainen palvelusopimus
+§ 333
+              1.1.2027 alkaen
+
+§ 334         Muutos vuoden 2026 valtionosuuspäätökseen
+
+§ 335         Kiinteistö Oy Järvenpään Terveystalon lainan 2026 takauksen yksilöinti
+
+§ 336         Järvenpään Veden ja Järvenpään kaupungin palvelusopimus vuodelle 2027
+
+              Järvenpään kaupungin ja Keski-​Uudenmaan työllisyysalueen palvelusopimus
+§ 337
+              vuodelle 2027
+
+§ 338         Nuorisovaltuustovaalien tulosten vahvistaminen
+
+§ 339         Ero luottamustehtävästä / Valariutta Tomi
+
+§ 340         Ero luottamustehtävästä / Satu Lumme
+[...]
+

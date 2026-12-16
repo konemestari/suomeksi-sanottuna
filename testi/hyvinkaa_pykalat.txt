@@ -1,0 +1,19 @@
+$ python3 tools/hae_ktweb.py pykalat asianhallintavhp.hyvinkaa.fi 14327
+Kokouksen tiedot: Kaupunginhallitus 27/2026, 7.12.2026 17:00 - 19:51
+Kooste PDF: https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=3&docid=1105740
+§	Läsnäolijat	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105334	liitteitä=False
+§333	Laillisuus ja päätösvaltaisuus, pöytäkirjantarkastajien valinta	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105336	liitteitä=False
+§334	Esittely- ja keskusteluasiat	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105338	liitteitä=False
+§335	Toimielinten pöytäkirjat ja viranhaltijoiden päätökset, otto-oikeuskäsittely	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105340	liitteitä=False
+§336	Talouden toteutuminen ajalla 1.1.-31.10.2026	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105342	liitteitä=True
+§337	Henkilöstö- ja koulutussuunnitelma 2027	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105344	liitteitä=True
+§338	Työterveyshuollon toimintasuunnitelma 2027	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105346	liitteitä=True
+§339	Asemakaavan muutos 17:039 Oskarintie, hyväksyminen	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105348	liitteitä=True
+§340	Liiketilan vuokrasopimus	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105350	liitteitä=True
+§341	Vastaus valtuustoaloitteeseen koskien pesimäaikaisen puidenkaatokiellon tarkentamisesta rakennusjärjestykseen ja kaupungin sisäisiin taajama- ja metsäalueiden hoito-ohjeistuksiin	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105352	liitteitä=True
+§342	Ehdotus edustajan nimeämisestä Museoliiton hallitukseen	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105354	liitteitä=True
+§343	Eduskuntavaalien 2027 äänestyspaikat	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105356	liitteitä=False
+§344	Kaupunginjohtajan sijaisten nimeäminen 2027	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105358	liitteitä=False
+§345	Hyvinkään taidepalkinto 2026	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105362	liitteitä=False
+§	Muutoksenhakuohjaus	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105332	liitteitä=False
+[poistumiskoodi 0]

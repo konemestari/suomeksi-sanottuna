@@ -1,0 +1,96 @@
+$ python3 tools/hae_ktweb.py teksti https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105348
+Asemakaavan muutos 17:039 Oskarintie, hyväksyminen « Palaa edelliselle sivulle 
+ § 339 Asemakaavan muutos 17:039 Oskarintie, hyväksyminen
+ Asianumero
+ HYD/1096/10.02.03.00/2026
+ Valmistelija
+ kaavasuunnittelija Eeva-Maija Hyvärinen p.0401554274
+ Esittelijä
+ kaupunginjohtaja Johanna Luukkonen 
+ Valmisteluteksti
+ HYVÄKSYMISVAIHE 
+Asemakaavan muutosehdotus oli julkisesti nähtävillä 30.10.-30.11.2026 AKL 65 §:n ja MRA 27 §:n mukaisesti.
+Kaavaehdotusta ei ollut muutettu luonnosvaiheen jälkeen, jonka vuoksi ehdotuksesta ei ollut tarpeen pyytää lausuntoja. Muistutuksia ei saatu. Kaavaan ei ole tehty muutoksia nähtävilläolon jälkeen.
+Asemakaavan muutos ei ole vaikutukseltaan vähäinen, mutta ei myöskään merkittävä. Asemakaavan muutoksen hyväksyy kaupunginhallitus.
+ Esitys
+ Kaupunginhallitus päättää hyväksyä 11.9.2026 päivätyn asemakaavamuutoksen (17:039), jolla muodostuu Hyvinkään kaupungin 17. kaupunginosan, Hyvinkäänkylä, osa korttelia 1640.
+ Päätös
+ Hyväksyttiin esityksen mukaan.
+ Liitteet
+ Ak17_039 Oskarintie kaavakartta
+Ak17-039 Oskarintie kaavaselostus liitteineen
+ Täytäntöönpano
+ Toimenpiteitä varten
+ Hyväksymispäätöksen jälkeen
+Kaupunginkanslia
+- ote + asemakaava + selostus: Lupa ja valvontavirasto
+- ote: kaavoitusyksikkö, rakennusvalvonta
+Lainvoimaisuuden jälkeen
+Kaavoitus
+- kuulutus
+- kuulutus tiedoksi: tonttipalvelut, kuntatekniikka
+Kaupunginkanslia
+- ote +asemakaava + selostus +kuulutus: kaavoitusyksikkö, rakennusvalvonta
+- ote +asemakaava: Uudenmaan liitto, Maanmittauslaitos
+- ilmoitus asemakaavan voimaantulosta: Lupa- ja valvontavirasto
+ Tiedoksi
+ Hakija
+Tekninen lautakunta / pöytäkirjanpitäjä
+Tonttipalvelut
+Rakennusvalvonta
+ Muutoksenhaku
+ Kunnallisvalitusohje
+ ----------------------------------------------------------
+ Päätöshistoria
+ Kaupunginhallitus 26.10.2026 § 280
+ Valmistelija
+ kaavasuunnittelija Eeva-Maija Hyvärinen
+ Esittelijä
+ kaupunginjohtaja Johanna Luukkonen
+ Valmisteluteksti
+ EHDOTUSVAIHE
+ Kaavan vaiheet ja osallistuminen
+Aloitusvaihe, vireilletulo 
+Kaupunginhallitus päätti kaavan valmistelun aloittamisesta 7.9.2026 § 237. Asemakaavamuutos kuulutettiin vireille 11.9.2026 ja samalla julkaistiin osallistumis- ja arviointisuunnitelma (AKL 63 §). 
+Asemakaavan muutoksella tutkitaan mahdollisuutta laajentaa korttelin 1641 omakotitontteja 1, 2 ja 3 niiden itäpuolella sijaitsevalle Välipuiston alueelle ja ajantasaistaa voimassa olevan asemakaavan merkinnät ja määräykset.
+ Valmisteluvaihe 
+Valmisteluvaiheen aineisto asetettiin yhtä aikaa osallistumis- ja arviointisuunnitelman kanssa nähtäville valmisteluvaiheen kuulemista varten 11.9. -12.10.2026 väliseksi ajaksi (AKL 62 §, MRA 30 §). Aineistosta pyydettiin tarvittavat lausunnot ja osallisia tiedotettiin kirjeitse. 
+Valmisteluvaiheen asemakaavan muutosluonnoksessa Välipuisto on muutettu osaksi erillispientalojen korttelialuetta (AO-23). Korttelialueella on kolme tonttia, jotka ovat laajentuneet aiemmasta noin 300, 290 ja 717 m². Rakennusoikeudeksi on osoitettu jokaiselle tontille 240 k-m² ja talousrakennukselle 60 k-m². Suurimmaksi sallituksi kerrosluvuksi on osoitettu II. Nykytilassa Välipuisto erottaa korttelit 1640 ja 1641 toisistaan, joten Välipuiston liittyessä osaksi tontteja korttelinumero muuttuu 1640:ksi ja tonttinumerot vaihtuvat. 
+Valmisteluvaiheessa saatiin lausunto Lupa- ja valvontavirastolta, jolla ei ollut kaavaan huomautettavaa. Yhtään mielipidettä ei esitetty. Tiivistelmä lausunnosta ja siihen annettu vastine on esityslistan liitteenä.
+ Asemakaavan muutosehdotus 
+Asemakaavan muutoksesta on laadittu ehdotus, jonka sisältö ei poikkea luonnoksen sisällöstä. Selostusta on täydennetty kaavaprosessin etenemisen osalta.
+ Kaavan käsittely 
+Asemakaavan muutosehdotus asetetaan AKL 65 §:n ja MRA 27 §:n mukaisesti julkisesti nähtäville 30 päivän ajaksi. Nähtävilläoloaikana pyydetään tarvittavat lausunnot.
+ Esitys
+ Kaupunginhallitus päättää
+1) merkitä valmisteluvaiheen aineistosta saatuun lausuntoon laaditun vastineen tiedoksi ja
+2) asettaa Hyvinkään kaupungin 17. kaupunginosan, Hyvinkäänkylä, korttelia 1641 ja virkistysaluetta koskevan 11.9.2026 päivätyn asemakaavan muutosehdotuksen julkisesti nähtäville ja pyytää siitä tarvittavat lausunnot.
+ Päätös
+ Hyväksyttiin esityksen mukaan.
+ ----------------------------------------------------------
+ Kaupunginhallitus 7.9.2026 § 237
+ Valmistelija
+ kaavasuunnittelija Eeva-Maija Hyvärinen
+ Esittelijä
+ kaupunginjohtaja Johanna Luukkonen
+ Valmisteluteksti
+ Asemakaavan muuttamisen tarve 
+Aloite asemakaavan muuttamiseksi on tehty yksityisen maanomistajan toimesta. Asemakaavan muutoksen tavoitteena on tutkia mahdollisuutta laajentaa korttelin 1641 omakotitontteja 1, 2 ja 3 niiden itäpuolella sijaitsevalle Välipuiston alueelle ja ajantasaistaa voimassa olevan asemakaavan merkinnät ja määräykset. Välipuisto on yksityisessä maanomistuksessa oleva puistoalue, jota kaupunki ei ole lunastanut omistukseensa. Välipuisto ei ole osa kaupungin viherverkostoa, eikä sitä nykytilassaan hahmoteta tai käytetä puistona. Kaavamuutoksella pyritään tarkastelemaan alueen tarkoituksenmukaista käyttöä.
+ Nykytilanne 
+Suunnittelualue sijoittuu Hyvinkäänkylän kaupunginosaan, vehreään pientalovaltaiseen taajamarakenteeseen. Suunnittelualue sijaitsee noin 3 km etäisyydellä Hyvinkään keskustasta lounaaseen ja on pinta-alaltaan noin 0,5 ha. Suunnittelualueella on kolme 2000-luvulla rakentunutta erillispientalotonttia talousrakennuksineen sekä harvapuustoinen Välipuisto. Alueelle on ominaista väljä pientalorakenne, suurehkot piha-alueet ja runsas vehreys.
+Alueella voimassa olevassa Keskustaajaman osayleiskaavassa alue on AO, eli erillispientalojen aluetta. Alue on asemakaavoitettu. Pääosa kerrosalasta varataan erillispientaloja varten. Alueen tonttitehokkuudeksi suositellaan e=0,2-0,3. Voimassa olevassa asemakaavassa tontit ovat erillispientalojen korttelialuetta (AO-2) ja puistoa (VP). 
+ Aloitusvaihe 
+Asemakaavamuutokseen liittyen on laadittu alueidenkäyttölain 63 § edellyttämä osallistumis- ja arviointisuunnitelma. Osallistumis- ja arviointisuunnitelmassa on käsitelty yleispiirteisesti kaavan laadinnan lähtökohtia, kaavaprosessia sekä osallistumis- ja vuorovaikutusmenettelyä. Lisäksi on laadittu koonti alueen lähtötiedoista.
+Osallistumis- ja arviointisuunnitelma sekä sen liite suunnittelun lähtötiedoista ovat esityslistan liitteenä. Osallistumis- ja arviointisuunnitelma asetetaan nähtäville, kun kaupunginhallitus on tehnyt päätöksen asemakaavan muuttamisesta ja asemakaavan laatiminen kuulutetaan vireille. Samassa yhteydessä suoritetaan valmisteluvaiheen kuuleminen.
+ Vaikutusten arviointi 
+Vaikutusten selvittämisen tarkoituksena on jo suunnittelun aikana saada tietoa suunnitteluratkaisujen merkityksestä ja vaikutuksista ympäristöön ja ympäristön muille toiminnoille ja siten parantaa mm. lopullisen suunnitelman laatua. Kaavamuutos ei aiheuta merkittäviä vaikutuksia.
+ Käsittely 
+Kyseessä on asemakaavan muutos, jota ei voida käsitellä alueidenkäyttölain tarkoittamana vaikutukseltaan vähäisenä, mutta ei myöskään vaikutukseltaan merkittävänä asemakaavan muutoksena. Asemakaavan muutoksen hyväksyy kaupunginhallitus.
+Alueidenkäyttölain 59 § mukaan, jos asemakaava tai kaavan muutos on pääasiassa yksityisen edun vaatima ja laadittu maanomistajan tai - haltijan aloitteesta, kunnalla on oikeus periä tältä kaavan laatimisesta ja käsittelystä aiheutuneet kustannukset. Hakijaa laskutetaan asemakaavasta kaupunginhallituksen 18.5.2026 § 154 kaavoituksen taksoista tekemän päätöksen mukaisesti. Maksuluokan II, 8300 €, arvioidaan kattavan kaavoituskustannukset. Lisäksi hakijalta laskutetaan tarpeelliset kuulutuskulut 550 €/kuulutus sekä mahdollisten tarvittavien lisäselvitysten kustannukset. Maankäyttösopimuksen tarve arvioidaan suunnittelun edetessä.
+ Esitys
+ Kaupunginhallitus päättää käynnistää edellä esitettyjen perusteluiden mukaisesti Hyvinkään kaupungin 17. kaupunginosan, Hyvinkäänkylä, korttelia 1641 koskevan asemakaavamuutoksen laatimisen.
+ Päätös
+ Hyväksyttiin esityksen mukaan.
+ ----------------------------------------------------------
+ « Palaa edelliselle sivulle
+[poistumiskoodi 0]

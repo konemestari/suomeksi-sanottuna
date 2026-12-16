@@ -1,0 +1,46 @@
+$ python3 tools/hae_cloudnc.py teksti https://jarvenpaa.cloudnc.fi/fi-FI/content/47309/16685
+Kaupunginhallitus, kokous 14.12.2026
+ Pöytäkirja on tarkastettu
+ §
+ 332
+ Kiinteistön 186-401-0011-0146 määräalan luovutuspäätös (Soolokuja)
+ JARDno-2026-1989
+ Valmistelija
+ Ville Vistbacka, maanmittausinsinööri, ville.vistbacka@jarvenpaa.fi
+ Ville Paatsola, tonttipäällikkö, ville.paatsola@jarvenpaa.fi
+ Juhana Hiironen, Maankäyttöjohtaja, juhana.hiironen@jarvenpaa.fi
+ Perustelut
+ Järvenpään kaupunki on neuvotellut Brand toimitilat Oy:n kanssa toimitilarakennuksen toteuttamisesta kiinteistön 186-401-11-146 määräalalalle (Soolokuja). Kiinteistö sijaitsee Svengin yritysalueella asemakaavan mukaisella toimitilarakennusten korttelialueella (KTY.5). Kiinteistön määräalan pinta-ala on noin 16 397 m² ja rakennusoikeus 9346 k-m².
+ Brand toimitilat Oy:n suunnitelmana on toteuttaa tontille uusi toimitilarakennus, johon sijoittuu tuotantotiloja. Määräalan rakennusoikeudesta tullaan alkuvaiheessa toteuttamaan noin puolet. Kohde sijaitsee Svengin yritysalueella sekä todennäköisesti synnyttää valmistuttuaan uusia työpaikkoja Järvenpäähän. Hankkeen tavoitteellinen rakentamisen aloitus on vuoden 2027 aikana ja kohteen arvioitu valmistuminen vuoden 2027 loppuun mennessä.
+ Määräala esitetään vuokrattavaksi Brand toimitilat Oy:lle ja samassa yhteydessä esitetään tehtäväksi kiinteistökaupan esisopimus. Esisopimus on voimassa kolme vuotta sen allekirjoittamisesta. Esisopimuksen perusteella Brand toimitilat Oy:llä on oikeus ostaa vuokraamansa määräala 654 220 euron kauppahinnalla, kun sopimuksen mukainen rakentamisvelvoite on täytetty.
+ Korttelialueen markkina-arvo on määritetty kuntalain 130 §:n mukaisesti ulkopuolisen ja puolueettoman arvioitsijan laatiman arviokirjan 27.2.2026 perusteella (salassa pidettävä), jossa rakennusoikeuden hinnaksi on määritelty 70 euroa / kerrosneliömetri (€/k-m 2 ). Tontin hinnaksi muodostuu 654 220 euroa.
+ Vuosivuokra on 5 % kohteen myyntihinnasta. Vuosivuokraksi muodostuu 32 711 euroa.
+ Lopullinen vuokrauksen/kaupan kohde määräalan sijasta voi olla myös määräalasta muodostettava lohkottu tontti.
+ Järvenpään kaupungin hallintosäännön Liite 1 -​Taloudellinen toimivalta mukaan kaupunginhallituksella on toimivalta päättää maa-​alueiden myymisestä ja vuokraamisesta, kun kauppahinta on yli 100.000 euroa ja alle 1.000.000 euroa. Täten toimivalta asiassa on kaupunginhallituksella.
+ MA
+ Ehdotus
+ Esittelijä
+ Iiris Laukkanen, kaupunginjohtaja, iiris.laukkanen@jarvenpaa.fi
+ Kaupunginhallitus päättää, että
+ Järvenpään kaupunki vuokraa Brand toimitilat Oy:lle noin 16 397 m²:n suuruisen määräalan kiinteistöstä 186-401-11-146 ja tekee samasta määräalasta kiinteistökaupan esisopimuksen liitteenä olevien sopimusluonnosten mukaisesti. Vuosivuokra on 32 711 euroa ja esisopimuksen mukainen kauppahinta 654 220 euroa.
+ Maankäyttöjohtaja ja tonttipäällikkö valtuutetaan tekemään vähäisiä muokkauksia ja täydennyksiä sopimusluonnoksiin,​ kuitenkin siten,​ ettei kaupungin asemaa sopimuskumppanina heikennetä
+ Päätös sitoo kaupunkia 15.4.2027 saakka.
+ Päätös
+ Tämä pykälä siirrettiin jatkokoukseen 21.12.2026.
+ Liitteet
+ Liite 2 Vuokrasopimusluonnos _kiinteistön 186-401-11-146 määräalan vuokraaminen Brand toimitilat Oy (ID 44057).pdf.pdf
+ (pdf, 163 kt)
+ Liite 3 Tontti 1 Määräalan 186-401-11-146 kauppakirjaluonnos.pdf.pdf
+ (pdf, 146 kt)
+ Liite 4 Tontti 1 määräalan 186-401-11-146_kartta_.pdf.pdf
+ (pdf, 752 kt)
+ Liite 1 Arviokirja Colliers (salassa pidettävä)
+ Salassa pidettävä, Julkisuuslaki (621/1999) § 24 1 mom kohta 17
+ Oheismateriaali
+ sijaintikartta määräala 186-401-11-146.pdf.pdf
+ (pdf, 817 kt)
+LIITE: Liite 2 Vuokrasopimusluonnos _kiinteistön 186-401-11-146 määräalan vuokraaminen Brand toimitilat Oy (ID 44057).pdf.pdf (pdf, 163 kt)	https://jarvenpaa.cloudnc.fi/download/noname/{545a3839-c409-4262-bc51-573bc59f1ad8}/81269
+LIITE: Liite 3 Tontti 1 Määräalan 186-401-11-146 kauppakirjaluonnos.pdf.pdf (pdf, 146 kt)	https://jarvenpaa.cloudnc.fi/download/noname/{f54ef0d4-528d-478f-990e-b8aaecc07f29}/81272
+LIITE: Liite 4 Tontti 1 määräalan 186-401-11-146_kartta_.pdf.pdf (pdf, 752 kt)	https://jarvenpaa.cloudnc.fi/download/noname/{824d959c-6fd9-4be6-82f5-5f531c6147e7}/81275
+LIITE: sijaintikartta määräala 186-401-11-146.pdf.pdf (pdf, 817 kt)	https://jarvenpaa.cloudnc.fi/download/noname/{82d5d911-e409-4b08-8439-09edbed96f9f}/81261
+[poistumiskoodi 0]

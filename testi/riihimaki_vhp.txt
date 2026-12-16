@@ -1,0 +1,2 @@
+$ python3 tools/hae_ktweb.py vhp kunta2.riihimaki.fi 01.12.2026 16.12.2026
+[poistumiskoodi 0]

@@ -1,0 +1,4 @@
+$ python3 tools/hae_ktweb.py liitteet asianhallintavhp.hyvinkaa.fi 1105348
+Ak17_039 Oskarintie kaavakartta	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=3&docid=1103088&version=1
+Ak17-039 Oskarintie kaavaselostus liitteineen	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=3&docid=1103090&version=1
+[poistumiskoodi 0]

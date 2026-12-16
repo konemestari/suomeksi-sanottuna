@@ -1,0 +1,24 @@
+$ python3 tools/hae_ktweb.py toimielimet asianhallintavhp.hyvinkaa.fi
+6852	Henkilöstöjaosto (lakkautettu 1.2.2024 alkaen)
+6887	Hyvinkään Veden johtokunta
+6859	Kaupunginhallitus
+6866	Kaupunginvaltuusto
+6894	Kehittämisjaosto (lakkautettu 1.2.2024 alkaen)
+7931	Keskusvaalilautakunta
+6927	Kulttuuri- ja hyvinvointilautakunta
+6901	Opetuslautakunta
+6908	Tarkastuslautakunta
+6873	Tekninen lautakunta
+6880	Ympäristölautakunta
+6852	Henkilöstöjaosto (lakkautettu 1.2.2024 alkaen)
+6887	Hyvinkään Veden johtokunta
+6859	Kaupunginhallitus
+6866	Kaupunginvaltuusto
+6894	Kehittämisjaosto (lakkautettu 1.2.2024 alkaen)
+7931	Keskusvaalilautakunta
+6927	Kulttuuri- ja hyvinvointilautakunta
+6901	Opetuslautakunta
+6908	Tarkastuslautakunta
+6873	Tekninen lautakunta
+6880	Ympäristölautakunta
+[poistumiskoodi 0]

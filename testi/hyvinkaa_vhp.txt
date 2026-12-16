@@ -1,0 +1,41 @@
+$ python3 tools/hae_ktweb.py vhp asianhallintavhp.hyvinkaa.fi 01.12.2026 16.12.2026
+16.12.2026	83/2026	Tonttipäällikkö	Tontin 106-6-517-11 lyhytaikainen vuokraaminen, VRP Rakennuspalvelu Oy	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1107347
+15.12.2026	352/2026	Tekninen johtaja	Hyvinkään Suurmarkkinat ja Joulumarkkinat	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106842
+15.12.2026	33/2026	Sivistystoimenjohtaja	Varhaiskasvatuksen johtajan sijaisuus	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106924
+14.12.2026	26/2026	Kaupunkikehitysjohtaja	Suunnitteluvaraus, kiinteistö 106-1-4-26, Muurausliike Sami Vanne Oy	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106548
+14.12.2026	10/2026	Kirjastotoimenjohtaja	FinELib: Paikalliskäyttöinen digitaalinen sanomalehtipalvelu: hankinta keskeytetty ja tehdään uusi hankinta vuodelle 2028	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106569
+14.12.2026	35/2026	Tietohallintopäällikkö	Hankinta, Pihkalan pesäpallostadionin tulostaulu	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106580
+14.12.2026	36/2026	Tietohallintopäällikkö	Hyvinkään kaupungin Ceepos-kassajärjestelmän määräaikainen sopimus, Hyvinkää Areenan kassajärjestelmä ja verkkomaksuportaali sekä maksupäätteiden uusiminen	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106728
+11.12.2026	88/2026	Kiinteistöjohtaja	Vuokrasopimuksen jatkaminen Adapteo Finland Oy, Nopon päiväkotiparakki	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106450
+10.12.2026	42/2026	Varhaiskasvatuksen johtaja	Työnohjauksen hankinta varhaiskasvatuksen psykologille	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106203
+10.12.2026	87/2026	Kiinteistöjohtaja	Hankintapäätös koskien kaupungin omistamien kohteiden myyntiä huutokaupalla	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106355
+10.12.2026	199/2026	Koulutusjohtaja	Tutkimusluvan myöntäminen / SHADES-tutkimus	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106375
+9.12.2026	4/2026	Talousjohtaja	Konsernitilin sisäiset limiitit vuonna 2027	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105902
+9.12.2026	40/2026	Varhaiskasvatuksen johtaja	Päiväkodinjohtajien työn suorittamisen paikan määrittäminen 1.8.2027 lukien	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105904
+9.12.2026	41/2026	Varhaiskasvatuksen johtaja	Työnohjauksen hankinta varhaiskasvatuksen psykologille	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106115
+9.12.2026	82/2026	Tonttipäällikkö	Tonttijako, 04032200, 106-4-322-1	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106179
+8.12.2026	349/2026	Tekninen johtaja	20 kV kaapelin rakentaminen ja sijoittaminen / Radanvarsitie / Koy Hyvinkään Onnela	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105431
+8.12.2026	350/2026	Tekninen johtaja	Pysäköintialueen tilapäinen käyttölupa varastointialueeksi, Pappilankatu 26 / Eltel Networks Oy	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105666
+8.12.2026	81/2026	Tonttipäällikkö	Omakotitontin 106-28-2772-5 myyntipäätöksen tarkistaminen	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105678
+8.12.2026	30/2026	Kaupunginjohtaja	Varhaiskasvatuspalvelujen organisaatiorakenne 1.8.2027 alkaen	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105696
+7.12.2026	59/2026	Vesihuoltojohtaja	Kaltevan puhdistamon ilmastusallas 2:n saneerauksen valvojan valinta	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104848
+7.12.2026	60/2026	Vesihuoltojohtaja	JVP 10 pumpun hankinta	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104852
+7.12.2026	3/2026	Museonjohtaja	Taidekokoelman lahjoittaminen Hyvinkään taidemuseoon	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104923
+4.12.2026	39/2026	Varhaiskasvatuksen johtaja	Jatkokoulutus: Yhteisopettajuuskoulutus varhaiskasvatuksen opettajille, kveoille ja apulaisjohtajille	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104699
+4.12.2026	54/2026	Vesihuoltojohtaja	Helsinki-Riihimäki radan alittavien vesihuoltolinjojen johtosiirtojen rakentamissuunnitelmien hankinta	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104778
+4.12.2026	55/2026	Vesihuoltojohtaja	Vesijohtovuodosta kiinteistölle aiheutuneen vahingon lisääntyneiden korjaustöiden hankinta	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104784
+4.12.2026	56/2026	Vesihuoltojohtaja	Jätevesiviemäritulvan aiheuttaman vahingon korjaustyön hankinta	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104789
+4.12.2026	57/2026	Vesihuoltojohtaja	Kaltevan jätevedenpuhdistamon automaatiojärjestelmän päivitys 2027	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104797
+3.12.2026	347/2026	Tekninen johtaja	Katualueen tilapäinen käyttölupa nostotyötä varten 7.12.2026, Monninkatu 4	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104524
+3.12.2026	34/2026	Tietohallintopäällikkö	HR-järjestelmän Entra ID-kirjautumisen hankinta	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104528
+3.12.2026	86/2026	Kiinteistöjohtaja	Hankintapäätös, Sveitsin uimalan peruskorjaushankkeen toteutusmuotoselvitys	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104540
+3.12.2026	348/2026	Tekninen johtaja	Kuitukaapelin rakentaminen ja sijoittaminen / Niinistönkatu / Elisa Oyj	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104600
+2.12.2026	38/2026	Varhaiskasvatuksen johtaja	Varhaiskasvatuksen joulunajan ja vuodenvaihteen 2026 - 2027 supistettu toiminta / kumoaa aiemman päätöksen	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104272
+2.12.2026	344/2026	Tekninen johtaja	Varastosiirto / Yli-Jurvankatu	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104292
+2.12.2026	345/2026	Tekninen johtaja	Varastosiirto / Torikatu 21	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104296
+2.12.2026	346/2026	Tekninen johtaja	Kuitukaapelin rakentaminen ja sijoittaminen / Erkylänkatu 21 /GlobalConnect Oy	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104300
+2.12.2026	85/2026	Kiinteistöjohtaja	Rahoituspäätös; Kaupungin varikko, jätevesipumppaamon uusiminen 187903850_00011	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104394
+1.12.2026	41/2026	Liikuntapäällikkö	Liikuntatapahtumien yhteistyösopimus 2027 (Laskiaisrieha 7.2.2027 / HyPS Conkariklubi ry	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104078
+1.12.2026	343/2026	Tekninen johtaja	Katualueen tilapäinen käyttölupa nostotyötä varten 30.11.2026, Suokadun kevyen liikenteen väylä Prisman kohdalla / All in One Solution Oy / Nostopalvelu J. Helaakoski Oy	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104108
+1.12.2026	53/2026	Vesihuoltojohtaja	Vesijohtovuotoon liittyvä korvaus	https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1104167
+[poistumiskoodi 0]

@@ -1,0 +1,17 @@
+$ python3 tools/hae_cloudnc.py vhp jarvenpaa.cloudnc.fi
+Yhteistoimintalain mukainen hyvitys	https://jarvenpaa.cloudnc.fi/fi-FI/content/47271/23
+Yhteistoimintalain mukainen hyvitys	https://jarvenpaa.cloudnc.fi/fi-FI/content/47270/23
+Yhteistoimintalain mukainen hyvitys	https://jarvenpaa.cloudnc.fi/fi-FI/content/47269/23
+Vastaus valtuustoaloitteeseen, Järvenpäälle ystävyyskaupunki Ukrainasta	https://jarvenpaa.cloudnc.fi/fi-FI/content/47268/23
+Tilojen vuokraaminen Järvenpään taideseuralle	https://jarvenpaa.cloudnc.fi/fi-FI/content/47265/23
+Tilojen vuokraaminen Seurojentalosta Altair ry:lle	https://jarvenpaa.cloudnc.fi/fi-FI/content/47266/23
+Tilojen vuokraaminen Järvenpään teatterille	https://jarvenpaa.cloudnc.fi/fi-FI/content/47267/23
+Leasingsopimuksen ajoneuvokohtaisen kilometrimäärän korottaminen / pysäköinninvalvonta	https://jarvenpaa.cloudnc.fi/fi-FI/content/47244/23
+Kaupungin lainakannan korkosuojaus	https://jarvenpaa.cloudnc.fi/fi-FI/content/47236/23
+Tilahallinnan organisoitumisselvitys / hankkeen vastuuhenkilöiden päivittäminen	https://jarvenpaa.cloudnc.fi/fi-FI/content/47276/23
+Yhtiökokouskutsu 14.12.2026 / Asunto Oy Järvenpään Kaarnapolku 1	https://jarvenpaa.cloudnc.fi/fi-FI/content/47232/23
+Kiljavan Sairaala Oy:n osakkeiden arvonalennus	https://jarvenpaa.cloudnc.fi/fi-FI/content/47228/23
+Esiopetuksen järjestämispaikat 2027–2028	https://jarvenpaa.cloudnc.fi/fi-FI/content/47208/23
+Tonttijaon muutos (238/27)	https://jarvenpaa.cloudnc.fi/fi-FI/content/47200/23
+Hyvinvoinnin palvelualueen jouluajan 2026 sijaisjärjestelyt	https://jarvenpaa.cloudnc.fi/fi-FI/content/47163/23
+[poistumiskoodi 0]

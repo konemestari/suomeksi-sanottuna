@@ -1,0 +1,25 @@
+$ python3 tools/hae_ktweb.py pykalat kunta2.riihimaki.fi 9725
+Kokouksen tiedot: Kaupunginhallitus 20/2026, Pöytäkirja 30.11.2026 17:05
+Kooste PDF: https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=3&docid=605279
+§	Läsnäolijat	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604346	liitteitä=False
+§299	Pöytäkirjantarkastajien vaali	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604348	liitteitä=False
+§300	Käsiteltävät asiat ja käsittelyjärjestys	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604350	liitteitä=False
+§301	Talousarvion toteuma, tammi-lokakuu 2026	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604352	liitteitä=True
+§302	Talousarvion 2026 muuttaminen; investointeihin liittyvät määrärahamuutokset	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604354	liitteitä=False
+§303	Talousarvion 2026 muuttaminen; verotulot, valtionosuudet sekä rahoitustuotot ja -kulut	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604356	liitteitä=False
+§304	Omavelkaisen takauksen myöntäminen Riihimäen Kotikulma Oy:lle	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604358	liitteitä=True
+§305	Asemakaavamuutoksen käynnistäminen: Sakonkatu 1 (Hyria)	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604360	liitteitä=True
+§306	Aiesopimus liikuntahallin toteutuksesta	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604362	liitteitä=False
+§307	Hallintosäännön muuttaminen	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604364	liitteitä=True
+§308	Jukka Jalosen stipendirahaston stipendien jako 2026 (sisältää henkilötietoja)	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604366	liitteitä=False
+§309	Vastaus kuntalaisaloitteeseen; päällikkö- ja johtotason määräaikaisten lomautusten mahdollisuuksien selvittäminen	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604370	liitteitä=False
+§310	Riskienhallintatyöryhmän nimeäminen 2027	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604372	liitteitä=False
+§311	Talousarviomuutokset 2026; kotouttamispalvelut, työttömyysetuuden rahoitusosuus sekä maanmyyntitulot	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604374	liitteitä=False
+§312	Viranhaltijapäätökset	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604376	liitteitä=True
+§313	Ilmoitusasiat	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604378	liitteitä=False
+§314	Ilmoitus kaupunginhallitukselle saapuneista yhdistysten, yhteisöjen ja kuntayhtymien pöytäkirjojen jäljennöksistä	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604380	liitteitä=False
+§315	Ilmoitus kaupunginhallitukselle saapuneista lautakuntien ja toimikuntien pöytäkirjojen jäljennöksistä	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604382	liitteitä=False
+§316	Ajankohtaiset tietoon saatettavat ja konserniohjausta koskevat asiat	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604384	liitteitä=False
+§	Oikaisuvaatimusohje	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604386	liitteitä=False
+§	Muutoksenhakukielto / Kuntalaki	https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=604390	liitteitä=False
+[poistumiskoodi 0]

@@ -1,0 +1,30 @@
+$ python3 tools/hae_ktweb.py toimielimet kunta2.riihimaki.fi
+7546	Alueellinen työllisyysjaosto
+6102	Alueellinen ympäristöterveysjaosto
+4843	Elinvoimalautakunta
+6196	Hyvinvointijaosto
+241	Kaupunginhallitus
+250	Kaupunginvaltuusto
+738	Keskusvaalilautakunta
+6177	Sivistyksen ja hyvinvoinnin lautakunta
+271	Sosiaali- ja terveyslautakunta
+299	Tarkastuslautakunta
+257	Tekninen lautakunta
+6261	Vammaisneuvosto
+6253	Vanhusneuvosto
+292	Vesihuoltoliikelaitoksen johtokunta
+7546	Alueellinen työllisyysjaosto
+6102	Alueellinen ympäristöterveysjaosto
+4843	Elinvoimalautakunta
+6196	Hyvinvointijaosto
+241	Kaupunginhallitus
+250	Kaupunginvaltuusto
+738	Keskusvaalilautakunta
+6177	Sivistyksen ja hyvinvoinnin lautakunta
+271	Sosiaali- ja terveyslautakunta
+299	Tarkastuslautakunta
+257	Tekninen lautakunta
+6261	Vammaisneuvosto
+6253	Vanhusneuvosto
+292	Vesihuoltoliikelaitoksen johtokunta
+[poistumiskoodi 0]
