@@ -2,6 +2,8 @@
 
 Jokaisen jutun luvun (otsikko, ingressi, merkitys, teksti) pitää löytyä jostain
 jutun lähteestä, liitteet mukaan lukien.
+Päivämäärät (18.4.2027, 7.–13.4.2027, 18.4., 18. huhtikuuta 2027) tarkistetaan kokonaisina:
+lähteessä pitää olla sama päivä, kuukausi ja vuosi. Skriptillä laskettua määräaikaa ei vaadita lähteestä.
 
 - "ok": kaikki luvut löytyivät sellaisenaan.
 - "pyöristys": luku on pyöristetty lähteen tarkasta luvusta (561 356,52 -> 561 357,
@@ -21,6 +23,49 @@ from laske_maaraaika import laske
 from datetime import date
 
 VALI = "[   ]"
+
+KUUT = ["tammi", "helmi", "maalis", "huhti", "touko", "kesä", "heinä", "elo", "syys", "loka", "marras", "joulu"]
+_V = r"(?:\s?(\d{4}))?"  # valinnainen vuosi
+_PVM_MALLIT = [
+    # 30.11.–2.12.2026 (kuukauden vaihtuva väli)
+    (re.compile(r"(?<![\d.])(\d{1,2})\.\s?(\d{1,2})\.\s?[–—-]\s?(\d{1,2})\.\s?(\d{1,2})\." + _V), "vali2"),
+    # 7.–13.4.2027 ja 7.-13.4.
+    (re.compile(r"(?<![\d.])(\d{1,2})\.?\s?[–—-]\s?(\d{1,2})\.\s?(\d{1,2})\." + _V), "vali"),
+    # 18.4.2027, 18.04.2027 ja 18.4.
+    (re.compile(r"(?<![\d.])(\d{1,2})\.\s?(\d{1,2})\." + _V + r"(?!\d)"), "pvm"),
+    # 18. huhtikuuta 2027
+    (re.compile(r"(?<![\d.])(\d{1,2})\.\s?(" + "|".join(KUUT) + r")kuuta" + _V, re.I), "teksti"),
+]
+
+
+def paivamaarat(teksti):
+    """Tekstin päivämäärät: [(alku, loppu, {(päivä, kuukausi, vuosi tai None), ...})]. Välit puretaan päiviksi."""
+    tulos, varattu = [], []
+    y = lambda s: int(s) if s else None
+    for malli, laji in _PVM_MALLIT:
+        for m in malli.finditer(teksti):
+            if any(a < m.end() and m.start() < b for a, b in varattu):
+                continue
+            g = m.groups()
+            if laji == "vali2":
+                pv = {(int(g[0]), int(g[1]), y(g[4])), (int(g[2]), int(g[3]), y(g[4]))}
+            elif laji == "vali":
+                pv = {(int(g[0]), int(g[2]), y(g[3])), (int(g[1]), int(g[2]), y(g[3]))}
+            elif laji == "pvm":
+                pv = {(int(g[0]), int(g[1]), y(g[2]))}
+            else:
+                pv = {(int(g[0]), KUUT.index(g[1].lower()) + 1, y(g[2]))}
+            if all(1 <= d <= 31 and 1 <= k <= 12 for d, k, _ in pv):
+                varattu.append((m.start(), m.end()))
+                tulos.append((m.start(), m.end(), pv))
+    return tulos
+
+
+def pvm_lahteessa(pv, lahteen_pvmt):
+    d, k, v = pv
+    if v is None:  # vuodeton (18.4.) riittää, kun sama päivä ja kuukausi on lähteessä
+        return any((d, k) == (a, b) for a, b, _ in lahteen_pvmt)
+    return (d, k, v) in lahteen_pvmt
 
 
 def normalisoi(s):
@@ -65,11 +110,27 @@ def tarkista(polku):
     lahde = normalisoi(raaka)
     arvot = lahteen_luvut(raaka)
 
+    # Päivämäärät tarkistetaan kokonaisina (ei pilkottuina luvuiksi 18, 4 ja 2027).
+    # Skriptillä lasketut määräajat tarkistetaan laskemalla alempana, eikä niitä vaadita lähteestä.
+    lasketut = set()
+    for p in pvmt:
+        if p.get("laskenta"):
+            d = date.fromisoformat(p["pvm"]); lasketut.add((d.day, d.month, d.year))
+    lahteen_pvmt = set().union(*(pv for _, _, pv in paivamaarat(raaka)))
+    puuttuvat_pvm = []
+    tekstin_pvmt = paivamaarat(teksti)
+    for a, b, pv in tekstin_pvmt:
+        for p in sorted(pv, key=lambda x: (x[2] or 0, x[1], x[0])):
+            if p not in lasketut and not pvm_lahteessa(p, lahteen_pvmt):
+                puuttuvat_pvm.append(f"päivämäärä {teksti[a:b].strip()}" + (f" (päivä {p[0]}.{p[1]}.)" if len(pv) > 1 else ""))
+    for a, b, _ in sorted(tekstin_pvmt, reverse=True):  # päivämäärien osia ei tarkisteta enää erillisinä lukuina
+        teksti = teksti[:a] + " " * (b - a) + teksti[b:]
+
     luvut = {}
     for m in re.finditer(r"\d[\d   ]*(?:,\d+)?", teksti):
         luvut.setdefault(m.group().strip(), teksti[m.end():m.end() + 8])
 
-    puuttuvat, pyoristykset = [], []
+    puuttuvat, pyoristykset = list(dict.fromkeys(puuttuvat_pvm)), []
     for l, jalkeen in sorted(luvut.items()):
         n = normalisoi(l)
         if len(re.sub(r"\D", "", n)) < 2:
