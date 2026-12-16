@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+    <meta http-equiv="Content-Type" content="text/html;charset=ISO-8859-1">
+    <meta http-equiv="pragma" content="no-cache">
+    <meta http-equiv="cache-control" content="no-cache" />
+
+    <title>Viranhaltijat | Dynasty tietopalvelu : K&auml;rk&ouml;l&auml;n kunta</title>
+
+    <link rel="icon" type="image/ico" href="../kuvat/DWEB.ICO" />
+    <link rel="shortcut icon" type="image/x-icon" href="../kuvat/DWEB.ICO" />
+
+    <link rel="stylesheet" type="text/css" href="../css/DWEB.CSS" />
+    <!--CSS2-->
+    <link rel="stylesheet" type="text/css" href="../css/jquery-ui-1.14.1.min.css" />
+
+    <script language="javascript" src="../script/DWEB.JS"></script>
+    <script language='javascript' src='../script/DPARENTUPD.JS'></script>
+    <script language="javascript" src="../script/jquery-3.7.1.min.js"></script>
+    <script language="javascript" src="../script/js.cookie-3.0.5.min.js"></script>
+    <script language="javascript" src="../script/jquery-ui-1.14.1.min.js"></script>
+    <script language="javascript" src="../script/jquery-ui-datepicker-fi.js"></script>
+    <script language="javascript" src="../script/jquery-ui-datepicker-sv.js"></script>
+    <!--PARENTUPD-->
+    <script language=javascript>
+	 gVersion='7.00.030';
+	 gApplication='4';
+	 gLevel='official_frames';
+	 gSearch='MySQLi';
+	 gLang='FIN';
+    </script>
+    <script language=javascript>
+	 var resources = {"openSearch":"Avaa haku","closeSearch":"Sulje haku","expandSearch":"Lis\u00e4\u00e4 hakuehtoja","collapseSearch":"Piilota hakuehtoja","openRss":"N\u00e4yt\u00e4 rss-linkit","closeRss":"Piilota rss-linkit"}
+    </script>
+</head>
+
+<body onload="init()" onresize="resize()" class="decisions handlers ISO-8859-1">
+    <div class="content">
+        <div class="header" style="display: flex;">
+            <div style="display: flex; flex: 1;">
+                <span class="header-application">
+                    <span tabindex="0">Dynasty tietopalvelu</span>
+                </span>
+            </div>
+
+            <div class="skiplink-container">
+                <a href="#maincontent" class="skiplink" style="background-color: #ffffff;">
+                    &nbsp;Siirry suoraan p&auml;&auml;sis&auml;lt&ouml;&ouml;n&nbsp;
+                </a>
+            </div>
+
+            <div style="display: flex;">
+                <span class="header-tenant">
+                    <span tabindex="0">K&auml;rk&ouml;l&auml;n kunta</span>
+                </span>
+                
+                <span class="header-rss">
+                    <a role="button" class="" href="#" onclick="openRSS();">
+                        <img alt='' src="../kuvat/icon_rss.png" class="header-image" />RSS
+                    </a>
+                </span>
+                
+                <span class="header-search">
+                    <a role="button" class="" href="#" onclick="openSearch();">
+                        <img alt='' src="../kuvat/icon_search.png" class="header-image" />Haku
+                    </a>
+                </span>
+            </div>
+        </div>
+
+        <div class="rss">
+            <div class="rssClose">
+                <a role="button" href="#" onclick="openRSS();"><img alt='' src="../kuvat/icon_close.png" /></a>
+            </div>
+            <h2>RSS-linkki</h2><a aria-label='RSS-linkki/Viranhaltijap&auml;&auml;t&ouml;kset' class='rssLink' href='https://karkola.oncloudos.com:443/cgi/DREQUEST.PHP?page=rss/official_decisions&show=30' target='_blank'>https://karkola.oncloudos.com:443/cgi/DREQUEST.PHP?page=rss/official_decisions&show=30</a>
+        </div>
+
+        <div class="search">
+            <div class="searchClose">
+                <a role="button" href="#" onclick="openSearch();"><img alt='' src="../kuvat/icon_close.png" /></a>
+            </div>
+            <h2>Hae p&auml;&auml;t&ouml;ksist&auml;</h2><form class='searchForm' method='get' action='../cgi/DREQUEST.PHP' accept-charset='utf-8'><input name='alo' type='hidden' value='1'><input name='page' type='hidden' value='official_search'><table class='tbl' cellSpacing='0'>
+
+<tr class='trDat '>
+<td   class='txtLeft tcDat thSrch' style='width:50%' colspan='1' ><label for='kas'>Viranhaltija</label></td>
+<td   class='txtLeft tcDat thSrch' style='' colspan='1' ><label for='txt'>Hakusanat</label></td>
+<tr class='trDat '>
+<td   class='txtLeft tcDat ' style='' colspan='1' ><select name='kas' id='kas'><option value='' selected>Kaikki<option value='kasvatus- ja opetusjohtaja'>kasvatus- ja opetusjohtaja<option value='rakennustarkastaja'>rakennustarkastaja<option value='tekninen johtaja'>tekninen johtaja<option value='yhdyskuntatekniikan p&auml;&auml;llikk&ouml;'>yhdyskuntatekniikan p&auml;&auml;llikk&ouml;</select></td>
+<td   class='txtLeft tcDat ' style='' colspan='1' ><input name='txt' id='txt' type='text' style='' maxlength='25'></td>
+<tr class='trDat '>
+<td   class='txtLeft tcDat ' style='' colspan='1' ></td>
+<td   class='txtLeft tcDat ' style='' colspan='1' >
+        <div role='radiogroup' class='radio-group'>
+            
+        <div class='radio-container'>
+            <input checked name='koh' type='radio' value='1' 
+                   class='radio-button' aria-label='Hae Otsikosta'>
+            <div onclick='tglRadio(event, "koh", 1);' 
+                 class='radio-label'>
+                Otsikosta
+            </div>
+        </div>
+    
+        <div class='radio-container'>
+            <input  name='koh' type='radio' value='2' 
+                   class='radio-button' aria-label='Hae Tekstist&auml;'>
+            <div onclick='tglRadio(event, "koh", 2);' 
+                 class='radio-label'>
+                Tekstist&auml;
+            </div>
+        </div>
+    
+        </div>
+    </td>
+<tr class='trDat advSearch'>
+<td   class='txtLeft tcDat thSrch' style='' colspan='1' ><label for='pvm'>P&auml;&auml;t&ouml;sp&auml;iv&auml;m&auml;&auml;r&auml;</label></td>
+<td   class='txtLeft tcDat thSrch' style='' colspan='1' ><label for='siv'>Rivej&auml; per sivu</label></td>
+<tr class='trDat advSearch'>
+<td   class='txtLeft tcDat ' style='' colspan='1' ><table class=tbl cellspacing=0> <td style='width:100%;padding:0 5px 0 0;'>  <input id=pvm name=pvm size=15 maxlength=10 type=text> </td> <td style='padding:0;'>  <a role='button' href='#' aria-label='Avaa kalenteri' onclick='showCal("pvm");'>   <img alt='' src='../kuvat/icon_cal.png'>  </a> </td></table></td>
+<td   class='txtLeft tcDat ' style='' colspan='1' ><select name='siv' id='siv'><option value='20'>20 rivi&auml;<option value='50' selected>50 rivi&auml;<option value='100'>100 rivi&auml;</select></td>
+<tr class='trDat advSearch'>
+<td   class='txtLeft tcDat ' style='' colspan='1' >
+        <div role='radiogroup' class='radio-group'>
+            
+        <div class='radio-container'>
+            <input checked name='dir' type='radio' value='1' 
+                   class='radio-button' aria-label='Hae Uudemmat'>
+            <div onclick='tglRadio(event, "dir", 1);' 
+                 class='radio-label'>
+                Uudemmat
+            </div>
+        </div>
+    
+        <div class='radio-container'>
+            <input  name='dir' type='radio' value='2' 
+                   class='radio-button' aria-label='Hae Vanhemmat'>
+            <div onclick='tglRadio(event, "dir", 2);' 
+                 class='radio-label'>
+                Vanhemmat
+            </div>
+        </div>
+    
+        </div>
+    </td>
+<td   class='txtLeft tcDat ' style='' colspan='1' >
+        <div role='radiogroup' class='radio-group'>
+            
+        <div class='radio-container'>
+            <input checked name='jar' type='radio' value='1' 
+                   class='radio-button' aria-label='Hae P&auml;iv&auml;m&auml;&auml;r&auml;n mukaan'>
+            <div onclick='tglRadio(event, "jar", 1);' 
+                 class='radio-label'>
+                P&auml;iv&auml;m&auml;&auml;r&auml;n mukaan
+            </div>
+        </div>
+    
+        <div class='radio-container'>
+            <input  name='jar' type='radio' value='2' 
+                   class='radio-button' aria-label='Hae Otsikon mukaan'>
+            <div onclick='tglRadio(event, "jar", 2);' 
+                 class='radio-label'>
+                Otsikon mukaan
+            </div>
+        </div>
+    
+        </div>
+    </td>
+</table>
+<table class='tbl' cellSpacing='0'>
+
+<tr class='trDat '>
+<td   class='txtLeft tcDat ' style='' colspan='1' ><input type='button' class='btn advBtn' onclick='openAdvSearch();' value='+'></td>
+<td   class='txtLeft tcDat txtRight' style='' colspan='1' ><input type='reset' class='btn' onclick='' value='Tyhjenn&auml;'>&nbsp;<input type='submit' class='btn' onclick='' value='Hae'></td>
+</table>
+</form>
+        </div>
+
+        <nav class="breadcrumb" aria-label="breadcrumbs">
+            <ul class="breadcrumb-items">
+                <li class='breadcrumb-item'><a href='https://www.karkola.fi/'>K&auml;rk&ouml;l&auml;n kunta</a></li><li class='breadcrumb-item'tabindex="0" aria-current='page'>Viranhaltijat</li>
+            </ul>
+        </nav>
+
+        <h1 tabindex="0" id="maincontent" class="h1title">
+            Viranhaltijat
+            <!--READSPEAKER-->
+        </h1>
+
+        <div class="data" style="min-height:50px;">
+            <!--DATABEGIN-->
+            
+<!--PAGEMETA:|||||||-->
+<!--CLIENTMETA:DYNASTY/10/11.12.2026/04:00:19-->
+<div class='data-part handlers' >
+<table class='data-part-table' cellSpacing='0'>
+<caption class='data-part-table-caption'>Viranhaltijat</caption>
+<colgroup><col width='35%' /><col width='auto' /><col width='1px' /></colgroup>
+<tr class='trHea '>
+<th  scope='col' class='txtLeft tcHea ' style='' colspan='1' >Viranhaltija</th>
+<th  scope='col' class='txtLeft tcHea ' style='' colspan='1' >Viimeisin&nbsp;p&auml;&auml;t&ouml;s</th>
+<th  scope='col' class='txtLeft tcHea ' style='' colspan='1' >P&auml;&auml;t&ouml;sp&auml;iv&auml;m&auml;&auml;r&auml;</th>
+<!--TIETUE:VH-ASHAPAA-->
+<!--asianhallintap&auml;&auml;llikk&ouml;-->
+<tr class='trDat '>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='1' >asianhallintap&auml;&auml;llikk&ouml;</td>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='2' >Ei&nbsp;julkaistuja&nbsp;p&auml;&auml;t&ouml;ksi&auml;</td>
+<!--TIETUE-->
+<!--TIETUE:VH-ELVPA-->
+<!--elinvoimap&auml;&auml;llikk&ouml;-->
+<tr class='trDat '>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='1' >elinvoimap&auml;&auml;llikk&ouml;</td>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='2' >Ei&nbsp;julkaistuja&nbsp;p&auml;&auml;t&ouml;ksi&auml;</td>
+<!--TIETUE-->
+<!--TIETUE:VH-HVK-->
+<!--hyvinvointikoordinaattori-->
+<tr class='trDat '>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='1' >hyvinvointikoordinaattori</td>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='2' >Ei&nbsp;julkaistuja&nbsp;p&auml;&auml;t&ouml;ksi&auml;</td>
+<!--TIETUE-->
+<!--TIETUE:VH-KOJ-->
+<!--kasvatus- ja opetusjohtaja-->
+<tr class='trDat '>
+<td   class='txtLeft tcDat ' style='' colspan='1' ><a   href='../cgi/DREQUEST.PHP?page=official_decisions&id=KOJ'>kasvatus- ja opetusjohtaja</a></td>
+<td   class='txtLeft tcDat filetitle pdf' style='' colspan='1' ><a class='' target='_blank' href='../vhp/202641915.PDF' aria-label='Viranhaltijap&auml;&auml;t&ouml;s 154/2026 Leirimaksusaatavien poistaminen kunnan reskontrasta ja kirjanpidosta pdf 179.56 kb - Avautuu uuteen ikkunaan' ><span class='prefix'>Viranhaltijap&auml;&auml;t&ouml;s 154/2026</span>Leirimaksusaatavien poistaminen kunnan reskontrasta ja kirjanpidosta</a><br/>
+<span class='filesize'>(pdf 179.56 kb)</span>
+</td>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='1' >09.12.2026</td>
+<!--TIETUE-->
+<!--TIETUE:VH-KJ-->
+<!--kunnanjohtaja-->
+<tr class='trDat '>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='1' >kunnanjohtaja</td>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='2' >Ei&nbsp;julkaistuja&nbsp;p&auml;&auml;t&ouml;ksi&auml;</td>
+<!--TIETUE-->
+<!--TIETUE:VH-RAKTARK-->
+<!--rakennustarkastaja-->
+<tr class='trDat '>
+<td   class='txtLeft tcDat ' style='' colspan='1' ><a   href='../cgi/DREQUEST.PHP?page=official_decisions&id=RAKTARK'>rakennustarkastaja</a></td>
+<td   class='txtLeft tcDat filetitle pdf' style='' colspan='1' ><a class='' target='_blank' href='../vhp/202641910.PDF' aria-label='Viranhaltijap&auml;&auml;t&ouml;s 10/2026 Virheen korjaaminen rakennustarkastajan osoitep&auml;&auml;t&ouml;kseen 19.11.2026 &sect; 9 pdf 180.00 kb - Avautuu uuteen ikkunaan' ><span class='prefix'>Viranhaltijap&auml;&auml;t&ouml;s 10/2026</span>Virheen korjaaminen rakennustarkastajan osoitep&auml;&auml;t&ouml;kseen 19.11.2026 &sect; 9</a><br/>
+<span class='filesize'>(pdf 180.00 kb)</span>
+</td>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='1' >09.12.2026</td>
+<!--TIETUE-->
+<!--TIETUE:VH-TJ-->
+<!--tekninen johtaja-->
+<tr class='trDat '>
+<td   class='txtLeft tcDat ' style='' colspan='1' ><a   href='../cgi/DREQUEST.PHP?page=official_decisions&id=TJ'>tekninen johtaja</a></td>
+<td   class='txtLeft tcDat filetitle pdf' style='' colspan='1' ><a class='' target='_blank' href='../vhp/202641914.PDF' aria-label='Viranhaltijap&auml;&auml;t&ouml;s 20/2026 Vesilaskutusaatavien poistaminen kunnan reskontrasta ja kirjanpidosta pdf 180.19 kb - Avautuu uuteen ikkunaan' ><span class='prefix'>Viranhaltijap&auml;&auml;t&ouml;s 20/2026</span>Vesilaskutusaatavien poistaminen kunnan reskontrasta ja kirjanpidosta</a><br/>
+<span class='filesize'>(pdf 180.19 kb)</span>
+</td>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='1' >09.12.2026</td>
+<!--TIETUE-->
+<!--TIETUE:VH-VKP-->
+<!--varhaiskasvatusp&auml;&auml;llikk&ouml;-->
+<tr class='trDat '>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='1' >varhaiskasvatusp&auml;&auml;llikk&ouml;</td>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='2' >Ei&nbsp;julkaistuja&nbsp;p&auml;&auml;t&ouml;ksi&auml;</td>
+<!--TIETUE-->
+<!--TIETUE:VH-KiP-->
+<!--vt. kiinteist&ouml;p&auml;&auml;llikk&ouml;-->
+<tr class='trDat '>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='1' >vt. kiinteist&ouml;p&auml;&auml;llikk&ouml;</td>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='2' >Ei&nbsp;julkaistuja&nbsp;p&auml;&auml;t&ouml;ksi&auml;</td>
+<!--TIETUE-->
+<!--TIETUE:VH-YTP-->
+<!--yhdyskuntatekniikan p&auml;&auml;llikk&ouml;-->
+<tr class='trDat '>
+<td   class='txtLeft tcDat ' style='' colspan='1' ><a   href='../cgi/DREQUEST.PHP?page=official_decisions&id=YTP'>yhdyskuntatekniikan p&auml;&auml;llikk&ouml;</a></td>
+<td   class='txtLeft tcDat filetitle' style='' colspan='1' ><a aria-label='Viranhaltijap&auml;&auml;t&ouml;s 33/2026 P&auml;&auml;t&ouml;s talvikunnossapidon lopettamisesta Raiskanojantien kevyen liikenteen v&auml;yl&auml;ll&auml;'  href='../cgi/DREQUEST.PHP?page=official_decision&id=202641729'><span class='prefix'>Viranhaltijap&auml;&auml;t&ouml;s 33/2026</span>P&auml;&auml;t&ouml;s talvikunnossapidon lopettamisesta Raiskanojantien kevyen liikenteen v&auml;yl&auml;ll&auml;</a></td>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='1' >01.12.2026</td>
+<!--TIETUE-->
+<!--TIETUE:VH-YS-->
+<!--ymp&auml;rist&ouml;sihteeri-->
+<tr class='trDat '>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='1' >ymp&auml;rist&ouml;sihteeri</td>
+<td tabindex='0'  class='txtLeft tcDat ' style='' colspan='2' >Ei&nbsp;julkaistuja&nbsp;p&auml;&auml;t&ouml;ksi&auml;</td>
+<!--TIETUE-->
+</table>
+</div>
+
+            <!--DATAEND-->
+        </div>
+
+        <div class="footer">
+            <A CLASS='co' ID='co' HREF='javascript:co()'>&copy;</A>
+        </div>
+    </div>
+</body>
+</html>
