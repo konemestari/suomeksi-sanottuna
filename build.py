@@ -54,6 +54,9 @@ def inline(s):
 
 SANASTO = json.loads((ROOT / "sanasto.json").read_text(encoding="utf-8"))
 for _t in SANASTO:
+    # Sääntö (TOIMITUS.md): termiä ei julkaista ilman lähdettä.
+    if not _t.get("lahteet"):
+        raise SystemExit(f"sanasto.json: termillä {_t['slug']} ei ole lähdettä")
     _t["re"] = re.compile(_t["haku"], re.IGNORECASE)
 
 
@@ -92,12 +95,16 @@ def sanasto_data(kaytetyt):
     """Jutussa käytettyjen termien selitykset sivu.js:n luettavaksi."""
     if not kaytetyt:
         return ""
-    d = {t["slug"]: {"termi": t["termi"], "selitys": t["selitys"]} for t in SANASTO if t["slug"] in kaytetyt}
+    d = {t["slug"]: {"termi": t["termi"], "selitys": t["selitys"], "lahteet": t["lahteet"]}
+         for t in SANASTO if t["slug"] in kaytetyt}
     return f'<script type="application/json" id="sanasto">{json.dumps(d, ensure_ascii=False).replace("</", "<\\/")}</script>'
 
 
 def sanasto_osio():
-    rivit = "".join(f'<dt id="sanasto-{t["slug"]}">{esc(t["termi"])}</dt><dd>{esc(t["selitys"])}</dd>'
+    def lahteet(t):
+        return "".join(f' <span class="lahde">Lähde: <a href="{esc(l["url"])}">{esc(l["nimi"])}</a></span>'
+                       for l in t["lahteet"])
+    rivit = "".join(f'<dt id="sanasto-{t["slug"]}">{esc(t["termi"])}</dt><dd>{esc(t["selitys"])}{lahteet(t)}</dd>'
                     for t in sorted(SANASTO, key=lambda t: t["termi"]))
     return (f'\n<h2 id="sanasto">Sanasto</h2>\n<p>Juttujen termit selitettyinä. Jutuissa termin voi avata napauttamalla sitä.</p>\n'
             f'<dl class="sanasto">{rivit}</dl>\n')

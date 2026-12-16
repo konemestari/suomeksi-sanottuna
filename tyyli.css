@@ -167,3 +167,5 @@ a.termi[aria-expanded="true"] { background: var(--korostus-tausta); }
 .sanasto dt { font-weight: 650; margin-top: 1em; scroll-margin-top: 1em; }
 .sanasto dd { margin: 0.2em 0 0; }
 .sanasto dt:target, .sanasto dt:target + dd { background: var(--korostus-tausta); }
+.sanasto .lahde, .termi-selitys a { font-size: 0.9em; }
+.sanasto .lahde { display: block; color: var(--toissijainen); margin-top: 0.2em; }

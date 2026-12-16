@@ -2,133 +2,293 @@
  {
   "slug": "valtuusto",
   "termi": "Valtuusto",
-  "selitys": "Kunnan ylin päättäjä. Asukkaat valitsevat valtuutetut kuntavaaleissa neljäksi vuodeksi. Valtuusto päättää muun muassa kunnan talousarviosta, veroprosenteista ja strategiasta.",
-  "haku": "\\b(?:kunnan|kaupungin)?valtuusto(?:n|lle|ssa|sta|lta|on|a)?\\b"
+  "selitys": "Kunnan päättävä toimielin, joka vastaa kunnan toiminnasta ja taloudesta ja käyttää kunnan päätösvaltaa. Valtuuston toimikausi on neljä vuotta. Valtuusto päättää esimerkiksi kuntastrategiasta, hallintosäännöstä ja talousarviosta.",
+  "haku": "\\b(?:kunnan|kaupungin)?valtuusto(?:n|lle|ssa|sta|lta|on|a)?\\b",
+  "lahteet": [
+   {
+    "nimi": "Kuntalaki 14 ja 15 §",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2015/410"
+   }
+  ]
  },
  {
   "slug": "kunnanhallitus",
   "termi": "Kunnanhallitus",
-  "selitys": "Valmistelee valtuuston päätettävät asiat ja huolehtii siitä, että päätökset pannaan toimeen. Johtaa kunnan hallintoa ja taloutta. Kaupungeissa sen nimi on kaupunginhallitus.",
-  "haku": "\\b(?:kunnan|kaupungin)hallitu(?:s|ksen|kselle|ksessa|ksesta|kselta|kseen)\\b"
+  "selitys": "Vastaa kunnan hallinnosta ja taloudenhoidosta sekä valtuuston päätösten valmistelusta ja täytäntöönpanosta. Kunnissa, jotka käyttävät nimitystä kaupunki, sitä kutsutaan kaupunginhallitukseksi.",
+  "haku": "\\b(?:kunnan|kaupungin)hallitu(?:s|ksen|kselle|ksessa|ksesta|kselta|kseen)\\b",
+  "lahteet": [
+   {
+    "nimi": "Kuntalaki 4 ja 39 §",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2015/410"
+   },
+   {
+    "nimi": "Järvenpään hallintosääntö (kv 11.9.2023)",
+    "url": "https://www.jarvenpaa.fi/files/9f96fc9aaef33b00a8ad7032af938f569b5926b9/hallintosaanto-paivitetty-tasemennykset-kv-11092023.pdf"
+   }
+  ]
  },
  {
   "slug": "lautakunta",
   "termi": "Lautakunta",
-  "selitys": "Luottamushenkilöistä koottu toimielin, joka päättää oman alansa asioista, esimerkiksi kouluista, rakentamisesta tai liikunnasta. Jäsenet valitsee valtuusto. Sipoossa lautakuntia kutsutaan valiokunniksi.",
-  "haku": "\\b\\w*(?:lautakun|valiokun)\\w*"
+  "selitys": "Kunnan toimielin, joka hoitaa oman alansa tehtäviä, esimerkiksi koulutoimea tai rakentamista. Valtuusto asettaa lautakunnat ja valitsee niiden jäsenet. Kunta voi asettaa lautakuntien sijaan valiokuntia. Esimerkiksi Sipoossa on lautakuntien sijaan valiokuntia, kuten tekninen valiokunta.",
+  "haku": "\\b\\w*(?:lautakun|valiokun)\\w*",
+  "lahteet": [
+   {
+    "nimi": "Kuntalaki 14 ja 30 §",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2015/410"
+   },
+   {
+    "nimi": "Sipoo: Valiokunnat, jaostot ja toimikunnat",
+    "url": "https://www.sipoo.fi/fi/demokratia/"
+   }
+  ]
  },
  {
   "slug": "viranhaltija",
   "termi": "Viranhaltija",
-  "selitys": "Kunnan työntekijä, joka voi tehdä päätöksiä niissä asioissa, joihin hänelle on annettu päätösvalta. Viranhaltijapäätökset ovat yleensä pienempiä ja arkisia, kuten hankintoja ja yksittäisiä lupia.",
-  "haku": "\\bviranhaltij\\w*"
+  "selitys": "Kunnan virassa työskentelevä henkilö. Viranhaltija voi tehdä päätöksiä niissä asioissa, joissa päätösvaltaa on siirretty hänelle kunnan hallintosäännössä tai sen perusteella.",
+  "haku": "\\bviranhaltij\\w*",
+  "lahteet": [
+   {
+    "nimi": "Kuntalaki 91 §",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2015/410"
+   }
+  ]
  },
  {
   "slug": "talousarvio",
   "termi": "Talousarvio",
-  "selitys": "Kunnan budjetti seuraavalle vuodelle: mihin rahaa käytetään ja mistä tulot tulevat. Valtuusto hyväksyy talousarvion.",
-  "haku": "\\btalousarvio\\w*"
+  "selitys": "Kunnan seuraavan vuoden talouden suunnitelma: mihin rahaa käytetään ja mistä tulot tulevat. Valtuusto hyväksyy talousarvion vuoden loppuun mennessä ja samalla taloussuunnitelman vähintään kolmeksi vuodeksi.",
+  "haku": "\\btalousarvio\\w*",
+  "lahteet": [
+   {
+    "nimi": "Kuntalaki 110 §",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2015/410"
+   }
+  ]
  },
  {
   "slug": "tuloveroprosentti",
   "termi": "Tuloveroprosentti",
-  "selitys": "Prosentti, jonka mukaan asukas maksaa kunnalle veroa ansiotuloistaan (kunnallisvero). Valtuusto päättää sen vuosittain.",
-  "haku": "\\b(?:tuloveroprosent|kunnallisvero)\\w*"
+  "selitys": "Prosentti, jonka mukaan asukas maksaa kunnalle veroa ansiotuloistaan (kunnallisvero). Valtuusto päättää tuloveroprosentista viimeistään silloin, kun se hyväksyy talousarvion.",
+  "haku": "\\b(?:tuloveroprosent|kunnallisvero)\\w*",
+  "lahteet": [
+   {
+    "nimi": "Kuntalaki 111 §",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2015/410"
+   },
+   {
+    "nimi": "Valtiovarainministeriö: Ansiotulojen verotus",
+    "url": "https://vm.fi/verotus/henkiloverotus/ansiotulojen-verotus"
+   }
+  ]
  },
  {
   "slug": "kiinteistovero",
   "termi": "Kiinteistövero",
-  "selitys": "Vero, jota kiinteistön omistaja maksaa kunnalle maasta ja rakennuksista. Valtuusto päättää kiinteistöveroprosenteista lain asettamissa rajoissa.",
-  "haku": "\\bkiinteistöver\\w*"
+  "selitys": "Vero, jonka kiinteistön omistaja maksaa kunnalle maapohjasta ja rakennuksista. Valtuusto päättää kiinteistöveroprosenteista vuosittain lain määräämien rajojen sisällä.",
+  "haku": "\\bkiinteistöver\\w*",
+  "lahteet": [
+   {
+    "nimi": "Valtiovarainministeriö: Kiinteistöverotus",
+    "url": "https://vm.fi/verotus/kiinteistoverotus"
+   }
+  ]
  },
  {
   "slug": "asemakaava",
   "termi": "Asemakaava",
-  "selitys": "Tarkka suunnitelma siitä, mitä alueelle saa rakentaa, mihin ja kuinka paljon. Asemakaavan hyväksyy usein valtuusto, mutta pienempien kaavojen hyväksyminen voidaan siirtää muille toimielimille.",
-  "haku": "\\basemakaav\\w*"
+  "selitys": "Yksityiskohtainen suunnitelma siitä, mihin tarkoituksiin aluetta saa käyttää ja kuinka paljon sinne saa rakentaa.",
+  "haku": "\\basemakaav\\w*",
+  "lahteet": [
+   {
+    "nimi": "Ympäristöministeriö: Osallistun kaavoitukseen (opas 5/2016)",
+    "url": "https://www.doria.fi/bitstream/10024/130881/1/Opas%205%202016.pdf"
+   }
+  ]
  },
  {
   "slug": "yleiskaava",
   "termi": "Yleiskaava",
-  "selitys": "Yleispiirteinen suunnitelma laajemman alueen tai koko kunnan maankäytöstä, esimerkiksi siitä, missä on asumista, työpaikkoja ja viheralueita. Yleiskaava ohjaa tarkempaa asemakaavoitusta.",
-  "haku": "\\byleiskaav\\w*"
+  "selitys": "Yleispiirteinen suunnitelma kunnan tai sen osan maankäytöstä. Yleiskaava ohjaa tarkempaa asemakaavoitusta.",
+  "haku": "\\byleiskaav\\w*",
+  "lahteet": [
+   {
+    "nimi": "Ympäristöministeriö: Osallistun kaavoitukseen (opas 5/2016)",
+    "url": "https://www.doria.fi/bitstream/10024/130881/1/Opas%205%202016.pdf"
+   }
+  ]
  },
  {
   "slug": "nahtavilla",
   "termi": "Nähtävillä",
-  "selitys": "Kun kaava tai muu suunnitelma on nähtävillä, kuka tahansa voi tutustua siihen. Yleensä siitä voi silloin myös jättää mielipiteen tai muistutuksen määräaikaan mennessä.",
-  "haku": "\\bnähtävil\\w*"
+  "selitys": "Kun kaava on nähtävillä, siihen voi tutustua ja siitä voi jättää kunnalle mielipiteen (luonnosvaiheessa) tai kirjallisen muistutuksen (ehdotusvaiheessa) ilmoitettuun määräaikaan mennessä.",
+  "haku": "\\bnähtävil\\w*",
+  "lahteet": [
+   {
+    "nimi": "Ympäristöministeriö: Osallistun kaavoitukseen (opas 5/2016)",
+    "url": "https://www.doria.fi/bitstream/10024/130881/1/Opas%205%202016.pdf"
+   }
+  ]
  },
  {
   "slug": "oikaisuvaatimus",
   "termi": "Oikaisuvaatimus",
-  "selitys": "Kuntalain mukainen ensimmäinen keino hakea muutosta lautakunnan, kunnanhallituksen tai viranhaltijan päätökseen. Se tehdään kunnalle yleensä 14 päivän kuluessa siitä, kun päätöksestä on saatu tieto. Joissakin asioissa, kuten kaavoissa ja hankinnoissa, muutosta haetaan toisin. Ohjeet ovat aina pöytäkirjan lopussa.",
-  "haku": "\\boikaisuvaatimu\\w*"
+  "selitys": "Tapa hakea muutosta kunnanhallituksen, lautakunnan tai viranhaltijan päätökseen. Oikaisuvaatimus tehdään päätöksen tehneelle toimielimelle tai, jos päätöksen teki viranhaltija, sille toimielimelle, jonka alainen hän on, 14 päivän kuluessa siitä, kun päätöksestä on saatu tieto. Asukkaan katsotaan saaneen tiedon seitsemän päivän kuluttua siitä, kun pöytäkirja on julkaistu verkossa. Tarkat ohjeet ovat pöytäkirjan lopussa.",
+  "haku": "\\boikaisuvaatimu\\w*",
+  "lahteet": [
+   {
+    "nimi": "Kuntalaki 134, 138 ja 140 §",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2015/410"
+   }
+  ]
  },
  {
   "slug": "valitus",
   "termi": "Kunnallisvalitus",
-  "selitys": "Valitus hallinto-oikeuteen valtuuston päätöksestä tai oikaisuvaatimukseen annetusta päätöksestä. Määräaika on 30 päivää. Valituksen voi tehdä vain sillä perusteella, että päätös on syntynyt virheellisessä järjestyksessä, ylittää toimivallan tai on muuten lainvastainen.",
-  "haku": "\\b(?:kunnallisvalitu\\w*|valitus(?:aika\\w*|osoitu\\w*|ta)?|valitukse(?:n|lla|en|ssa|t)\\b)"
+  "selitys": "Valitus hallinto-oikeuteen valtuuston päätöksestä tai päätöksestä, joka on annettu oikaisuvaatimukseen. Määräaika on 30 päivää siitä, kun päätöksestä on saatu tieto. Valituksen voi tehdä vain sillä perusteella, että päätös on syntynyt virheellisessä järjestyksessä, päättäjä on ylittänyt toimivaltansa tai päätös on muuten lainvastainen.",
+  "haku": "\\bkunnallisvalitu\\w*",
+  "lahteet": [
+   {
+    "nimi": "Kuntalaki 135 ja 138 §",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2015/410"
+   }
+  ]
  },
  {
   "slug": "valtuustoaloite",
   "termi": "Valtuustoaloite",
-  "selitys": "Yhden tai useamman valtuutetun tekemä ehdotus siitä, että kunta selvittää tai tekee jotakin. Aloite ei ole päätös: kunta valmistelee siihen vastauksen, ja käsittelytapa on kirjattu kunnan hallintosääntöön.",
-  "haku": "\\bvaltuustoaloit\\w*"
+  "selitys": "Valtuutetun tai valtuutettujen tekemä kirjallinen aloite. Aloitteesta ei päätetä heti, vaan sen käsittelystä määrätään kunnan hallintosäännössä. Esimerkiksi Sipoossa aloite lähetetään kunnanhallituksen valmisteltavaksi.",
+  "haku": "\\bvaltuustoaloit\\w*",
+  "lahteet": [
+   {
+    "nimi": "Kuntalaki 90 §",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2015/410"
+   },
+   {
+    "nimi": "Sipoon hallintosääntö § 130",
+    "url": "https://www.sipoo.fi/wp-content/uploads/2025/09/Sipoon-kunnan-hallintosaanto-kv-1.9.2025-§-123.pdf"
+   }
+  ]
  },
  {
   "slug": "kuntalaisaloite",
   "termi": "Kuntalaisaloite",
-  "selitys": "Kunnan asukkaan tai asukkaiden tekemä aloite kunnan toimintaa koskevassa asiassa. Aloitteen tekijälle on kerrottava, mihin toimiin aloitteen takia on ryhdytty.",
-  "haku": "\\bkuntalaisaloit\\w*"
+  "selitys": "Kunnan asukkaan, kunnassa toimivan yhteisön tai säätiön tai kunnan palvelujen käyttäjän tekemä aloite kunnan toimintaa koskevassa asiassa. Aloitteen tekijälle on ilmoitettava, mihin toimiin aloitteen johdosta on ryhdytty.",
+  "haku": "\\bkuntalaisaloit\\w*",
+  "lahteet": [
+   {
+    "nimi": "Kuntalaki 23 §",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2015/410"
+   }
+  ]
  },
  {
   "slug": "lausunto",
   "termi": "Lausunto",
-  "selitys": "Kunnan toimielimen tai muun viranomaisen kannanotto asiaan, josta joku muu päättää. Lausunto ei ole päätös itse asiassa.",
-  "haku": "\\blausun(?:to|no)\\w*"
+  "selitys": "Kannanotto asiaan, jonka ratkaisee joku muu, esimerkiksi toinen viranomainen tai tuomioistuin. Esimerkiksi Sipoossa kunnanhallitus ja valiokunnat antavat lausuntoja oman alansa asioista.",
+  "haku": "\\blausun(?:to|no)\\w*",
+  "lahteet": [
+   {
+    "nimi": "Sipoon hallintosääntö § 26 ja 28",
+    "url": "https://www.sipoo.fi/wp-content/uploads/2025/09/Sipoon-kunnan-hallintosaanto-kv-1.9.2025-§-123.pdf"
+   },
+   {
+    "nimi": "Tuomioistuinvirasto: Pieni hallintotuomioistuinsanasto",
+    "url": "https://www.tuomioistuimet.fi/app/uploads/sites/12/2024/11/Pieni_hallintotuomioistuinsanasto-1.pdf"
+   }
+  ]
  },
  {
   "slug": "tarveselvitys",
   "termi": "Tarveselvitys",
-  "selitys": "Hankkeen ensimmäinen selvitys: miksi esimerkiksi uutta rakennusta tarvitaan, kenelle ja minkä kokoisena. Yleensä sen jälkeen tehdään tarkempi hankesuunnitelma ja vasta sitten päätös rakentamisesta.",
-  "haku": "\\btarveselvity\\w*"
+  "selitys": "Rakennushankkeen ensimmäinen selvitys: miksi tiloja tarvitaan, kenelle ja kuinka paljon, mitä vaihtoehtoja on (esimerkiksi peruskorjaus, laajennus tai uudisrakennus) ja paljonko hanke alustavasti maksaa. Sen jälkeen tehdään tarkempi hankesuunnitelma.",
+  "haku": "\\btarveselvity\\w*",
+  "lahteet": [
+   {
+    "nimi": "Kirkkonummen kunta: Hankeohje – Talonrakennushankkeet (2024)",
+    "url": "https://kirkkonummi.oncloudos.com/kokous/20241869-3-115539.PDF"
+   }
+  ]
  },
  {
   "slug": "hankesuunnitelma",
   "termi": "Hankesuunnitelma",
-  "selitys": "Tarkempi suunnitelma hankkeen laajuudesta, kustannuksista ja aikataulusta. Hyväksytty hankesuunnitelma on yleensä pohja päätökselle toteuttaa hanke.",
-  "haku": "\\bhankesuunnitelm\\w*"
+  "selitys": "Tarkempi suunnitelma rakennushankkeen laajuudesta, ratkaisuista, kustannuksista, rahoituksesta ja aikataulusta. Hankesuunnitelman hyväksyy hankkeen koon mukaan esimerkiksi valtuusto, kunnanhallitus tai lautakunta, ja hyväksyminen on usein samalla päätös hankkeen toteuttamisesta.",
+  "haku": "\\bhankesuunnitelm\\w*",
+  "lahteet": [
+   {
+    "nimi": "Kirkkonummen kunta: Hankeohje – Talonrakennushankkeet (2024)",
+    "url": "https://kirkkonummi.oncloudos.com/kokous/20241869-3-115539.PDF"
+   },
+   {
+    "nimi": "Helsingin kaupunki: Rakennushankkeet ja väistötilat",
+    "url": "https://www.hel.fi/fi/kaupunkiymparisto-ja-liikenne/kunnossapito/kaupungin-rakennusten-kunnossapito/rakennushankkeet-ja-vaistotilat"
+   },
+   {
+    "nimi": "Sipoon hallintosääntö § 26 ja 33",
+    "url": "https://www.sipoo.fi/wp-content/uploads/2025/09/Sipoon-kunnan-hallintosaanto-kv-1.9.2025-§-123.pdf"
+   }
+  ]
  },
  {
   "slug": "investointi",
   "termi": "Investointi",
-  "selitys": "Kunnan meno pitkäikäiseen omaisuuteen, kuten rakennuksiin, katuihin tai kalustoon. Investoinnit erotetaan talousarviossa kunnan käyttömenoista.",
-  "haku": "\\binvestoin\\w*"
+  "selitys": "Kunnan hankinta, josta on hyötyä usean vuoden ajan, kuten rakennus, katu tai kalusto. Talousarviossa investoinneilla on oma osansa.",
+  "haku": "\\binvestoin\\w*",
+  "lahteet": [
+   {
+    "nimi": "Kuntaliitto: Kunnan ja kuntayhtymän talousarvio ja -suunnitelma (2022)",
+    "url": "https://julkaisut.kuntaliitto.fi/2165"
+   }
+  ]
  },
  {
   "slug": "ymparistolupa",
   "termi": "Ympäristölupa",
-  "selitys": "Lupa toiminnalle, josta voi aiheutua ympäristön pilaantumista, esimerkiksi teollisuuslaitokselle tai suurelle eläinsuojalle.",
-  "haku": "\\bympäristölu[pv]\\w*"
+  "selitys": "Lupa toiminnalle, josta voi aiheutua ympäristön pilaantumisen vaaraa, esimerkiksi teollisuuslaitokselle tai suurelle eläinsuojalle.",
+  "haku": "\\bympäristölu[pv]\\w*",
+  "lahteet": [
+   {
+    "nimi": "Ympäristönsuojelulaki 27 § ja liite 1",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2014/527"
+   }
+  ]
  },
  {
   "slug": "hyvinvointialue",
   "termi": "Hyvinvointialue",
-  "selitys": "Hyvinvointialue vastaa sosiaali- ja terveyspalveluista sekä pelastustoimesta vuoden 2023 alusta. Kunta ei enää päätä näistä palveluista.",
-  "haku": "\\bhyvinvointialue\\w*"
+  "selitys": "Hyvinvointialue vastaa sosiaali- ja terveyspalvelujen sekä pelastustoimen järjestämisestä. Hyvinvointialueet ovat vastanneet näistä tehtävistä vuoden 2023 alusta.",
+  "haku": "\\bhyvinvointialue\\w*",
+  "lahteet": [
+   {
+    "nimi": "Valtiovarainministeriö: Hyvinvointialueet",
+    "url": "https://vm.fi/hyvinvointialueet"
+   }
+  ]
  },
  {
   "slug": "poydalle",
   "termi": "Pöydälle",
-  "selitys": "Kun asia jätetään pöydälle, sen käsittely siirtyy myöhempään kokoukseen. Asiasta ei siis vielä päätetty.",
-  "haku": "\\bpöydälle\\b"
+  "selitys": "Kun asia pannaan pöydälle, sen käsittely keskeytetään ja asia käsitellään myöhemmässä kokouksessa. Asiasta ei siis vielä päätetty.",
+  "haku": "\\bpöydälle\\b",
+  "lahteet": [
+   {
+    "nimi": "Sipoon hallintosääntö § 112 ja 153",
+    "url": "https://www.sipoo.fi/wp-content/uploads/2025/09/Sipoon-kunnan-hallintosaanto-kv-1.9.2025-§-123.pdf"
+   }
+  ]
  },
  {
   "slug": "palautus",
   "termi": "Palautettiin valmisteluun",
-  "selitys": "Toimielin ei tehnyt päätöstä vaan pyysi, että asiaa valmistellaan lisää. Asia tulee myöhemmin uudelleen päätettäväksi.",
-  "haku": "\\bpalautet\\w* (?:uudelleen )?valmisteluun\\b"
+  "selitys": "Toimielin ei päättänyt asiasta, vaan palautti sen valmisteltavaksi uudelleen.",
+  "haku": "\\bpalautet\\w* (?:uudelleen )?valmisteluun\\b",
+  "lahteet": [
+   {
+    "nimi": "Sipoon hallintosääntö § 153",
+    "url": "https://www.sipoo.fi/wp-content/uploads/2025/09/Sipoon-kunnan-hallintosaanto-kv-1.9.2025-§-123.pdf"
+   }
+  ]
  }
 ]

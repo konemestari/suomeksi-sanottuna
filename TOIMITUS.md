@@ -57,6 +57,16 @@ Lukijoiden palaute tulee sivuston lomakkeelta yksityisen repon `konemestari/suom
 
 Raporttiin kirjataan aina palautteiden tiivistelmä: montako tuli, mitä niissä sanottiin lyhyesti (ilman yhteystietoja) ja mitä niille tehtiin.
 
+## Sanasto
+
+`sanasto.json` sisältää termien selitykset, jotka näkyvät jutuissa napautettavina ja Miten kunnassa päätetään? -sivun Sanasto-osiossa. Selitykset ovat yhtä lailla julkaistua tekstiä kuin jutut.
+
+1. **Jokaisella termillä on vähintään yksi lähde** (`lahteet`: nimi ja osoite). Lähteeksi kelpaa laki Finlexissä, ministeriön tai muun viranomaisen sivu, Kuntaliiton julkaisu tai kunnan hallintosääntö. Lakiin viitattaessa nimeen merkitään pykälät. `build.py` keskeyttää rakentamisen, jos termiltä puuttuu lähde.
+2. **Jokainen selityksen väite pitää löytyä lähteestä.** Selitykset ovat yleispäteviä, eivät kuntakohtaisia (paitsi nimityserot, joille on lähde).
+3. **Uusi termi tai muutettu selitys julkaistaan vain riippumattoman tarkistuksen jälkeen.** Tarkistaja on erillinen agentti, joka ei ole nähnyt kirjoitusvaihetta. Se avaa lähteen ja vertaa jokaisen väitteen. Jos poikkeamia jää, muutosta ei julkaista.
+4. Kun termiin liittyvä laki muuttuu (esim. uusi alueidenkäyttölaki 1.1.2027), selitys ja lähde tarkistetaan uudelleen. Viikoittaisessa jälkitarkastuksessa katsotaan, onko jonkin sanastossa mainitun lain muutos tullut voimaan.
+5. Päivittäinen automaatio ei lisää uusia termejä omin päin, vaan kirjaa raporttiin ehdotuksen, jos sama selittämätön termi toistuu jutuissa.
+
 ## Ensimmäinen ajo
 
 `tila/kasitellyt.json` on tyhjä. Ensimmäisellä kerralla käsitellään kunkin kunnan viimeisen 30 päivän pöytäkirjat, ja nykyisten juttujen aiheita ei kirjoiteta uudelleen. Lisäksi jo julkaistut jutut ajetaan faktantarkistuksen läpi, ja virheet korjataan korjausmerkinnällä.

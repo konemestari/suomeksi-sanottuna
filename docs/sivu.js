@@ -144,6 +144,10 @@
       var lisaa = document.createElement("a"); lisaa.href = a.getAttribute("href"); lisaa.textContent = "Kaikki termit";
       laatikko.appendChild(s);
       laatikko.appendChild(document.createTextNode(t.selitys + " "));
+      (t.lahteet || []).forEach(function (l) {
+        var la = document.createElement("a"); la.href = l.url; la.textContent = "Lähde: " + l.nimi;
+        laatikko.appendChild(la); laatikko.appendChild(document.createTextNode(" · "));
+      });
       laatikko.appendChild(lisaa);
       var lohko = a.closest("p, li, dd") || a.parentNode;
       lohko.insertAdjacentElement("afterend", laatikko);
