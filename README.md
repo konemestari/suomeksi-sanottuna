@@ -6,9 +6,10 @@
 
 - `kunnat.json` – mukana olevat kunnat ja niiden päätösjulkaisut
 - `aiheet.json` – aiheet asukkaan arjen mukaan
+- `sanasto.json` – termien selitykset. Termin ensimmäinen esiintymä jutussa merkitään napautettavaksi (kenttä `haku` on säännöllinen lauseke), ja koko sanasto näkyy Miten kunnassa päätetään? -sivulla. Selitykset ovat yleispäteviä, eivät kuntakohtaisia.
 - `content/<kunta>/<pvm>-<nimi>.json` – yksi juttu per tiedosto
 - `build.py` – rakentaa sivuston `docs/`-kansioon (ei riippuvuuksia)
-- `tyyli.css`, `sivu.js` – ulkoasu ja pienet toiminnot (kunnan muistaminen, aihesuodatus, jakaminen)
+- `tyyli.css`, `sivu.js` – ulkoasu ja pienet toiminnot (kunnan muistaminen, aihesuodatus, jakaminen, termiselitykset)
 
 ## Julkaisu
 

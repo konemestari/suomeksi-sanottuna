@@ -1,4 +1,4 @@
-// Suomeksi sanottuna: kunnan muistaminen, aihesuodatus ja jakaminen.
+// Suomeksi sanottuna: kunnan muistaminen, aihesuodatus, jakaminen ja termiselitykset.
 (function () {
   var AVAIN = "ss-kunta";
 
@@ -119,6 +119,35 @@
           setTimeout(function () { nappi.textContent = "Jaa"; }, 2000);
         });
       }
+    });
+  });
+  // Termiselitykset: napautus avaa selityksen kappaleen alle, toinen napautus sulkee.
+  var sanastoEl = document.getElementById("sanasto");
+  var sanasto = {};
+  try { if (sanastoEl) sanasto = JSON.parse(sanastoEl.textContent); } catch (e) {}
+  document.querySelectorAll("a.termi").forEach(function (a) {
+    var t = sanasto[a.dataset.termi];
+    if (!t) return;
+    var laatikko = null;
+    a.setAttribute("role", "button");
+    a.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (laatikko) {
+        laatikko.remove(); laatikko = null;
+        a.setAttribute("aria-expanded", "false");
+        return;
+      }
+      laatikko = document.createElement("div");
+      laatikko.className = "termi-selitys";
+      laatikko.setAttribute("role", "note");
+      var s = document.createElement("strong"); s.textContent = t.termi + ": ";
+      var lisaa = document.createElement("a"); lisaa.href = a.getAttribute("href"); lisaa.textContent = "Kaikki termit";
+      laatikko.appendChild(s);
+      laatikko.appendChild(document.createTextNode(t.selitys + " "));
+      laatikko.appendChild(lisaa);
+      var lohko = a.closest("p, li, dd") || a.parentNode;
+      lohko.insertAdjacentElement("afterend", laatikko);
+      a.setAttribute("aria-expanded", "true");
     });
   });
 })();

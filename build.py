@@ -52,6 +52,57 @@ def inline(s):
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
 
 
+SANASTO = json.loads((ROOT / "sanasto.json").read_text(encoding="utf-8"))
+for _t in SANASTO:
+    _t["re"] = re.compile(_t["haku"], re.IGNORECASE)
+
+
+def merkitse_termit(html_teksti, kaytetyt, juuri):
+    """Merkitsee sanaston termin ensimmäisen esiintymän jutussa selitettäväksi.
+    Käsittelee vain tagien välistä tekstiä, ei tageja eikä linkkien sisältöä."""
+    osat = re.split(r"(<[^>]+>)", html_teksti)
+    linkissa = False
+    for i, osa in enumerate(osat):
+        if osa.startswith("<"):
+            if re.match(r"<a[\s>]", osa):
+                linkissa = True
+            elif osa == "</a>":
+                linkissa = False
+            continue
+        if linkissa or not osa:
+            continue
+        for t in SANASTO:
+            if t["slug"] in kaytetyt:
+                continue
+            m = t["re"].search(osa)
+            if not m:
+                continue
+            kaytetyt.add(t["slug"])
+            linkki = (f'<a class="termi" href="{juuri}paatoksenteko.html#sanasto-{t["slug"]}" '
+                      f'data-termi="{t["slug"]}" aria-expanded="false">{m.group(0)}</a>')
+            # Muut termit haetaan linkin edeltä ja jäljestä, ei linkin sisältä.
+            alku = merkitse_termit(osa[:m.start()], kaytetyt, juuri)
+            osa = alku + linkki + merkitse_termit(osa[m.end():], kaytetyt, juuri)
+            break
+        osat[i] = osa
+    return "".join(osat)
+
+
+def sanasto_data(kaytetyt):
+    """Jutussa käytettyjen termien selitykset sivu.js:n luettavaksi."""
+    if not kaytetyt:
+        return ""
+    d = {t["slug"]: {"termi": t["termi"], "selitys": t["selitys"]} for t in SANASTO if t["slug"] in kaytetyt}
+    return f'<script type="application/json" id="sanasto">{json.dumps(d, ensure_ascii=False).replace("</", "<\\/")}</script>'
+
+
+def sanasto_osio():
+    rivit = "".join(f'<dt id="sanasto-{t["slug"]}">{esc(t["termi"])}</dt><dd>{esc(t["selitys"])}</dd>'
+                    for t in sorted(SANASTO, key=lambda t: t["termi"]))
+    return (f'\n<h2 id="sanasto">Sanasto</h2>\n<p>Juttujen termit selitettyinä. Jutuissa termin voi avata napauttamalla sitä.</p>\n'
+            f'<dl class="sanasto">{rivit}</dl>\n')
+
+
 def paivamaarat_osio(lista):
     """Tärkeät päivämäärät -osio. Näytetään vain, jos jutussa on päivämääriä."""
     if not lista:
@@ -310,14 +361,18 @@ def main():
             aihelinkit = " ".join(f'<span class="aihemerkki">{esc(aiheet[a]["nimi"])}</span>'
                                   for a in n.get("aiheet", []) if a in aiheet)
             url = f"{BASE_URL}/{k['slug']}/{n['id']}.html"
+            kaytetyt = set()
+            t_ingressi = merkitse_termit(inline(n['ingressi']), kaytetyt, "../")
+            t_merkitys = merkitse_termit(inline(n['merkitys']), kaytetyt, "../")
+            t_teksti = merkitse_termit(kappaleet(n['teksti']), kaytetyt, "../")
             juttu = f"""<div data-tallenna-kunta="{k['slug']}" data-kunta-nimi="{esc(k['nimi'])}"></div>
 <article class="juttu">
   <p class="meta"><a class="kunta" href="index.html">{esc(k['nimi'])}</a> · {esc(n['toimielin'])} {esc(n['pykala'])} · {pvm_teksti(n['pvm'])}</p>
   <h1>{esc(n['otsikko'])}</h1>
-  <p class="ingressi">{inline(n['ingressi'])}</p>
-  <aside class="merkitys"><h2>Mitä tämä tarkoittaa sinulle?</h2><p>{inline(n['merkitys'])}</p></aside>
+  <p class="ingressi">{t_ingressi}</p>
+  <aside class="merkitys"><h2>Mitä tämä tarkoittaa sinulle?</h2><p>{t_merkitys}</p></aside>
   {paivamaarat_osio(n.get('paivamaarat'))}
-  {kappaleet(n['teksti'])}
+  {t_teksti}
   {f'<p class="korjaus"><strong>Korjaus:</strong> {inline(n["korjaus"])}</p>' if n.get("korjaus") else ""}
   <p class="aihemerkit">{aihelinkit}</p>
   <div class="toiminnot">
@@ -326,7 +381,8 @@ def main():
   </div>
   <section class="lahteet"><h2>Lähteet</h2><ul>{lahteet}</ul></section>
   {palautelomake(url, n['otsikko'])}
-</article>"""
+</article>
+{sanasto_data(kaytetyt)}"""
             (kansio / f"{n['id']}.html").write_text(
                 sivu(f"{k['nimi']}: {n['otsikko']}", juttu, "../", n["ingressi"], url, "article", aktiivinen=k["slug"],
                      kuva=f"jako-{k['slug']}.png", lastmod=n.get("muokattu", n["pvm"]),
@@ -362,7 +418,7 @@ def main():
 <p>Sivusto laskee kävijämääriä Cloudflare Web Analytics -palvelulla. Se ei käytä evästeitä eikä tunnista yksittäisiä kävijöitä. Tilastoista näkyy vain, montako kertaa sivuja on avattu ja mistä kävijät ovat tulleet.</p>
 """ + f"""<h2>Ylläpito</h2>
 <p>Suomeksi sanottuna on yksityishenkilön ylläpitämä palvelu. Se ei ole minkään kunnan virallinen palvelu. Julkaisija ja vastaava toimittaja: {JULKAISIJA}.</p>"""
-    paatos = (ROOT / "sivut" / "paatoksenteko.html").read_text(encoding="utf-8")
+    paatos = (ROOT / "sivut" / "paatoksenteko.html").read_text(encoding="utf-8") + sanasto_osio()
     (OUT / "paatoksenteko.html").write_text(
         sivu(f"Miten kunnassa päätetään? – {SITE_NAME}", paatos, "",
              "Kuka kunnassa päättää mistäkin, ja miten asukas voi vaikuttaa.",

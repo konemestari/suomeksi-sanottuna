@@ -1,0 +1,134 @@
+[
+ {
+  "slug": "valtuusto",
+  "termi": "Valtuusto",
+  "selitys": "Kunnan ylin päättäjä. Asukkaat valitsevat valtuutetut kuntavaaleissa neljäksi vuodeksi. Valtuusto päättää muun muassa kunnan talousarviosta, veroprosenteista ja strategiasta.",
+  "haku": "\\b(?:kunnan|kaupungin)?valtuusto(?:n|lle|ssa|sta|lta|on|a)?\\b"
+ },
+ {
+  "slug": "kunnanhallitus",
+  "termi": "Kunnanhallitus",
+  "selitys": "Valmistelee valtuuston päätettävät asiat ja huolehtii siitä, että päätökset pannaan toimeen. Johtaa kunnan hallintoa ja taloutta. Kaupungeissa sen nimi on kaupunginhallitus.",
+  "haku": "\\b(?:kunnan|kaupungin)hallitu(?:s|ksen|kselle|ksessa|ksesta|kselta|kseen)\\b"
+ },
+ {
+  "slug": "lautakunta",
+  "termi": "Lautakunta",
+  "selitys": "Luottamushenkilöistä koottu toimielin, joka päättää oman alansa asioista, esimerkiksi kouluista, rakentamisesta tai liikunnasta. Jäsenet valitsee valtuusto. Sipoossa lautakuntia kutsutaan valiokunniksi.",
+  "haku": "\\b\\w*(?:lautakun|valiokun)\\w*"
+ },
+ {
+  "slug": "viranhaltija",
+  "termi": "Viranhaltija",
+  "selitys": "Kunnan työntekijä, joka voi tehdä päätöksiä niissä asioissa, joihin hänelle on annettu päätösvalta. Viranhaltijapäätökset ovat yleensä pienempiä ja arkisia, kuten hankintoja ja yksittäisiä lupia.",
+  "haku": "\\bviranhaltij\\w*"
+ },
+ {
+  "slug": "talousarvio",
+  "termi": "Talousarvio",
+  "selitys": "Kunnan budjetti seuraavalle vuodelle: mihin rahaa käytetään ja mistä tulot tulevat. Valtuusto hyväksyy talousarvion.",
+  "haku": "\\btalousarvio\\w*"
+ },
+ {
+  "slug": "tuloveroprosentti",
+  "termi": "Tuloveroprosentti",
+  "selitys": "Prosentti, jonka mukaan asukas maksaa kunnalle veroa ansiotuloistaan (kunnallisvero). Valtuusto päättää sen vuosittain.",
+  "haku": "\\b(?:tuloveroprosent|kunnallisvero)\\w*"
+ },
+ {
+  "slug": "kiinteistovero",
+  "termi": "Kiinteistövero",
+  "selitys": "Vero, jota kiinteistön omistaja maksaa kunnalle maasta ja rakennuksista. Valtuusto päättää kiinteistöveroprosenteista lain asettamissa rajoissa.",
+  "haku": "\\bkiinteistöver\\w*"
+ },
+ {
+  "slug": "asemakaava",
+  "termi": "Asemakaava",
+  "selitys": "Tarkka suunnitelma siitä, mitä alueelle saa rakentaa, mihin ja kuinka paljon. Asemakaavan hyväksyy usein valtuusto, mutta pienempien kaavojen hyväksyminen voidaan siirtää muille toimielimille.",
+  "haku": "\\basemakaav\\w*"
+ },
+ {
+  "slug": "yleiskaava",
+  "termi": "Yleiskaava",
+  "selitys": "Yleispiirteinen suunnitelma laajemman alueen tai koko kunnan maankäytöstä, esimerkiksi siitä, missä on asumista, työpaikkoja ja viheralueita. Yleiskaava ohjaa tarkempaa asemakaavoitusta.",
+  "haku": "\\byleiskaav\\w*"
+ },
+ {
+  "slug": "nahtavilla",
+  "termi": "Nähtävillä",
+  "selitys": "Kun kaava tai muu suunnitelma on nähtävillä, kuka tahansa voi tutustua siihen. Yleensä siitä voi silloin myös jättää mielipiteen tai muistutuksen määräaikaan mennessä.",
+  "haku": "\\bnähtävil\\w*"
+ },
+ {
+  "slug": "oikaisuvaatimus",
+  "termi": "Oikaisuvaatimus",
+  "selitys": "Kuntalain mukainen ensimmäinen keino hakea muutosta lautakunnan, kunnanhallituksen tai viranhaltijan päätökseen. Se tehdään kunnalle yleensä 14 päivän kuluessa siitä, kun päätöksestä on saatu tieto. Joissakin asioissa, kuten kaavoissa ja hankinnoissa, muutosta haetaan toisin. Ohjeet ovat aina pöytäkirjan lopussa.",
+  "haku": "\\boikaisuvaatimu\\w*"
+ },
+ {
+  "slug": "valitus",
+  "termi": "Kunnallisvalitus",
+  "selitys": "Valitus hallinto-oikeuteen valtuuston päätöksestä tai oikaisuvaatimukseen annetusta päätöksestä. Määräaika on 30 päivää. Valituksen voi tehdä vain sillä perusteella, että päätös on syntynyt virheellisessä järjestyksessä, ylittää toimivallan tai on muuten lainvastainen.",
+  "haku": "\\b(?:kunnallisvalitu\\w*|valitus(?:aika\\w*|osoitu\\w*|ta)?|valitukse(?:n|lla|en|ssa|t)\\b)"
+ },
+ {
+  "slug": "valtuustoaloite",
+  "termi": "Valtuustoaloite",
+  "selitys": "Yhden tai useamman valtuutetun tekemä ehdotus siitä, että kunta selvittää tai tekee jotakin. Aloite ei ole päätös: kunta valmistelee siihen vastauksen, ja käsittelytapa on kirjattu kunnan hallintosääntöön.",
+  "haku": "\\bvaltuustoaloit\\w*"
+ },
+ {
+  "slug": "kuntalaisaloite",
+  "termi": "Kuntalaisaloite",
+  "selitys": "Kunnan asukkaan tai asukkaiden tekemä aloite kunnan toimintaa koskevassa asiassa. Aloitteen tekijälle on kerrottava, mihin toimiin aloitteen takia on ryhdytty.",
+  "haku": "\\bkuntalaisaloit\\w*"
+ },
+ {
+  "slug": "lausunto",
+  "termi": "Lausunto",
+  "selitys": "Kunnan toimielimen tai muun viranomaisen kannanotto asiaan, josta joku muu päättää. Lausunto ei ole päätös itse asiassa.",
+  "haku": "\\blausun(?:to|no)\\w*"
+ },
+ {
+  "slug": "tarveselvitys",
+  "termi": "Tarveselvitys",
+  "selitys": "Hankkeen ensimmäinen selvitys: miksi esimerkiksi uutta rakennusta tarvitaan, kenelle ja minkä kokoisena. Yleensä sen jälkeen tehdään tarkempi hankesuunnitelma ja vasta sitten päätös rakentamisesta.",
+  "haku": "\\btarveselvity\\w*"
+ },
+ {
+  "slug": "hankesuunnitelma",
+  "termi": "Hankesuunnitelma",
+  "selitys": "Tarkempi suunnitelma hankkeen laajuudesta, kustannuksista ja aikataulusta. Hyväksytty hankesuunnitelma on yleensä pohja päätökselle toteuttaa hanke.",
+  "haku": "\\bhankesuunnitelm\\w*"
+ },
+ {
+  "slug": "investointi",
+  "termi": "Investointi",
+  "selitys": "Kunnan meno pitkäikäiseen omaisuuteen, kuten rakennuksiin, katuihin tai kalustoon. Investoinnit erotetaan talousarviossa kunnan käyttömenoista.",
+  "haku": "\\binvestoin\\w*"
+ },
+ {
+  "slug": "ymparistolupa",
+  "termi": "Ympäristölupa",
+  "selitys": "Lupa toiminnalle, josta voi aiheutua ympäristön pilaantumista, esimerkiksi teollisuuslaitokselle tai suurelle eläinsuojalle.",
+  "haku": "\\bympäristölu[pv]\\w*"
+ },
+ {
+  "slug": "hyvinvointialue",
+  "termi": "Hyvinvointialue",
+  "selitys": "Hyvinvointialue vastaa sosiaali- ja terveyspalveluista sekä pelastustoimesta vuoden 2023 alusta. Kunta ei enää päätä näistä palveluista.",
+  "haku": "\\bhyvinvointialue\\w*"
+ },
+ {
+  "slug": "poydalle",
+  "termi": "Pöydälle",
+  "selitys": "Kun asia jätetään pöydälle, sen käsittely siirtyy myöhempään kokoukseen. Asiasta ei siis vielä päätetty.",
+  "haku": "\\bpöydälle\\b"
+ },
+ {
+  "slug": "palautus",
+  "termi": "Palautettiin valmisteluun",
+  "selitys": "Toimielin ei tehnyt päätöstä vaan pyysi, että asiaa valmistellaan lisää. Asia tulee myöhemmin uudelleen päätettäväksi.",
+  "haku": "\\bpalautet\\w* (?:uudelleen )?valmisteluun\\b"
+ }
+]

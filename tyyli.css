@@ -158,3 +158,12 @@ h1 { font-size: 2rem; line-height: 1.18; margin-top: 26px; }
 .nappi { font-weight: 600; }
 .toiminnot .nappi:first-child { background: var(--korostus); color: var(--nappi-teksti); }
 footer { border-top: 3px double var(--raja); }
+
+/* Termiselitykset */
+a.termi { color: inherit; text-decoration: underline dotted var(--korostus); text-decoration-thickness: 2px; text-underline-offset: 3px; cursor: help; }
+a.termi[aria-expanded="true"] { background: var(--korostus-tausta); }
+.termi-selitys { margin: 0.4em 0 1em; padding: 10px 12px; border-left: 3px solid var(--korostus); background: var(--korostus-tausta); font-size: 0.95em; }
+.merkitys .termi-selitys { margin-bottom: 0; }
+.sanasto dt { font-weight: 650; margin-top: 1em; scroll-margin-top: 1em; }
+.sanasto dd { margin: 0.2em 0 0; }
+.sanasto dt:target, .sanasto dt:target + dd { background: var(--korostus-tausta); }
