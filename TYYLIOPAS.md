@@ -27,6 +27,15 @@ Asukas on keskiössä. Palvelu tehdään asukkaalle, ei kunnalle, puolueille tai
 - Pituustavoite on 150–350 sanaa. Lyhyempi on sallittu, jos asiassa ei ole enempää kerrottavaa; täytettä ei lisätä. Lista on sallittu, kun asioita on monta.
 - Päivämäärät kirjoitetaan muodossa 7.12.2026 ja rahasummat muodossa 561 357 euroa. Isot summat voi pyöristää (noin 10,5 miljoonaa euroa), jos tarkka luku on myös tekstissä tai lähteessä.
 
+## 3b. Tärkeät päivämäärät
+
+Juttuun lisätään kenttä `"paivamaarat"`, kun lähteessä on asukkaalle tärkeitä päivämääriä. Osio näkyy heti ”Mitä tämä tarkoittaa sinulle?” -osion jälkeen. Jos päivämääriä ei ole, kenttää ei lisätä.
+
+- Mukaan otetaan vain päivät, joilla on merkitystä asukkaalle: muutoksen voimaantulo, nähtävilläolo ja mielipiteiden jättöaika (esim. kaava), asian seuraava käsittely toisessa toimielimessä sekä oikaisuvaatimuksen tai valituksen viimeinen päivä. Ei kokouksen omaa päivämäärää, joka näkyy jo jutussa.
+- Muoto: `{"pvm": "VVVV-KK-PP", "mita": "Lyhyt lause siitä, mitä silloin tapahtuu.", "peruste": "vapaaehtoinen lyhyt selitys"}`.
+- Jokaisen päivämäärän pitää löytyä lähteestä. **Poikkeus: määräajan saa laskea**, jos lähteessä kerrotaan kaikki laskun tekijät: pöytäkirjan nähtävilläolon alkupäivä, montako päivää siitä katsotaan, että asukas on saanut päätöksestä tiedon (yleensä 7), ja määräajan pituus (oikaisuvaatimus yleensä 14 päivää). Jos lähde lisäksi kertoo, että pyhäpäivälle tai lauantaille osuva viimeinen päivä siirtyy seuraavaan arkipäivään, siirto otetaan huomioon. Lasku tehdään aina skriptillä `tools/laske_maaraaika.py`, ja kenttään lisätään `"laskenta": {"alku": "VVVV-KK-PP", "tiedoksi": 7, "paivia": 14, "siirto": true}` sekä `"peruste"`, joka kertoo lukijalle laskun tekijät. Jos jokin tekijä puuttuu lähteestä tai skripti varoittaa, päivämäärää ei kirjoiteta, vaan kerrotaan pelkkä sääntö leipätekstissä.
+- Jos päätöksestä ei saa hakea muutosta (muutoksenhakukielto), määräaikaa ei mainita.
+
 ## 4. Faktat
 
 - **Jokainen luku, päivämäärä, nimi, paikka ja väite pitää löytyä lähteestä.** Ei omia päätelmiä, laskelmia, arvioita tai taustatietoja muistista.

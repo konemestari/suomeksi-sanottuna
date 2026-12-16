@@ -65,6 +65,14 @@ h1 { font-size: 1.55rem; line-height: 1.25; margin: 22px 0 8px; }
 .merkitys { background: var(--korostus-tausta); border-radius: 10px; padding: 12px 16px; margin: 14px 0 20px; }
 .merkitys h2 { font-size: 1rem; margin: 0 0 4px; color: var(--korostus); }
 .merkitys p { margin: 0; }
+.paivamaarat { border: 1px solid var(--raja); border-radius: 10px; padding: 12px 16px; margin: 0 0 20px; }
+.paivamaarat h2 { font-size: 1rem; margin: 0 0 6px; }
+.juttu .paivamaarat ul { list-style: none; padding: 0; margin: 0; }
+.paivamaarat li { margin: 0 0 8px; }
+.paivamaarat li:last-child { margin-bottom: 0; }
+.paivamaarat li strong { display: block; }
+.paivamaarat .mennyt { color: var(--toissijainen); }
+.paivamaarat .peruste { display: block; font-size: .85rem; color: var(--toissijainen); }
 .juttu ul { padding-left: 20px; }
 .juttu li { margin-bottom: 8px; }
 .aihemerkit { margin: 18px 0 0; }
@@ -146,6 +154,7 @@ h1 { font-size: 2rem; line-height: 1.18; margin-top: 26px; }
 .juttu .ingressi { font-size: 1.15rem; color: var(--teksti); font-weight: 500; }
 .merkitys { border-left: 5px solid var(--korostus); border-radius: 4px 10px 10px 4px; padding: 14px 18px; }
 .merkitys h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; }
+.paivamaarat h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--korostus); }
 .nappi { font-weight: 600; }
 .toiminnot .nappi:first-child { background: var(--korostus); color: var(--nappi-teksti); }
 footer { border-top: 3px double var(--raja); }

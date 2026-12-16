@@ -52,6 +52,19 @@ def inline(s):
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
 
 
+def paivamaarat_osio(lista):
+    """Tärkeät päivämäärät -osio. Näytetään vain, jos jutussa on päivämääriä."""
+    if not lista:
+        return ""
+    rivit = "".join(
+        f'<li{" class=\"mennyt\"" if p["pvm"] < date.today().isoformat() else ""}>'
+        f'<strong>{pvm_lyhyt(p["pvm"])}{" (mennyt)" if p["pvm"] < date.today().isoformat() else ""}</strong> {inline(p["mita"])}'
+        + (f'<span class="peruste">{inline(p["peruste"])}</span>' if p.get("peruste") else "")
+        + "</li>"
+        for p in sorted(lista, key=lambda p: p["pvm"]))
+    return f'<section class="paivamaarat"><h2>Tärkeät päivämäärät</h2><ul>{rivit}</ul></section>'
+
+
 def kappaleet(lohkot):
     """Muuntaa tekstilohkot HTML:ksi. Lohko, jonka rivit alkavat '- ', on lista."""
     out = []
@@ -303,6 +316,7 @@ def main():
   <h1>{esc(n['otsikko'])}</h1>
   <p class="ingressi">{inline(n['ingressi'])}</p>
   <aside class="merkitys"><h2>Mitä tämä tarkoittaa sinulle?</h2><p>{inline(n['merkitys'])}</p></aside>
+  {paivamaarat_osio(n.get('paivamaarat'))}
   {kappaleet(n['teksti'])}
   {f'<p class="korjaus"><strong>Korjaus:</strong> {inline(n["korjaus"])}</p>' if n.get("korjaus") else ""}
   <p class="aihemerkit">{aihelinkit}</p>

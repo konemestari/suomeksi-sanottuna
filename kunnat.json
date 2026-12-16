@@ -47,5 +47,33 @@
     "genetiivi": "Porvoon",
     "lahde": "https://porvoofi.oncloudos.com/",
     "tila": "mukana"
+  },
+  {
+    "slug": "karkola",
+    "nimi": "Kärkölä",
+    "genetiivi": "Kärkölän",
+    "lahde": "https://karkola.oncloudos.com/",
+    "tila": "odottaa"
+  },
+  {
+    "slug": "riihimaki",
+    "nimi": "Riihimäki",
+    "genetiivi": "Riihimäen",
+    "lahde": "https://kunta2.riihimaki.fi/ktwebscr/pk_tek_tweb.htm",
+    "tila": "odottaa"
+  },
+  {
+    "slug": "hyvinkaa",
+    "nimi": "Hyvinkää",
+    "genetiivi": "Hyvinkään",
+    "lahde": "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/pk_tek_tweb.htm",
+    "tila": "odottaa"
+  },
+  {
+    "slug": "jarvenpaa",
+    "nimi": "Järvenpää",
+    "genetiivi": "Järvenpään",
+    "lahde": "https://jarvenpaa.cloudnc.fi/",
+    "tila": "odottaa"
   }
 ]

@@ -17,6 +17,8 @@ Palauttaa koodin 1, jos jokin luku puuttuu lähteistä tai lähdettä ei saatu l
 import sys, json, re, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from hae_lahteet import hae_lahteet
+from laske_maaraaika import laske
+from datetime import date
 
 VALI = "[   ]"
 
@@ -54,7 +56,9 @@ def pyoristys_lahteesta(luku, jalkeen, arvot):
 
 def tarkista(polku):
     j = json.load(open(polku))
-    teksti = " ".join([j["otsikko"], j["ingressi"], j.get("merkitys", "")] + j["teksti"])
+    pvmt = j.get("paivamaarat", [])
+    teksti = " ".join([j["otsikko"], j["ingressi"], j.get("merkitys", "")] + j["teksti"]
+                      + [p.get("mita", "") + " " + p.get("peruste", "") for p in pvmt])
     lahteet = hae_lahteet(j)
     lukematta = [n for n, _, t in lahteet if t is None]
     raaka = "\n".join(t for _, _, t in lahteet if t)
@@ -78,6 +82,21 @@ def tarkista(polku):
             pyoristykset.append((l, a))
         else:
             puuttuvat.append(l)
+    # Tärkeät päivämäärät: laskettu päivä tarkistetaan laskemalla, muut lähteestä.
+    for p in pvmt:
+        d = date.fromisoformat(p["pvm"])
+        if p.get("laskenta"):
+            l = p["laskenta"]
+            oikea, varoitus = laske(l["alku"], l["tiedoksi"], l["paivia"], l.get("siirto", False))
+            if varoitus:
+                puuttuvat.append(f"päivämäärä {p['pvm']}: {varoitus}")
+            elif oikea != d:
+                puuttuvat.append(f"päivämäärä {p['pvm']}: LASKU VÄÄRIN, oikea on {oikea.isoformat()}")
+            a = date.fromisoformat(l["alku"])
+            if not any(normalisoi(f) in lahde for f in (f"{a.day}.{a.month}.{a.year}", f"{a.day:02d}.{a.month:02d}.{a.year}")):
+                puuttuvat.append(f"päivämäärä {p['pvm']}: laskennan alkupäivää {l['alku']} ei löydy lähteistä")
+        elif not any(normalisoi(f) in lahde for f in (f"{d.day}.{d.month}.{d.year}", f"{d.day:02d}.{d.month:02d}.{d.year}")):
+            puuttuvat.append(f"päivämäärä {p['pvm']} ei löydy lähteistä")
     return lukematta, puuttuvat, pyoristykset
 
 

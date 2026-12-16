@@ -4,7 +4,7 @@ Ajastettu tehtävä ajaa tämän prosessin kerran päivässä. Ihminen ei hyväk
 
 ## Vaiheet
 
-1. **Hae uudet asiat** jokaisesta kunnasta (`kunnat.json`):
+1. **Hae uudet asiat** jokaisesta kunnasta, jonka `tila` on `mukana` (`kunnat.json`). Kuntia, joiden tila on `odottaa`, ei käsitellä: ne odottavat verkkoyhteyden sallimista tai omaa hakutapaa, ja tila vaihdetaan erikseen, kun haku on testattu.
    - kokouslista `…/cgi/DREQUEST.PHP?page=meeting_frames` (näkyy, onko kokouksesta julkaistu esityslista vai pöytäkirja)
    - kokouksen asiat `…?page=meeting&id=<id>` ja yksittäinen pykälä `…?page=meetingitem&id=<id>` (`tools/hae_pykala.py`)
    - viranhaltijapäätökset `…?page=official_frames`
@@ -12,12 +12,14 @@ Ajastettu tehtävä ajaa tämän prosessin kerran päivässä. Ihminen ei hyväk
 2. **Päivitä Tulossa päätettäväksi:** poista asiat, joiden kokouksesta on julkaistu pöytäkirja, ja lisää uusien esityslistojen asukkaalle tärkeät asiat.
 3. **Valitse jutut** uusista pöytäkirjoista tyylioppaan kohdan 2 mukaan. Ota mukaan myös hylätyt jutut, joihin on merkitty, että ne kirjoitetaan uudelleen (palaute-repon avoimet issuet tunnisteella `hylatty`, ks. ”Hylätyt jutut”), ja sulje issue, kun juttu on julkaistu.
 4. **Lue lähteet kokonaan ennen kirjoittamista:** `python3 tools/hae_lahteet.py <juttu.json>` hakee jutun kaikki lähteet katkaisematta: pykälän verkkosivun, pykälän PDF:n ja liite-PDF:t. Lue aina pykälän loppu eli varsinainen *Päätös*-kohta, koska kokous on voinut muuttaa ehdotusta. Jos luku tai tieto on vain liitteessä, liite lisätään jutun `lahteet`-listaan. `tools/hae_pykala.py` palauttaa myös koko tekstin; älä anna sille merkkirajaa.
+   **Tärkeät päivämäärät** lisätään tyylioppaan kohdan 3b mukaan. Laskettu määräaika tehdään aina `tools/laske_maaraaika.py`-skriptillä.
    **Kirjoita** jutut tiedostoiksi `content/<kunta>/<pvm>-<lyhyt-nimi>.json`. Pvm on kokouksen päivä. Lisää kenttä `"julkaistu"` (julkaisupäivä, VVVV-KK-PP). Korjauksen yhteydessä lisätään `"muokattu"` samassa muodossa. Hakukoneet käyttävät näitä päivämääriä.
 5. **Lukutarkistus:** aja `python3 tools/tarkista_luvut.py <juttu.json>`. Skripti etsii jutun jokaisen luvun kaikista lähteistä. *EI LÄHTEISSÄ* -luvut ja *LÄHDE LUKEMATTA* -rivit korjataan ennen faktantarkistusta, ja jäljelle jääneet annetaan tarkistajalle selvitettäviksi. *Pyöristys*-rivit tarkistaja varmistaa (oikea sarake, vuosi ja asia). Skripti tarkistaa vain, että luku esiintyy lähteissä jossain kohdassa. Sitä, että luku koskee juuri jutussa kerrottua asiaa, tarkistaa agentti.
    **Faktantarkistus:** jokaisesta jutusta käynnistetään erillinen agentti, joka ei ole nähnyt kirjoitusvaihetta. Se saa jutun JSON-tiedoston, tyylioppaan, lukutarkistuksen tulosteen ja hakee itse kaikki jutun lähteet kokonaisina komennolla `python3 tools/hae_lahteet.py <juttu.json>` (myös liitteet). Agentti
    - listaa jokaisen jutun väitteen (luku, päivämäärä, nimi, paikka, päätöksen sisältö) ja merkitsee sen: *lähteessä* / *ei lähteessä* / *ristiriidassa* / *päätelmä* (kirjoittajan oma päättely, jota lähteessä ei sanota suoraan, esim. valmistelu esitettynä päätöksenä tai seuraus, jota lähde ei mainitse). Päätelmä on poikkeama. Otsikko, ingressi ja ”Mitä tämä tarkoittaa sinulle?” -osio tarkistetaan yhtä tiukasti kuin muu teksti.
    - käy erikseen läpi pykälän *Päätös*-kohdan ja vertaa sitä juttuun: muutettiinko ehdotusta, pantiinko asia pöydälle, palautettiinko se valmisteluun, äänestettiinkö, jätettiinkö eriävä mielipide ja jatkuuko käsittely toisessa toimielimessä. Jos jokin näistä puuttuu jutusta tai on kerrottu väärin, se on poikkeama.
-   - merkitsee kirjoittajan omat laskelmat (esim. arvonlisäveron lisääminen, prosenttimuutos, summien yhteenlasku) päätelmiksi, ellei sama luku ole lähteessä.
+   - tarkistaa Tärkeät päivämäärät: jokainen päivä on lähteessä, tai lasketun määräajan jokainen tekijä (alkupäivä, tiedoksisaannin päivät, määräajan pituus ja siirtosääntö) on lähteessä. Lukutarkistus laskee määräajan uudelleen. Päivämäärä, joka ei koske juuri tätä päätöstä, on poikkeama.
+   - merkitsee kirjoittajan omat laskelmat (esim. arvonlisäveron lisääminen, prosenttimuutos, summien yhteenlasku) päätelmiksi, ellei sama luku ole lähteessä. Ainoa poikkeus on tyylioppaan kohdan 3b mukainen määräajan lasku.
    - tarkistaa tyylioppaan säännöt (ehdotus vs. päätös, yksityishenkilöt, puolueet, mielipiteet, ”Mitä tämä tarkoittaa sinulle?” -osion ymmärrettävyys pelkän otsikon ja ingressin perusteella)
    - palauttaa tuloksen OK tai listan poikkeamista.
 6. **Korjaa ja tarkista uudelleen** kerran. Jos faktapoikkeamia (*ei lähteessä*, *ristiriidassa*, *päätelmä*) tai puolueettomuuteen, yksityishenkilöihin tai mielipiteisiin liittyviä poikkeamia on vielä, **juttua ei julkaista**. Se kirjataan hylätyksi (ks. ”Hylätyt jutut”). Pituus ja muut muotoseikat ovat tavoitteita: ne korjataan, jos voidaan, mutta ne eivät estä julkaisua.
