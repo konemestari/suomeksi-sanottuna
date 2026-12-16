@@ -4,10 +4,11 @@ Ajastettu tehtävä ajaa tämän prosessin kerran päivässä. Ihminen ei hyväk
 
 ## Vaiheet
 
-1. **Hae uudet asiat** jokaisesta kunnasta, jonka `tila` on `mukana` (`kunnat.json`). Kuntia, joiden tila on `odottaa`, ei käsitellä: ne odottavat verkkoyhteyden sallimista tai omaa hakutapaa, ja tila vaihdetaan erikseen, kun haku on testattu.
-   - kokouslista `…/cgi/DREQUEST.PHP?page=meeting_frames` (näkyy, onko kokouksesta julkaistu esityslista vai pöytäkirja)
-   - kokouksen asiat `…?page=meeting&id=<id>` ja yksittäinen pykälä `…?page=meetingitem&id=<id>` (`tools/hae_pykala.py`)
-   - viranhaltijapäätökset `…?page=official_frames`
+1. **Hae uudet asiat** jokaisesta kunnasta, jonka `tila` on `mukana` (`kunnat.json`). Kuntia, joiden tila on `odottaa`, ei käsitellä: ne odottavat, että niiden haku on testattu, ja tila vaihdetaan erikseen.
+   Hakutapa riippuu kunnan järjestelmästä (`kunnat.json`, kenttä `jarjestelma`). README:n kohdassa ”Aineiston haku” on tarkat osoitteet.
+   - **dynasty** (`*.oncloudos.com`): kokouslista `…/cgi/DREQUEST.PHP?page=meeting_frames` (näkyy, onko kokouksesta julkaistu esityslista vai pöytäkirja), kokouksen asiat `…?page=meeting&id=<id>`, yksittäinen pykälä `…?page=meetingitem&id=<id>` (`tools/hae_pykala.py`), viranhaltijapäätökset `…?page=official_frames`
+   - **ktweb** (Riihimäki, Hyvinkää): `tools/hae_ktweb.py` – `kokoukset` (pöytäkirjat), `esityslistat`, `pykalat`, `liitteet`, `vhp` (viranhaltijapäätökset), `teksti`
+   - **cloudnc** (Järvenpää): `tools/hae_cloudnc.py` – `toimielimet`, `kokoukset`, `pykalat`, `vhp`, `teksti` (tulostaa myös liitteiden osoitteet)
    - Käsitellyt kokoukset kirjataan tiedostoon `tila/kasitellyt.json`, ettei samaa asiaa käsitellä kahdesti.
 2. **Päivitä Tulossa päätettäväksi:** poista asiat, joiden kokouksesta on julkaistu pöytäkirja, ja lisää uusien esityslistojen asukkaalle tärkeät asiat.
 3. **Valitse jutut** uusista pöytäkirjoista tyylioppaan kohdan 2 mukaan. Ota mukaan myös hylätyt jutut, joihin on merkitty, että ne kirjoitetaan uudelleen (palaute-repon avoimet issuet tunnisteella `hylatty`, ks. ”Hylätyt jutut”), ja sulje issue, kun juttu on julkaistu.

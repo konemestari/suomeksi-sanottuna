@@ -24,12 +24,30 @@ Rakenna ennen committia: `python3 build.py`
 
 ## Aineiston haku
 
-Kaikki mukana olevat kunnat (`kunnat.json`) käyttävät Dynasty-julkaisua (`<kunta>.oncloudos.com`):
+Kunnan järjestelmä on `kunnat.json`-tiedoston kentässä `jarjestelma`. `tools/hae_lahteet.py` ja `tools/tarkista_luvut.py` tunnistavat kaikkien kolmen järjestelmän lähdeosoitteet.
+
+**dynasty** (`<kunta>.oncloudos.com`):
 
 - Uusimmat kokousasiat RSS:nä: `/cgi/DREQUEST.PHP?page=rss/meetingitems&show=50`
 - Kokouslista (esityslista vai pöytäkirja): `/cgi/DREQUEST.PHP?page=meeting_frames`
 - Yksittäinen pykälä: `/cgi/DREQUEST.PHP?page=meetingitem&id=<id>`, PDF: `/kokous/<id>.PDF`
+- Viranhaltijapäätökset: `?page=official_frames`, päätös `?page=official_decision&id=<id>`, PDF `/vhp/<id>.PDF`
 - `python3 tools/hae_pykala.py <host> <id>` tulostaa pykälän tekstin
+
+**ktweb** (Riihimäki `kunta2.riihimaki.fi`, Hyvinkää `asianhallintavhp.hyvinkaa.fi`), `tools/hae_ktweb.py`:
+
+- Toimielimet ja niiden numerot: `hae_ktweb.py toimielimet <host>`
+- Pöytäkirjat: `/ktwebscr/pk_kokl_tweb.htm?oper=where&kirjaamo=<nro>` (tyhjä = kaikki toimielimet; valinnaisesti `&pvm1=pp.kk.vvvv&pvm2=pp.kk.vvvv`). Esityslistat vastaavasti `epj_kokl_tweb.htm`.
+- Kokouksen pykälät: `/ktwebscr/pk_asil_tweb.htm?bid=<kokous>`
+- Pykälä: verkkosivu `/ktwebscr/fileshow?doctype=7&docid=<id>` (UTF-16), PDF `…doctype=3&docid=<id>`, liitteet `/ktwebscr/pk_attn_tweb.htm?id=<id>`
+- Viranhaltijapäätökset: `hae_ktweb.py vhp <host> <alku> <loppu>` (lomake `vparlist_tweb.htm`)
+
+**cloudnc** (Järvenpää `jarvenpaa.cloudnc.fi`), `tools/hae_cloudnc.py`:
+
+- Toimielimet: `/fi-FI/Toimielimet`, toimielimen kokoukset `/fi-FI/Toimielimet/<slug>`
+- Kokous: `/fi-FI/Toimielimet/<slug>/Kokous_<p><k><vvvv>` (päivä ilman etunollia; pöytäkirjan PDF Lataa-napissa)
+- Pykälä: `/fi-FI/content/<asia-id>/<kokous-id>`; PDF:t ja liitteet `/download/noname/{<guid>}/<nro>` (curl tarvitsee `-g`)
+- Viranhaltijapäätökset: `/fi-FI/Viranhaltijat`
 
 Juttuja tehdään vain pöytäkirjoista eli jo tehdyistä päätöksistä, ei esityslistoista.
 

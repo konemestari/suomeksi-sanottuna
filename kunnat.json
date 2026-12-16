@@ -4,76 +4,87 @@
     "nimi": "Mäntsälä",
     "genetiivi": "Mäntsälän",
     "lahde": "https://mantsalad10.oncloudos.com/",
-    "tila": "mukana"
+    "tila": "mukana",
+    "jarjestelma": "dynasty"
   },
   {
     "slug": "nurmijarvi",
     "nimi": "Nurmijärvi",
     "genetiivi": "Nurmijärven",
     "lahde": "https://nurmijarvi10.oncloudos.com/",
-    "tila": "mukana"
+    "tila": "mukana",
+    "jarjestelma": "dynasty"
   },
   {
     "slug": "sipoo",
     "nimi": "Sipoo",
     "genetiivi": "Sipoon",
     "lahde": "https://sipoofi.oncloudos.com/",
-    "tila": "mukana"
+    "tila": "mukana",
+    "jarjestelma": "dynasty"
   },
   {
     "slug": "askola",
     "nimi": "Askola",
     "genetiivi": "Askolan",
     "lahde": "https://askola.oncloudos.com/",
-    "tila": "mukana"
+    "tila": "mukana",
+    "jarjestelma": "dynasty"
   },
   {
     "slug": "orimattila",
     "nimi": "Orimattila",
     "genetiivi": "Orimattilan",
     "lahde": "https://orimattilad10.oncloudos.com/",
-    "tila": "mukana"
+    "tila": "mukana",
+    "jarjestelma": "dynasty"
   },
   {
     "slug": "tuusula",
     "nimi": "Tuusula",
     "genetiivi": "Tuusulan",
     "lahde": "https://tuusula.oncloudos.com/",
-    "tila": "mukana"
+    "tila": "mukana",
+    "jarjestelma": "dynasty"
   },
   {
     "slug": "porvoo",
     "nimi": "Porvoo",
     "genetiivi": "Porvoon",
     "lahde": "https://porvoofi.oncloudos.com/",
-    "tila": "mukana"
+    "tila": "mukana",
+    "jarjestelma": "dynasty"
   },
   {
     "slug": "karkola",
     "nimi": "Kärkölä",
     "genetiivi": "Kärkölän",
     "lahde": "https://karkola.oncloudos.com/",
-    "tila": "odottaa"
+    "tila": "mukana",
+    "jarjestelma": "dynasty"
   },
   {
     "slug": "riihimaki",
     "nimi": "Riihimäki",
     "genetiivi": "Riihimäen",
     "lahde": "https://kunta2.riihimaki.fi/ktwebscr/pk_tek_tweb.htm",
-    "tila": "odottaa"
+    "tila": "odottaa",
+    "jarjestelma": "ktweb"
   },
   {
     "slug": "hyvinkaa",
     "nimi": "Hyvinkää",
     "genetiivi": "Hyvinkään",
     "lahde": "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/pk_tek_tweb.htm",
-    "tila": "odottaa"
+    "tila": "odottaa",
+    "jarjestelma": "ktweb"
   },
   {
     "slug": "jarvenpaa",
     "nimi": "Järvenpää",
     "genetiivi": "Järvenpään",
     "lahde": "https://jarvenpaa.cloudnc.fi/",
-    "tila": "odottaa"
+    "tila": "odottaa",
+    "jarjestelma": "cloudnc"
   }
 ]

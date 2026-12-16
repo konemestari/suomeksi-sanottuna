@@ -1,38 +1,28 @@
 """Hakee jutun kaikki lähteet kokonaisina: pykälien verkkosivut ja PDF:t (myös liitteet).
+Tuetut järjestelmät: Dynasty (oncloudos.com), KTweb (fileshow) ja CloudNC (cloudnc.fi).
 
 Käyttö: python3 tools/hae_lahteet.py content/<kunta>/<juttu>.json > lahteet.txt
 Faktantarkistaja saa tämän tulosteen. Mitään ei katkaista.
 """
-import sys, json, subprocess, tempfile, os
+import sys, json, os
 from urllib.parse import urlparse, parse_qs
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from hae_pykala import hae
-
-def pdf_teksti(url):
-    with tempfile.TemporaryDirectory() as d:
-        p = os.path.join(d, "l.pdf")
-        subprocess.run(["curl", "-s", "-A", "Mozilla/5.0", "--max-time", "180", "-o", p, url], check=False)
-        if not os.path.exists(p) or os.path.getsize(p) == 0:
-            return None
-        r = subprocess.run(["pdftotext", "-layout", p, "-"], capture_output=True)
-        if r.returncode == 0 and r.stdout.strip():
-            return r.stdout.decode("utf-8", errors="replace")
-        try:
-            from pypdf import PdfReader
-            return "\n".join(pg.extract_text() or "" for pg in PdfReader(p).pages)
-        except Exception:
-            return None
+import verkko, hae_ktweb, hae_cloudnc
 
 def hae_lahteet(juttu):
     osat = []
     for l in juttu["lahteet"]:
         url = l["url"]; u = urlparse(url); q = parse_qs(u.query)
-        if "meetingitem" in url and "id" in q:
+        if "meetingitem" in url and "id" in q:  # Dynasty
             t = hae(u.hostname.split(".")[0], q["id"][0])
-        elif url.upper().endswith(".PDF"):
-            t = pdf_teksti(url)
-        else:
-            t = None
+        elif "fileshow" in u.path and q.get("doctype") == ["7"]:  # KTweb, pykälä HTML
+            t = hae_ktweb.teksti(url)
+        elif "/content/" in u.path and u.hostname.endswith("cloudnc.fi"):  # CloudNC, pykälä
+            t = hae_cloudnc.teksti(url)
+        else:  # PDF: Dynasty .PDF, KTweb doctype=3, CloudNC /download/
+            b, ty = verkko.hae(url, aikaraja=180)
+            t = verkko.pdf_tekstiksi(b) if verkko.on_pdf(b, ty) else None
         osat.append((l["nimi"], url, t))
     return osat
 

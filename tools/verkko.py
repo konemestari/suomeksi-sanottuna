@@ -1,0 +1,65 @@
+"""Yhteiset apufunktiot kuntien julkaisujen hakuun (Dynasty, KTweb, CloudNC).
+
+- hae(url, data=None): lataa sivun curlilla. Palauttaa (tavut, content-type).
+  -g estää curlia tulkitsemasta CloudNC-osoitteiden {}-sulkeita globeiksi.
+- pura(tavut, content_type): tunnistaa merkistön (UTF-16, UTF-8 tai ISO-8859-1).
+- html_tekstiksi(html): HTML pelkäksi tekstiksi. Mitään ei katkaista.
+"""
+import re, html, subprocess, tempfile, os
+
+
+def hae(url, data=None, aikaraja=60):
+    with tempfile.TemporaryDirectory() as d:
+        otsakkeet = os.path.join(d, "h")
+        komento = ["curl", "-sS", "-g", "-L", "-A", "Mozilla/5.0", "--max-time", str(aikaraja),
+                   "-D", otsakkeet, url]
+        for k, v in (data or {}).items():
+            komento += ["--data-urlencode", f"{k}={v}"]
+        r = subprocess.run(komento, capture_output=True)
+        tyyppi = ""
+        if os.path.exists(otsakkeet):
+            for rivi in open(otsakkeet, encoding="latin-1"):
+                if rivi.lower().startswith("content-type:"):
+                    tyyppi = rivi.split(":", 1)[1].strip().lower()  # viimeinen (uudelleenohjausten jälkeen)
+        return r.stdout, tyyppi
+
+
+def pura(tavut, tyyppi=""):
+    m = re.search(r"charset=([\w-]+)", tyyppi or "")
+    if tavut[:2] in (b"\xff\xfe", b"\xfe\xff") or (m and m.group(1).startswith("utf-16")):
+        return tavut.decode("utf-16", errors="replace")
+    if tavut[:200].count(b"\x00") > 20:  # UTF-16 ilman otsaketta
+        return tavut.decode("utf-16-le", errors="replace")
+    if m and m.group(1) == "utf-8":
+        return tavut.decode("utf-8", errors="replace")
+    try:
+        return tavut.decode("utf-8")
+    except UnicodeDecodeError:
+        return tavut.decode("latin-1")
+
+
+def html_tekstiksi(t):
+    t = re.sub(r"(?is)<(script|style|nav|header|footer)\b.*?</\1>", "", t)
+    t = re.sub(r"(?i)<br\s*/?>|</p>|</tr>|</div>|</li>|</h\d>", "\n", t)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t))
+    t = re.sub(r"[ \t\xa0]+", " ", t)
+    t = re.sub(r"\n\s*\n+", "\n", t)
+    return t.strip()
+
+
+def on_pdf(tavut, tyyppi=""):
+    return tavut[:5] == b"%PDF-" or "application/pdf" in (tyyppi or "")
+
+
+def pdf_tekstiksi(tavut):
+    with tempfile.TemporaryDirectory() as d:
+        p = os.path.join(d, "l.pdf")
+        open(p, "wb").write(tavut)
+        r = subprocess.run(["pdftotext", "-layout", p, "-"], capture_output=True)
+        if r.returncode == 0 and r.stdout.strip():
+            return r.stdout.decode("utf-8", errors="replace")
+        try:
+            from pypdf import PdfReader
+            return "\n".join(pg.extract_text() or "" for pg in PdfReader(p).pages)
+        except Exception:
+            return None
