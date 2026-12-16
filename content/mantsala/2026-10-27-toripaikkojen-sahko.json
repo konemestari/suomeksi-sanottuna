@@ -1,0 +1,34 @@
+{
+  "kunta": "mantsala",
+  "pvm": "2026-10-27",
+  "julkaistu": "2026-12-16",
+  "toimielin": "Tekninen ja elinvoimalautakunta",
+  "pykala": "§ 104",
+  "aiheet": [
+    "talous"
+  ],
+  "otsikko": "Toripaikan sähkö maksaa yli viikon varauksissa 20 senttiä kilowattitunnilta vuodesta 2027",
+  "ingressi": "Mäntsälän toripaikkojen pitkäaikaisvarauksissa sähköstä peritään 1.1.2027 alkaen todellisen kulutuksen mukaan 20 senttiä kilowattitunnilta ilman arvonlisäveroa. Itse toripaikat ovat taksan mukaan maksuttomia.",
+  "merkitys": "Jos varaat Mäntsälän torilta paikan yli seitsemäksi vuorokaudeksi ja käytät sähköä, maksat vuoden 2027 alusta sähköstä kulutuksen mukaan 25,1 senttiä kilowattitunnilta arvonlisäveroineen.",
+  "teksti": [
+    "Mäntsälän tekninen ja elinvoimalautakunta hyväksyi 27.10.2026 teknisen toimialan taksat ja maksut, jotka ovat voimassa 1.1.2027 alkaen toistaiseksi.",
+    "Taksaan lisättiin toripaikkojen sähkön hinta. Pitkäaikaisissa, yli seitsemän vuorokauden toripaikkavarauksissa sähköstä veloitetaan todellisen kulutuksen mukaan **20 senttiä kilowattitunnilta** ilman arvonlisäveroa eli 25,1 senttiä arvonlisäveron kanssa. Päätöksen mukaan hinta perustuu kunnalle aiheutuviin keskimääräisiin sähkökustannuksiin.",
+    "Taksan mukaan toripaikat ovat maksuttomia: yksittäinen toripaikka ja koko tori maksavat 0 euroa sekä lyhyissä, alle kahden kuukauden varauksissa että pitkäaikaisissa varauksissa.",
+    "Toinen muutos koskee kunnan työkoneiden ja kuljetuskaluston tuntihintoja. Pakettiauton kunnan sisäiseen käyttöön tarkoitetusta tuntihinnasta poistettiin siihen aiemmin liittynyt 100 kilometriä, koska se oli päätöksen mukaan tarpeeton.",
+    "Taksoihin on merkitty valmiiksi myös arvonlisäverolliset hinnat. Jos arvonlisäverokanta muuttuu, hintoihin lisätään kulloinkin voimassa oleva vero."
+  ],
+  "lahteet": [
+    {
+      "nimi": "Tekninen ja elinvoimalautakunta 27.10.2026 § 104 (verkkosivu)",
+      "url": "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026610-8"
+    },
+    {
+      "nimi": "Tekninen ja elinvoimalautakunta 27.10.2026 § 104 (PDF)",
+      "url": "https://mantsalad10.oncloudos.com/kokous/2026610-8.PDF"
+    },
+    {
+      "nimi": "Liite 1: taksat ja maksut 1.1.2027 (PDF)",
+      "url": "https://mantsalad10.oncloudos.com/kokous/2026610-8-31599.PDF"
+    }
+  ]
+}
