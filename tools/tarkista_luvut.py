@@ -24,7 +24,7 @@ VALI = "[   ]"
 
 
 def normalisoi(s):
-    return re.sub(r"[\s  .]", "", s)
+    return re.sub(r"[\s  .\u200b\u200c\u200d\ufeff\u00ad]", "", s)
 
 
 def numeroksi(s):

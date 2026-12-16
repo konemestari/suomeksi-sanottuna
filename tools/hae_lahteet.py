@@ -4,7 +4,7 @@ Tuetut järjestelmät: Dynasty (oncloudos.com), KTweb (fileshow) ja CloudNC (clo
 Käyttö: python3 tools/hae_lahteet.py content/<kunta>/<juttu>.json > lahteet.txt
 Faktantarkistaja saa tämän tulosteen. Mitään ei katkaista.
 """
-import sys, json, os
+import sys, json, os, time
 from urllib.parse import urlparse, parse_qs
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from hae_pykala import hae
@@ -12,7 +12,9 @@ import verkko, hae_ktweb, hae_cloudnc
 
 def hae_lahteet(juttu):
     osat = []
-    for l in juttu["lahteet"]:
+    for i, l in enumerate(juttu["lahteet"]):
+        if i:
+            time.sleep(1)  # ei kuormiteta kuntien palvelimia
         url = l["url"]; u = urlparse(url); q = parse_qs(u.query)
         if "meetingitem" in url and "id" in q:  # Dynasty
             t = hae(u.hostname.split(".")[0], q["id"][0])

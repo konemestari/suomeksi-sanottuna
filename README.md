@@ -39,15 +39,16 @@ Kunnan järjestelmä on `kunnat.json`-tiedoston kentässä `jarjestelma`. `tools
 - Toimielimet ja niiden numerot: `hae_ktweb.py toimielimet <host>`
 - Pöytäkirjat: `/ktwebscr/pk_kokl_tweb.htm?oper=where&kirjaamo=<nro>` (tyhjä = kaikki toimielimet; valinnaisesti `&pvm1=pp.kk.vvvv&pvm2=pp.kk.vvvv`). Esityslistat vastaavasti `epj_kokl_tweb.htm`.
 - Kokouksen pykälät: `/ktwebscr/pk_asil_tweb.htm?bid=<kokous>`
-- Pykälä: verkkosivu `/ktwebscr/fileshow?doctype=7&docid=<id>` (UTF-16), PDF `…doctype=3&docid=<id>`, liitteet `/ktwebscr/pk_attn_tweb.htm?id=<id>`
+- Pykälä: verkkosivu `/ktwebscr/fileshow?doctype=7&docid=<id>` (UTF-16), PDF `…doctype=3&docid=<id>`, liitteet `/ktwebscr/pk_attn_tweb.htm?id=<id>` (id = pykälän docid)
 - Viranhaltijapäätökset: `hae_ktweb.py vhp <host> <alku> <loppu>` (lomake `vparlist_tweb.htm`)
 
 **cloudnc** (Järvenpää `jarvenpaa.cloudnc.fi`), `tools/hae_cloudnc.py`:
 
 - Toimielimet: `/fi-FI/Toimielimet`, toimielimen kokoukset `/fi-FI/Toimielimet/<slug>`
-- Kokous: `/fi-FI/Toimielimet/<slug>/Kokous_<p><k><vvvv>` (päivä ilman etunollia; pöytäkirjan PDF Lataa-napissa)
+- Kokous: `/fi-FI/Toimielimet/<slug>/Kokous_<p><k><vvvv>` (päivä ilman etunollia, joten osoite on monitulkintainen: ota se aina `kokoukset`- tai `uudet`-listasta, älä muodosta käsin; pöytäkirjan PDF Lataa-napissa)
 - Pykälä: `/fi-FI/content/<asia-id>/<kokous-id>`; PDF:t ja liitteet `/download/noname/{<guid>}/<nro>` (curl tarvitsee `-g`)
 - Viranhaltijapäätökset: `/fi-FI/Viranhaltijat`
+- CloudNC lisää tekstiin nollalevyisiä välilyöntejä (U+200B); työkalut poistavat ne.
 
 Juttuja tehdään vain pöytäkirjoista eli jo tehdyistä päätöksistä, ei esityslistoista.
 

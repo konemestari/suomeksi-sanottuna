@@ -2,10 +2,17 @@
 
 - hae(url, data=None): lataa sivun curlilla. Palauttaa (tavut, content-type).
   -g estää curlia tulkitsemasta CloudNC-osoitteiden {}-sulkeita globeiksi.
-- pura(tavut, content_type): tunnistaa merkistön (UTF-16, UTF-8 tai ISO-8859-1).
+- pura(tavut, content_type): tunnistaa merkistön (UTF-16, UTF-8 tai windows-1252/ISO-8859-1).
 - html_tekstiksi(html): HTML pelkäksi tekstiksi. Mitään ei katkaista.
 """
 import re, html, subprocess, tempfile, os
+
+# Nollalevyiset merkit ja tavutusvihje (CloudNC lisää U+200B:n yhdysmerkkien ja pilkkujen perään).
+NAKYMATTOMAT = dict.fromkeys(map(ord, "\u200b\u200c\u200d\ufeff\u00ad"))
+
+
+def poista_nakymattomat(t):
+    return t.translate(NAKYMATTOMAT) if t else t
 
 
 def hae(url, data=None, aikaraja=60):
@@ -32,16 +39,22 @@ def hae(url, data=None, aikaraja=60):
 
 def pura(tavut, tyyppi=""):
     m = re.search(r"charset=([\w-]+)", tyyppi or "")
-    if tavut[:2] in (b"\xff\xfe", b"\xfe\xff") or (m and m.group(1).startswith("utf-16")):
+    merkisto = m.group(1) if m else ""
+    if not merkisto:  # KTweb kertoo merkistön vain <meta charset>-tagissa
+        m = re.search(rb'<meta[^>]+charset=["\']?([\w-]+)', tavut[:3000], re.I)
+        merkisto = m.group(1).decode("ascii", "ignore").lower() if m else ""
+    if tavut[:2] in (b"\xff\xfe", b"\xfe\xff") or merkisto.startswith("utf-16"):
         return tavut.decode("utf-16", errors="replace")
     if tavut[:200].count(b"\x00") > 20:  # UTF-16 ilman otsaketta
         return tavut.decode("utf-16-le", errors="replace")
-    if m and m.group(1) == "utf-8":
+    if merkisto == "utf-8":
         return tavut.decode("utf-8", errors="replace")
+    if merkisto in ("windows-1252", "iso-8859-1", "latin-1", "latin1"):
+        return tavut.decode("cp1252", errors="replace")
     try:
         return tavut.decode("utf-8")
     except UnicodeDecodeError:
-        return tavut.decode("latin-1")
+        return tavut.decode("cp1252", errors="replace")  # latin-1:n laajennus (– ja €)
 
 
 def html_tekstiksi(t):
@@ -50,7 +63,7 @@ def html_tekstiksi(t):
     t = html.unescape(re.sub(r"<[^>]+>", " ", t))
     t = re.sub(r"[ \t\xa0]+", " ", t)
     t = re.sub(r"\n\s*\n+", "\n", t)
-    return t.strip()
+    return poista_nakymattomat(t).strip()
 
 
 def on_pdf(tavut, tyyppi=""):
@@ -63,10 +76,10 @@ def pdf_tekstiksi(tavut):
         open(p, "wb").write(tavut)
         r = subprocess.run(["pdftotext", "-layout", p, "-"], capture_output=True)
         if r.returncode == 0 and r.stdout.strip():
-            return r.stdout.decode("utf-8", errors="replace")
+            return poista_nakymattomat(r.stdout.decode("utf-8", errors="replace"))
         try:
             from pypdf import PdfReader
             t = "\n".join(pg.extract_text() or "" for pg in PdfReader(p).pages)
         except Exception:
             return None
-        return t if t.strip() else None  # skannattu PDF ilman tekstiä = lukematta
+        return poista_nakymattomat(t) if t.strip() else None  # skannattu PDF ilman tekstiä = lukematta

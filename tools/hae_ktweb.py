@@ -5,7 +5,7 @@ Komennot (tulostavat sarkaimilla erotettuja rivejä tai tekstin):
   python3 tools/hae_ktweb.py kokoukset <host> [kirjaamo] [pp.kk.vvvv pp.kk.vvvv]   pöytäkirjat
   python3 tools/hae_ktweb.py esityslistat <host> [kirjaamo] [pp.kk.vvvv pp.kk.vvvv]
   python3 tools/hae_ktweb.py pykalat <host> <bid> [pk|epj]
-  python3 tools/hae_ktweb.py liitteet <host> <asia-id> [vhp]                       vhp = viranhaltijapäätöksen liitteet
+  python3 tools/hae_ktweb.py liitteet <host> <asia-id> [vhp]                       asia-id = pykälän docid; vhp = viranhaltijapäätöksen liitteet
   python3 tools/hae_ktweb.py vhp <host> <pp.kk.vvvv> <pp.kk.vvvv>                  viranhaltijapäätökset
   python3 tools/hae_ktweb.py teksti <url>                                          pykälän tai päätöksen koko teksti
 
@@ -38,7 +38,8 @@ def _solut(rivi):
 
 def toimielimet(host, tyyppi="pk"):
     t = _sivu(host, f"{tyyppi}_tek_tweb.htm")
-    return [(v, _siisti(n)) for v, n in re.findall(r'<option[^>]*value="(\d+)"[^>]*>([^<]+)', t)]
+    # Sivulla on kaksi valintalistaa: sama toimielin vain kerran.
+    return list(dict.fromkeys((v, _siisti(n)) for v, n in re.findall(r'<option[^>]*value="(\d+)"[^>]*>([^<]+)', t)))
 
 
 def kokoukset(host, kirjaamo="", pvm1="", pvm2="", tyyppi="pk"):
