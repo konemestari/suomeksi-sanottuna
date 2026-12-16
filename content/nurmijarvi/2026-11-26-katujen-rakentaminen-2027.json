@@ -1,6 +1,8 @@
 {
   "kunta": "nurmijarvi",
   "pvm": "2026-11-26",
+  "julkaistu": "2026-12-15",
+  "muokattu": "2026-12-16",
   "toimielin": "Tekninen lautakunta",
   "pykala": "§ 55",
   "aiheet": [
@@ -8,15 +10,15 @@
     "rakentaminen"
   ],
   "otsikko": "Nämä Nurmijärven kadut ovat mukana vuoden 2027 rakentamisohjelmassa",
-  "ingressi": "Kunta käyttää ensi vuonna noin 10,5 miljoonaa euroa katuihin, työpaikka-alueisiin, päällystykseen, puistoihin ja liikuntapaikkoihin. Katukohteista suurin on Viirinlaakso II:n päiväkodin ja koulun alue Klaukkalassa.",
+  "ingressi": "Kunta käyttää ensi vuonna noin 10,5 miljoonaa euroa muun muassa katuihin, työpaikka-alueisiin, päällystykseen, puistoihin ja liikuntapaikkoihin sekä valtion kanssa yhteisiin tiehankkeisiin. Katukohteista suurin on Viirinlaakso II:n päiväkodin ja koulun alue Klaukkalassa.",
   "teksti": [
-    "Tekninen lautakunta hyväksyi kunnallistekniikan rakentamisohjelman vuodelle 2027. Rahaa on yhteensä **10,485 miljoonaa euroa**, ja valtuusto hyväksyi summan jo talousarviossa.",
+    "Tekninen lautakunta hyväksyi kunnallistekniikan rakentamisohjelman vuodelle 2027. Valtuusto oli jo hyväksynyt talousarviossa tähän rahaa yhteensä **10 485 000 euroa**. Siitä 150 000 euroa on kunnan osuutta valtion kanssa yhteisiin hankkeisiin ja loput kunnallistekniikan rakentamiseen.",
     "Ohjelmassa on vuodelle 2027 rahaa muun muassa näihin katukohteisiin:",
-    "- **Kirkonkylä:** Heinoja II, Pratikankujan parantaminen (Vanha Sähkölaitos), Helsingintien varren kortteli 2001, Punamullantien ja Sompiontien parantaminen, Krannilan koulu- ja lukioalue sekä Elomäentien alueen kuivatus\n- **Klaukkala:** Viirinlaakso II:n päiväkoti ja koulu (1,35 miljoonaa euroa), Vanha-Klaukan kaava-alue, Oivankuja, Nummipolku, Ylitilantie ja Kirkkotie\n- **Rajamäki:** Suotie välillä Uunontie–Lenkkitie, Kylänpään alue, Asuntokuja, Toukolantie–Vanha Rajamäentie sekä Astrakanintien ja Käpyläntien alue\n- **Röykkä:** Puomitie",
+    "- **Kirkonkylä:** Heinoja II, Pratikankujan parantaminen (Vanha Sähkölaitos), Helsingintien varren kortteli 2001, Punamullantien ja Sompiontien parantaminen, Krannilan NYK:n ja lukion alue sekä Elomäentien alueen kuivatus\n- **Klaukkala:** Viirinlaakso II:n päiväkoti ja koulu (1,35 miljoonaa euroa), Vanha-Klaukan kaava-alue, Oivankuja, Nummipolku, Ylitilantie välillä Metsämäentie–Yli-Kunnarinmutka sekä Kirkkotie välillä Uittotie–Ketunkallio/Vuorenhaltijantie\n- **Rajamäki:** Suotie välillä Uunontie–Lenkkitie, Kylänpään alue, Asuntokuja, Toukolantie–Vanha Rajamäentie sekä Astrakanintien ja Käpyläntien alue\n- **Röykkä:** Puomitie",
     "Lisäksi kunta käyttää rahaa työpaikka-alueisiin (yhteensä 2,4 miljoonaa euroa), kuten Sudentullin ja Teollisuustien alueisiin, katujen päällystämiseen (0,7 miljoonaa euroa) sekä liikenneturvallisuuteen, kuten hidasteisiin (0,2 miljoonaa euroa). Liikuntapaikoissa uusitaan Klaukkalan lämmitettävä tekonurmi, ja puistoissa tärkein kohde on leikkikenttien kunnostus.",
-    "Valtion kanssa yhteisinä hankkeina suunnitellaan Rajamäentien ja Urttilantien liittymän parantamista sekä maanteiden varren kävely- ja pyöräteitä."
+    "Valtion kanssa yhteisinä hankkeina kunta maksaa osuutensa Rajamäentien ja Urttilantien liittymän parantamisesta (100 000 euroa) sekä maantien Mt1321 varren kävely- ja pyöräväylän suunnittelusta ja rakentamisesta (50 000 euroa)."
   ],
-  "merkitys": "Jos asut jonkin alla luetellun kadun varrella, katusi on mukana ensi vuoden rakentamisohjelmassa. Ohjelmasta ei näe tarkkaa aikataulua, joten sitä kannattaa kysyä kunnan kunnallistekniikasta.",
+  "merkitys": "Ohjelmassa on rahaa katujen rakentamiseen ja parantamiseen Kirkonkylässä, Klaukkalassa, Rajamäellä ja Röykässä. Joissakin kohteissa rahaa on vain osalle kadusta. Ohjelmassa ei kerrota töiden tarkkaa aikataulua.",
   "lahteet": [
     {
       "nimi": "Tekninen lautakunta 26.11.2026 § 55 (verkkosivu)",
@@ -27,6 +29,5 @@
       "url": "https://nurmijarvi10.oncloudos.com/kokous/2026972-2-76770.PDF"
     }
   ],
-  "muokattu": "2026-12-15",
-  "korjaus": "15.12.2026: Ingressissä luki virheellisesti, että Viirinlaakson päiväkodin ja koulun alue on ohjelman suurin yksittäinen kohde. Se on suurin katukohde; ohjelman suurin kohde on Sudentullin työpaikka-alue. Lisäksi poistettiin lähteeseen perustumaton maininta kiertoteistä ja tarkennettiin otsikkoa ja työpaikka-alueiden summaa."
+  "korjaus": "15.12.2026: Ingressissä luki virheellisesti, että Viirinlaakson päiväkodin ja koulun alue on ohjelman suurin yksittäinen kohde. Se on suurin katukohde; ohjelman suurin kohde on Sudentullin työpaikka-alue. Lisäksi poistettiin lähteeseen perustumaton maininta kiertoteistä ja tarkennettiin otsikkoa ja työpaikka-alueiden summaa. 16.12.2026: Ingressiin lisättiin, että noin 10,5 miljoonan euron summaan sisältyvät myös valtion kanssa yhteiset tiehankkeet, ja käyttökohteet merkittiin esimerkeiksi. Ylitilantiestä ja Kirkkotiestä tarkennettiin, että rahaa on vain osalle kadusta. Valtion kanssa yhteisistä hankkeista korjattiin, että rahaa on vuodelle 2027 yhden maantien kävely- ja pyöräväylälle. Mitä tämä tarkoittaa sinulle? -osio kirjoitettiin uudelleen."
 }

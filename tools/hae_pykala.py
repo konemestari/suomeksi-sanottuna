@@ -8,4 +8,6 @@ def hae(host,id):
     t=re.sub(r"[ \t\xa0]+"," ",t); t=re.sub(r"\n\s*\n+","\n",t)
     return t.strip()
 if __name__=="__main__":
-    print(hae(sys.argv[1],sys.argv[2])[:int(sys.argv[3]) if len(sys.argv)>3 else 6000])
+    # Koko teksti oletuksena: päätösosa on pykälän lopussa, eikä sitä saa katkaista pois.
+    t=hae(sys.argv[1],sys.argv[2])
+    print(t[:int(sys.argv[3])] if len(sys.argv)>3 else t)
