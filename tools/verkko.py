@@ -11,8 +11,9 @@ import re, html, subprocess, tempfile, os
 def hae(url, data=None, aikaraja=60):
     with tempfile.TemporaryDirectory() as d:
         otsakkeet = os.path.join(d, "h")
+        runko = os.path.join(d, "b")
         komento = ["curl", "-sS", "-g", "-L", "-A", "Mozilla/5.0", "--max-time", str(aikaraja),
-                   "-D", otsakkeet, url]
+                   "-D", otsakkeet, "-o", runko, "-w", "%{http_code}", url]
         for k, v in (data or {}).items():
             komento += ["--data-urlencode", f"{k}={v}"]
         r = subprocess.run(komento, capture_output=True)
@@ -21,7 +22,12 @@ def hae(url, data=None, aikaraja=60):
             for rivi in open(otsakkeet, encoding="latin-1"):
                 if rivi.lower().startswith("content-type:"):
                     tyyppi = rivi.split(":", 1)[1].strip().lower()  # viimeinen (uudelleenohjausten jälkeen)
-        return r.stdout, tyyppi
+        koodi = r.stdout.decode("ascii", "replace").strip()
+        # Epäonnistunut haku (curl-virhe, aikakatkaisu, katkennut yhteys tai HTTP-virhe) palauttaa
+        # tyhjän, jotta kutsuja ilmoittaa lähteen lukemattomaksi eikä käytä vajaata tai virhesivua.
+        if r.returncode != 0 or not koodi.startswith("2") or not os.path.exists(runko):
+            return b"", tyyppi
+        return open(runko, "rb").read(), tyyppi
 
 
 def pura(tavut, tyyppi=""):
@@ -60,6 +66,7 @@ def pdf_tekstiksi(tavut):
             return r.stdout.decode("utf-8", errors="replace")
         try:
             from pypdf import PdfReader
-            return "\n".join(pg.extract_text() or "" for pg in PdfReader(p).pages)
+            t = "\n".join(pg.extract_text() or "" for pg in PdfReader(p).pages)
         except Exception:
             return None
+        return t if t.strip() else None  # skannattu PDF ilman tekstiä = lukematta

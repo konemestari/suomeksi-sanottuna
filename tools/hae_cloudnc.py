@@ -1,15 +1,20 @@
 """CloudNC-julkaisun haku (Järvenpää). Host = esim. jarvenpaa.cloudnc.fi.
 
 Komennot:
+  python3 tools/hae_cloudnc.py uudet <host>                          etusivun uudet pöytäkirjat ja tulevat kokoukset (esityslistat)
   python3 tools/hae_cloudnc.py toimielimet <host>
   python3 tools/hae_cloudnc.py kokoukset <host> <toimielin-slug>     esim. Kaupunginhallitus
   python3 tools/hae_cloudnc.py pykalat <kokous-url>                  esim. https://<host>/fi-FI/Toimielimet/Kaupunginhallitus/Kokous_14122026
-  python3 tools/hae_cloudnc.py vhp <host>                            tuoreimmat viranhaltijapäätökset
+  python3 tools/hae_cloudnc.py vhp <host>                            15 tuoreinta viranhaltijapäätöstä (pvm, tekijä, otsikko)
+                                    Jos kaikki 15 ovat edellisen ajon jälkeen, tarkista myös viranhaltijakohtaiset sivut
+                                    (/fi-FI/Viranhaltijat/<nimike>), ettei päätöksiä jää väliin.
   python3 tools/hae_cloudnc.py teksti <pykälä-url>                   pykälän koko teksti ja liitteiden osoitteet
 
 Pykälän verkkosivu: https://<host>/fi-FI/content/<asia-id>/<kokous-id>
 PDF ja liitteet:    https://<host>/download/noname/{<guid>}/<nro>  (curl tarvitsee -g)
 Kokouksen osoitteessa on vain päivä (Kokous_<p><k><vvvv> ilman etunollia).
+Jutun lähteeksi laitetaan aina /fi-FI/content/<asia-id>/<kokous-id> -muotoinen osoite.
+Pykäläsivulla aiemmat käsittelyt ("Aikaisempi käsittely") tulevat ensin ja tämän kokouksen Päätös viimeisenä.
 """
 import sys, re, os, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -18,6 +23,8 @@ from verkko import hae, pura, html_tekstiksi
 
 def _sivu(url):
     t, ty = hae(url)
+    if not t:  # virhe ei saa näyttää siltä, ettei uusia kokouksia ole
+        raise RuntimeError(f"Haku epäonnistui: {url}")
     return pura(t, ty)
 
 
@@ -65,7 +72,33 @@ def pykalat(kokous_url):
 
 def viranhaltijapaatokset(host):
     t = _sivu(f"https://{host}/fi-FI/Viranhaltijat")
-    return [(_abs(host, u), _siisti(n)) for u, n in re.findall(r'href="(/fi-FI/content/\d+/\d+)"[^>]*>(.*?)</a>', t, re.S)]
+    tulos = []
+    for li in re.findall(r"(?is)<li>(.*?)</li>", t):
+        m = re.search(r'href="(/fi-FI/content/\d+/\d+)"[^>]*>(.*?)</a>', li, re.S)
+        if not m:
+            continue
+        tekija = re.search(r"(?is)<h4>(.*?)</h4>", li)
+        pvm = re.search(r"(\d{1,2}\.\d{1,2}\.\d{4})", li)
+        tulos.append({"url": _abs(host, m.group(1)), "otsikko": _siisti(m.group(2)),
+                      "viranhaltija": _siisti(tekija.group(1)) if tekija else "", "pvm": pvm.group(1) if pvm else ""})
+    return tulos
+
+
+def uudet(host):
+    """Etusivun listat: 'Tulevat kokoukset' (esityslistat) ja 'Uudet pöytäkirjat'."""
+    t = _sivu(f"https://{host}/")
+    tulos = []
+    for otsikko in ("Tulevat kokoukset", "Uudet pöytäkirjat"):
+        a = t.find(f">{otsikko}<")
+        if a < 0:
+            continue
+        b = t.find("office-header", a + 20)
+        osa = t[a:b if b > 0 else len(t)]
+        for u, n in re.findall(r"""href=['"](/fi-FI/Toimielimet/[^'"]+/Kokous_\d+)['"][^>]*>(.*?)</a>""", osa, re.S):
+            n = _siisti(n)
+            tulos.append({"url": _abs(host, u), "nimi": n,
+                          "tyyppi": "pöytäkirja" if "Pöytäkirja" in n else ("esityslista" if "Esityslista" in n else "")})
+    return tulos
 
 
 def liitteet(pykala_url):
@@ -82,9 +115,17 @@ def teksti(url):
     # Varsinainen sisältö (role="main"); sivupalkit ja valikot jätetään pois.
     a = s.find('id="ContentStart"')
     if a < 0:
-        return html_tekstiksi(s)
-    loput = [i for i in (s.find('<div class="span', a + 20), s.find("<footer", a)) if i > 0]
-    return html_tekstiksi(s[s.rfind("<", 0, a):min(loput) if loput else len(s)])
+        return None  # ei pykäläsivu (esim. virhe- tai etusivu)
+    alku = s.rfind("<", 0, a)
+    loppu = s.find("<footer", a)
+    laaja = html_tekstiksi(s[alku:loppu if loppu > 0 else len(s)])
+    sivupalkki = s.find('<div class="span', a + 20)
+    rajattu = html_tekstiksi(s[alku:sivupalkki]) if sivupalkki > 0 else laaja
+    # Varmistus: jos rajaus pudottaisi päätös- tai ehdotusosan, käytetään laajempaa (ei katkaista hiljaa).
+    for sana in ("Päätös", "Ehdotus"):
+        if sana in laaja and sana not in rajattu:
+            rajattu = laaja
+    return rajattu if rajattu.strip() else None
 
 
 if __name__ == "__main__":
@@ -104,8 +145,11 @@ if __name__ == "__main__":
         for r in p["pykalat"]:
             print(f"{r['otsikko']}\t{r['url']}")
     elif k == "vhp":
-        for u, n in viranhaltijapaatokset(a[1]):
-            print(f"{n}\t{u}")
+        for r in viranhaltijapaatokset(a[1]):
+            print(f"{r['pvm']}\t{r['viranhaltija']}\t{r['otsikko']}\t{r['url']}")
+    elif k == "uudet":
+        for r in uudet(a[1]):
+            print(f"{r['tyyppi']}\t{r['nimi']}\t{r['url']}")
     elif k == "teksti":
         t = teksti(a[1])
         if t is None:

@@ -5,7 +5,7 @@ Komennot (tulostavat sarkaimilla erotettuja rivejä tai tekstin):
   python3 tools/hae_ktweb.py kokoukset <host> [kirjaamo] [pp.kk.vvvv pp.kk.vvvv]   pöytäkirjat
   python3 tools/hae_ktweb.py esityslistat <host> [kirjaamo] [pp.kk.vvvv pp.kk.vvvv]
   python3 tools/hae_ktweb.py pykalat <host> <bid> [pk|epj]
-  python3 tools/hae_ktweb.py liitteet <host> <asia-id>
+  python3 tools/hae_ktweb.py liitteet <host> <asia-id> [vhp]                       vhp = viranhaltijapäätöksen liitteet
   python3 tools/hae_ktweb.py vhp <host> <pp.kk.vvvv> <pp.kk.vvvv>                  viranhaltijapäätökset
   python3 tools/hae_ktweb.py teksti <url>                                          pykälän tai päätöksen koko teksti
 
@@ -20,12 +20,20 @@ P = "/ktwebscr/"
 
 
 def _sivu(host, polku, data=None):
-    t, ty = hae(f"https://{host}{P}{polku}", data)
+    url = f"https://{host}{P}{polku}"
+    t, ty = hae(url, data)
+    if not t:  # virhe ei saa näyttää siltä, ettei uusia kokouksia ole
+        raise RuntimeError(f"Haku epäonnistui: {url}")
     return pura(t, ty)
 
 
 def _siisti(s):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
+
+
+def _solut(rivi):
+    # Solut <td>-tagien kohdalta: Riihimäen päätöslistassa ensimmäinen <td> jää sulkematta.
+    return [re.sub(r"(?i)</td>\s*$", "", s.strip()) for s in re.split(r"(?i)<td\b[^>]*>", rivi)[1:]]
 
 
 def toimielimet(host, tyyppi="pk"):
@@ -80,7 +88,7 @@ def viranhaltijapaatokset(host, alku, loppu, maxrows="500"):
               {"text": "", "spvm1": alku, "spvm2": loppu, "vin": "", "orderby": "4 desc", "maxrows": maxrows})
     tulos = []
     for rivi in re.findall(r"(?is)<tr[^>]*>(.*?)</tr>", t):
-        tds = re.findall(r"(?is)<td[^>]*>(.*?)</td>", rivi)
+        tds = _solut(rivi)
         m = re.search(r'fileshow\?doctype=7&(?:amp;)?docid=(\d+)"[^>]*>([^<]+)', rivi)
         if len(tds) < 2 or not m:
             continue
@@ -90,15 +98,26 @@ def viranhaltijapaatokset(host, alku, loppu, maxrows="500"):
                       "otsikko": _siisti(m.group(2)),
                       "url": f"https://{host}{P}fileshow?doctype=7&docid={m.group(1)}",
                       "pdf": f"https://{host}{P}fileshow?doctype=3&docid={m.group(1)}",
-                      "liitteet": f"https://{host}{P}vparattn_tweb.htm?id={m.group(1)}" if "vparattn" in rivi else None})
+                      "liitteet": f"https://{host}{P}vparattn_tweb.htm?id={m.group(1)}" if "vparattn" in rivi and not re.search(r">\s*0 kpl", rivi) else None})
     return tulos
 
 
 def teksti(url):
+    """Pykälän tai päätöksen koko teksti. None, jos sivua ei saatu (myös palvelimen virhesivu).
+
+    KTwebissä tämän toimielimen Päätös on sivun alussa. Kohdan "Päätöshistoria" jälkeen tulevat
+    aiempien toimielinten käsittelyt; ne merkitään selvästi, ettei niiden päätöstä lueta tämän kokouksen päätökseksi.
+    """
     t, ty = hae(url)
     if not t:
         return None
-    return html_tekstiksi(pura(t, ty))
+    s = pura(t, ty)
+    if "utf-16" not in ty and t[:200].count(b"\x00") < 20 and "ei ole saatavilla" in s:
+        return None  # "ISAPI File Transfer / Tiedosto ei ole saatavilla" (HTTP 200)
+    s = re.sub(r"(?i)<h2>\s*Päätöshistoria\s*</h2>",
+               "<h2>=== AIEMMAT KÄSITTELYT (Päätöshistoria): alla olevat päätökset EIVÄT ole tämän kokouksen päätöksiä ===</h2>", s)
+    teksti = html_tekstiksi(s)
+    return teksti if teksti.strip() else None
 
 
 if __name__ == "__main__":
@@ -118,7 +137,7 @@ if __name__ == "__main__":
         for r in p["pykalat"]:
             print(f"§{r['pykala']}\t{r['otsikko']}\t{r['url']}\tliitteitä={r['liitteita']}")
     elif k == "liitteet":
-        for n, u in liitteet(a[1], a[2]):
+        for n, u in liitteet(a[1], a[2], "vparattn_tweb.htm" if a[3:4] == ["vhp"] else "pk_attn_tweb.htm"):
             print(f"{n}\t{u}")
     elif k == "vhp":
         for r in viranhaltijapaatokset(a[1], a[2], a[3]):

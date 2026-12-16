@@ -68,7 +68,7 @@
     "nimi": "Riihimäki",
     "genetiivi": "Riihimäen",
     "lahde": "https://kunta2.riihimaki.fi/ktwebscr/pk_tek_tweb.htm",
-    "tila": "odottaa",
+    "tila": "mukana",
     "jarjestelma": "ktweb"
   },
   {
@@ -76,7 +76,7 @@
     "nimi": "Hyvinkää",
     "genetiivi": "Hyvinkään",
     "lahde": "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/pk_tek_tweb.htm",
-    "tila": "odottaa",
+    "tila": "mukana",
     "jarjestelma": "ktweb"
   },
   {
@@ -84,7 +84,7 @@
     "nimi": "Järvenpää",
     "genetiivi": "Järvenpään",
     "lahde": "https://jarvenpaa.cloudnc.fi/",
-    "tila": "odottaa",
+    "tila": "mukana",
     "jarjestelma": "cloudnc"
   }
 ]
