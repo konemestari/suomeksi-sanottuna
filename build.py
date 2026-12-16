@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 OUT = ROOT / "docs"
 SITE_NAME = "Suomeksi sanottuna"
-TAGLINE = "Kuntasi päätökset selkokielellä"
+TAGLINE = "Kuntasi päätökset selkeästi"
 # Julkaisija ja vastaava toimittaja (sananvapauslaki 4 §)
 JULKAISIJA = "Olavi Sorvari"
 # GoatCounter-kävijälaskurin tunnus (esim. "suomeksisanottuna"). Tyhjä = ei laskuria.
@@ -321,7 +321,7 @@ def main():
   <nav class="kuntalista">{''.join(f'<a class="kuntanappi" href="{k["slug"]}/tulossa.html">{esc(k["nimi"])}</a>' for k in KUNNAT)}</nav>
 </section>"""
     (OUT / "index.html").write_text(sivu(f"{SITE_NAME} – {TAGLINE}", etusivu, "", aktiivinen="",
-         kuvaus=f"{luettelo([k['genetiivi'] for k in KUNNAT])} kuntien päätökset selkokielellä: mitä päätettiin ja mitä se tarkoittaa asukkaalle.",
+         kuvaus=f"{luettelo([k['genetiivi'] for k in KUNNAT])} kuntien päätökset selkeästi: mitä päätettiin ja mitä se tarkoittaa asukkaalle.",
          jsonld={"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME,
                  "url": BASE_URL + "/", "inLanguage": "fi", "description": TAGLINE}), encoding="utf-8")
 
@@ -335,15 +335,15 @@ def main():
         otsikko = f"{k['nimi']} suomeksi sanottuna"
         kuntasivu = f"""<div data-tallenna-kunta="{k['slug']}" data-kunta-nimi="{esc(k['nimi'])}"></div>
 <h1>{esc(otsikko)}</h1>
-<p class="ingressi">{esc(k['genetiivi'])} päätökset selkokielellä. Alkuperäiset asiakirjat löytyvät {esc(k['genetiivi'])} <a href="{esc(k['lahde'])}">päätösjulkaisusta</a>.</p>
+<p class="ingressi">{esc(k['genetiivi'])} päätökset selkeästi. Alkuperäiset asiakirjat löytyvät {esc(k['genetiivi'])} <a href="{esc(k['lahde'])}">päätösjulkaisusta</a>.</p>
 <a class="tulossa-laatikko" href="tulossa.html"><strong>Tulossa päätettäväksi</strong><span>Mistä {esc(k['nimi'])} päättää seuraavaksi →</span></a>
 <h2 class="osio">Päätetyt</h2>
 {aihenapit(aiheet_lista)}
 <div class="lista">{''.join(rivi(n, kunnat, aiheet, '../') for n in omat)}</div>
 <p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>"""
         (kansio / "index.html").write_text(
-            sivu(f"{k['genetiivi']} kunnan päätökset selkokielellä – {SITE_NAME}", kuntasivu, "../",
-                 f"Mitä {k['genetiivi']} kunnassa päätettiin? {k['genetiivi']} valtuuston, hallituksen ja lautakuntien päätökset selkokielellä.",
+            sivu(f"{k['genetiivi']} kunnan päätökset selkeästi – {SITE_NAME}", kuntasivu, "../",
+                 f"Mitä {k['genetiivi']} kunnassa päätettiin? {k['genetiivi']} valtuuston, hallituksen ja lautakuntien päätökset selkeästi.",
                  f"{BASE_URL}/{k['slug']}/", aktiivinen=k["slug"], kuva=f"jako-{k['slug']}.png",
                  lastmod=omat[0]["pvm"] if omat else None), encoding="utf-8")
 

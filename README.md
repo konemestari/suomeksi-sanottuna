@@ -1,6 +1,6 @@
 # Suomeksi sanottuna
 
-**Kuntasi päätökset selkokielellä.** Kuntien julkiset päätökset kerrottuna asukkaalle tavallisella kielellä – ensin se, mitä päätös tarkoittaa sinulle. Aloitetaan Mäntsälästä.
+**Kuntasi päätökset selkeästi.** Kuntien julkiset päätökset kerrottuna asukkaalle tavallisella kielellä – ensin se, mitä päätös tarkoittaa sinulle. Aloitetaan Mäntsälästä.
 
 ## Rakenne
 
