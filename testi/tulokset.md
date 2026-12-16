@@ -1,6 +1,6 @@
 # Hakuskriptien testi 16.12.2026
 
-Testattu commit `88b8e41` oikeilla kuntien sivuilla. Kunkin komennon tuloste ja virheet ovat tiedostoissa `testi/<nimi>.txt`. Kokonaisia pöytäkirjoja ei ole tallennettu. Pyyntöjen välillä pidettiin vähintään sekunnin tauko, ja pyyntöjä tehtiin yhteensä noin 45. Skripteihin ei ole tehty muutoksia. Rivimäärä tarkoittaa tulosteen rivejä ilman komento- ja poistumiskoodiriviä.
+Testattu commit `88b8e41` oikeilla kuntien sivuilla. Kunkin komennon tuloste ja virheet ovat tiedostoissa `testi/<nimi>.txt`. Kokonaisia pöytäkirjoja ei ole tallennettu. Komentojen välillä pidettiin vähintään sekunnin tauko. Skriptien sisäiset pyynnöt lähtivät kuitenkin ilman taukoa, koska `hae_lahteet`, `tarkista_luvut` ja CloudNC:n `teksti` tekevät useita pyyntöjä peräkkäin (ks. E1–E2). Pyyntöjä tehtiin yhteensä noin 45. Skripteihin ei ole tehty muutoksia. Rivimäärä tarkoittaa tulosteen rivejä ilman komento- ja poistumiskoodiriviä.
 
 ## Yhteenveto
 
