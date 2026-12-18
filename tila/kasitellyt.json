@@ -545,6 +545,118 @@
       "pvm": "2026-12-14",
       "toimielin": "Kaupunginhallitus",
       "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "EC7475C0XCB5EX416AXA692XFDB36FBF1836",
+      "pvm": "2026-10-19",
+      "toimielin": "Tarkastuslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "609DB0F2X86C5X4A86X9FECXC4B5F469DBFE",
+      "pvm": "2026-10-26",
+      "toimielin": "Kaupunginvaltuusto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "8B6DBFDBXE6BBX4153X97BAXAEF72F174164",
+      "pvm": "2026-10-27",
+      "toimielin": "Hyvinvoinnin ja osallisuuden jaosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "07C98C94XC30DX4815X84EAX325C88B50457",
+      "pvm": "2026-10-27",
+      "toimielin": "Nuorisovaltuusto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "F8EE5E4EXD827X4FF5XBC26XC2310AE9609A",
+      "pvm": "2026-10-30",
+      "toimielin": "Vanhus- ja vammaisneuvosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "5951042AX66C6X432FXB6FAX80B684EDF853",
+      "pvm": "2026-11-04",
+      "toimielin": "Lupajaosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "54AD680EXF021X4FCFXA0C9XC9B4C8DF2E5B",
+      "pvm": "2026-11-09",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "075C3F2EX4373X49BBX9B99X7E247D01A618",
+      "pvm": "2026-11-16",
+      "toimielin": "Kaupunginvaltuusto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "41DB216BXB037X4C55XA0E8X4298AF40FA9B",
+      "pvm": "2026-11-17",
+      "toimielin": "Elinvoimavaliokunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "DDC43BCEX932AX4BA6X97AEX396CD66D809F",
+      "pvm": "2026-11-17",
+      "toimielin": "Yhteistoimintajaosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "8DA5006FX77B1X46EEX89DAX40465CED74C6",
+      "pvm": "2026-11-23",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "F24744E9X5874X4555X9979X61139CFBB356",
+      "pvm": "2026-11-23",
+      "toimielin": "Tarkastuslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "CB3CB1ADX2442X405CXB697X96E43CB48BB1",
+      "pvm": "2026-11-24",
+      "toimielin": "Hyvinvoinnin ja osallisuuden jaosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "2B5F1092X8EECX4A8DX96D4X8AA809FB71EA",
+      "pvm": "2026-11-30",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "BDE75BCCX1B13X42A9X89F4X6DDB2E1A6723",
+      "pvm": "2026-12-02",
+      "toimielin": "Lupajaosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "23708ED9XA1B8X4CB2X88C6X2031DE65EF46",
+      "pvm": "2026-12-08",
+      "toimielin": "Elinvoimavaliokunta",
+      "kasitelty": "2026-12-18"
     }
   ],
   "taydennys": {
@@ -555,8 +667,9 @@
       "mantsala",
       "nurmijarvi",
       "sipoo",
-      "askola"
+      "askola",
+      "orimattila"
     ],
-    "huom": "16.12.2026: täydennys tehty Mäntsälälle, Nurmijärvelle, Sipoolle ja Askolalle. Orimattila, Tuusula ja Porvoo puuttuvat, koska niiden sivut eivät auenneet (HTTP 403 verkkoasetuksista). Merkitään tehdyksi, kun nekin on käsitelty."
+    "huom": "16.12.2026: täydennys tehty Mäntsälälle, Nurmijärvelle, Sipoolle ja Askolalle. Orimattila, Tuusula ja Porvoo puuttuvat, koska niiden sivut eivät auenneet (HTTP 403 verkkoasetuksista). Merkitään tehdyksi, kun nekin on käsitelty. 18.12.2026: Orimattila käsitelty (16.10.–14.12.2026)."
   }
 }
