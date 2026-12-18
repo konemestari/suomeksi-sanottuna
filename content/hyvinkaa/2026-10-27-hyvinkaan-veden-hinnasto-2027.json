@@ -1,0 +1,37 @@
+{
+  "kunta": "hyvinkaa",
+  "pvm": "2026-10-27",
+  "toimielin": "Hyvinkään Veden johtokunta",
+  "pykala": "§ 59",
+  "aiheet": [
+    "talous"
+  ],
+  "otsikko": "Hyvinkään Veden perusmaksut muuttuvat, mekaanisen mittarin taloissa vesilasku nousee",
+  "ingressi": "Hyvinkään Veden uusi hinnasto tulee voimaan 1.1.2027. Veden ja jäteveden käyttömaksut pysyvät ennallaan, mutta perusmaksut määräytyvät jatkossa vain mittarin koon mukaan.",
+  "merkitys": "Jos kiinteistössäsi on vielä mekaaninen vesimittari, vesimaksusi nousevat hieman. Valmistelun mukaan esimerkiksi omakotitalon vesimaksu nousee 3,88 euroa kuukaudessa. Jos kiinteistössä on etäluettava mittari, maksut eivät muutu.",
+  "teksti": [
+    "Hyvinkään Veden johtokunta hyväksyi vuoden 2027 hinnaston. Valmistelun mukaan veden ja jäteveden **käyttömaksuihin ei tehty muutoksia** vuoteen 2026 verrattuna. Johtokunta päätti myös, että jos arvonlisäveron verokanta muuttuu, muutos siirretään suoraan hintoihin.",
+    "Perusmaksuihin tehtiin seuraavat muutokset:",
+    "- talousvedelle ja jätevedelle määritetään omat perusmaksut aiemman yhteisen sijaan\n- perusmaksut muutetaan kuukausihinnoiksi vuosihinnan sijaan\n- perusmaksu määräytyy jatkossa vain mittarin koon mukaan, ei mittarityypin mukaan\n- kaikille mittarityypeille otetaan käyttöön vuoden 2026 etäluettavien mittarien maksut",
+    "Valmistelun mukaan muutos koskee kiinteistöjä, joissa on vielä mekaaninen vesimittari. Esimerkiksi omakotitalon vesimaksu nousee **3,88 euroa kuukaudessa**. Laskennallisesti tämä tarkoittaa vettä keskimääräisesti käyttävälle kolmen hengen omakotitaloudelle 6,2 prosentin nousua vesilaskuun.",
+    "Valmistelun mukaan perusmaksujen osuus Hyvinkään Veden myyntituotoista on nyt vain 9 prosenttia. Vesilaitosyhdistyksen oppaan suositus on, että vesihuoltolaitokset keräisivät tulevaisuudessa puolet tuloistaan perusmaksuilla. Valmistelun mukaan perusmaksujen osuutta on siksi kasvatettava vaiheittain, ja yhtenäistäminen on ensimmäinen askel.",
+    "Hinnastoon lisättiin myös periaatteet liittymismaksusta tilanteessa, jossa rakennus puretaan ja tontille rakennetaan uusi."
+  ],
+  "paivamaarat": [
+    {
+      "pvm": "2027-01-01",
+      "mita": "Hyvinkään Veden uusi hinnasto tulee voimaan."
+    }
+  ],
+  "lahteet": [
+    {
+      "nimi": "Hyvinkään Veden johtokunta 27.10.2026 § 59 (verkkosivu)",
+      "url": "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1096912"
+    },
+    {
+      "nimi": "Hyvinkään Veden johtokunta 27.10.2026 § 59 (PDF)",
+      "url": "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=3&docid=1096912"
+    }
+  ],
+  "julkaistu": "2026-12-18"
+}
