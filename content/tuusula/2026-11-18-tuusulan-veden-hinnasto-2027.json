@@ -1,0 +1,41 @@
+{
+  "kunta": "tuusula",
+  "pvm": "2026-11-18",
+  "toimielin": "Vesihuoltoliikelaitoksen johtokunta",
+  "pykala": "§ 42",
+  "aiheet": [
+    "talous",
+    "rakentaminen"
+  ],
+  "otsikko": "Tuusulan Veden pientalojen liittymismaksut laskevat, kun huleveden liittymismaksu poistuu",
+  "ingressi": "Tuusulan Veden uusi hinnasto tulee voimaan 1.1.2027, ja siitä poistuu huleveden liittymismaksu, koska hulevesistä vastaa 1.4.2026 alkaen kunta. Osa palvelumaksuista nousee.",
+  "merkitys": "Jos liität uuden pientalon Tuusulan Veden verkkoon vuoden 2027 alusta, liittymismaksu on pienempi, koska siitä puuttuu hulevesiosuus. Esimerkiksi alle 100 kerrosneliömetrin pientalon liittymismaksu on 2 282 euroa, kun se vuonna 2026 oli 2 654 euroa.",
+  "teksti": [
+    "Vesihuoltoliikelaitoksen johtokunta hyväksyi Tuusulan Veden hinnaston, joka on voimassa **1.1.2027** alkaen. Hinnastoa on edellisen kerran tarkistettu taksojen osalta 1.1.2026 ja palvelumaksujen osalta 1.4.2023.",
+    "Taksan muutoksen syy on, että hulevesivastuut siirtyivät kunnalle 1.4.2026. Siksi huleveden liittymismaksut poistetaan taksasta. Pientalojen liittymismaksut ovat vuonna 2027 kerrosalan mukaan seuraavat (suluissa vuoden 2026 maksu, jossa hulevesi oli mukana):",
+    "- alle 100 k-m²: 2 282 € (2 654 €)\n- 101–160 k-m²: 3 658 € (4 253 €)\n- 161–220 k-m²: 5 322 € (6 188 €)\n- 221–280 k-m²: 6 846 € (7 962 €)\n- 281–340 k-m²: 8 370 € (9 730 €)",
+    "Vesijohdon ja jäteviemärin liittymismaksuosuudet pysyvät ennallaan. Myös vesimittarin koon mukaan määräytyvät perusmaksut ovat hinnastossa samat kuin vuonna 2026.",
+    "Osaa palvelumaksuista on korotettu. Valmistelun mukaan maksut eivät kustannusten nousun takia kata niistä syntyviä kuluja, esimerkiksi materiaali- ja asennustöiden, polttoaineiden ja palkkojen nousun vuoksi."
+  ],
+  "paivamaarat": [
+    {
+      "pvm": "2027-01-01",
+      "mita": "Tuusulan Veden uusi hinnasto tulee voimaan."
+    }
+  ],
+  "lahteet": [
+    {
+      "nimi": "Vesihuoltoliikelaitoksen johtokunta 18.11.2026 § 42 (verkkosivu)",
+      "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=EB1CF4F3X0D61X47FFX95A7X91ACAD8F80DB-4"
+    },
+    {
+      "nimi": "Vesihuoltoliikelaitoksen johtokunta 18.11.2026 § 42 (PDF)",
+      "url": "https://tuusula.oncloudos.com/kokous/EB1CF4F3X0D61X47FFX95A7X91ACAD8F80DB-4.PDF"
+    },
+    {
+      "nimi": "Vesihuoltoliikelaitoksen johtokunta 18.11.2026 § 42, liite 1: hinnastot 2027 ja 2026 (PDF)",
+      "url": "https://tuusula.oncloudos.com/kokous/EB1CF4F3X0D61X47FFX95A7X91ACAD8F80DB-4-251565.PDF"
+    }
+  ],
+  "julkaistu": "2026-12-18"
+}
