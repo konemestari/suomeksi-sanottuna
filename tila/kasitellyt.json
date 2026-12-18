@@ -670,6 +670,13 @@
       "askola",
       "orimattila"
     ],
-    "huom": "16.12.2026: täydennys tehty Mäntsälälle, Nurmijärvelle, Sipoolle ja Askolalle. Orimattila, Tuusula ja Porvoo puuttuvat, koska niiden sivut eivät auenneet (HTTP 403 verkkoasetuksista). Merkitään tehdyksi, kun nekin on käsitelty. 18.12.2026: Orimattila käsitelty (16.10.–14.12.2026)."
+    "huom": "16.12.2026: täydennys tehty Mäntsälälle, Nurmijärvelle, Sipoolle ja Askolalle. Orimattila, Tuusula ja Porvoo puuttuvat, koska niiden sivut eivät auenneet (HTTP 403 verkkoasetuksista). Merkitään tehdyksi, kun nekin on käsitelty. 18.12.2026: Orimattila käsitelty (16.10.–14.12.2026). 18.12.2026: erillinen täydennys poistettu ohjeista; puuttuvat kunnat käsitellään uuden kunnan mukaanotossa (60 pv, kenttä aloitukset)."
+  },
+  "aloitukset": {
+    "tuusula": {
+      "alku": "2026-10-19",
+      "loppu": "2026-12-18",
+      "tehty": false
+    }
   }
 }
