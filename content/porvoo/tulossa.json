@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "pvm": "2026-12-09",
+    "toimielin": "Kaupunginvaltuusto",
+    "aiheet": [
+      "koulut"
+    ],
+    "otsikko": "Ruotsinkielisten koulujen läntinen palvelualue laajenee",
+    "kuvaus": "Kaupunginhallituksen esityksen mukaan ruotsinkielinen läntinen palvelualue käsittäisi 1.8.2028 alkaen Eklöfska skolanin, Hindhår skolan, Kullo skolan ja Strömborgska skolanin. Valmistelun mukaan yhteisellä palvelualueella oppilasmääriä voidaan tasata koulujen välillä.",
+    "url": "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261904-6"
+  },
+  {
+    "pvm": "2026-12-09",
+    "toimielin": "Kaupunginvaltuusto",
+    "aiheet": [
+      "talous"
+    ],
+    "otsikko": "POMO-talon ostaminen kaupungille",
+    "kuvaus": "Kaupunginhallitus on päättänyt ostaa Aleksanterinkatu 20:ssä sijaitsevan POMO-talon Careeria Oy:ltä 4,5 miljoonalla eurolla, jos valtuusto hyväksyy siihen tarvittavan määrärahan. Kaupunki käyttää jo nyt noin 82 prosenttia talon tiloista.",
+    "url": "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261904-7"
+  }
+]
