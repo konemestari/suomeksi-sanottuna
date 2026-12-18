@@ -2,6 +2,16 @@
 
 Ajastettu tehtävä ajaa tämän prosessin kerran päivässä. Ihminen ei hyväksy juttuja etukäteen. Laatu varmistetaan tyylioppaalla (TYYLIOPAS.md), riippumattomalla faktantarkistuksella ja lukijapalautteella.
 
+## Ajon työmäärä ja välitallennus
+
+Ajon käytettävissä oleva kiintiö on rajallinen. Jos ajo katkeaa kesken, kaikki tallentamaton työ häviää ja seuraava ajo aloittaa saman työn alusta. Siksi:
+
+1. **Katto:** yhdessä ajossa kirjoitetaan ja faktantarkistetaan enintään **8 juttua**. Kattoon lasketaan uudet jutut, uudelleen kirjoitettavat hylätyt jutut sekä palautteen ja jälkitarkastuksen perusteella korjatut jutut. Hylätyksi päätynyt juttu lasketaan myös, koska sen tarkistus on jo tehty. Tulossa päätettäväksi -sivujen päivitys ei kuulu kattoon.
+2. **Järjestys:** (1) lukijapalaute, (2) maanantaisin jälkitarkastus, (3) jo aloitettujen kuntien uudet pöytäkirjat, (4) uuden kunnan aloitus (ks. ”Uusi kunta”), (5) takautuva täydennys. Kun katto täyttyy, loput jäävät seuraaviin ajoihin. Saman ryhmän sisällä tärkeimmät ja asukkaita laajimmin koskevat asiat ensin (tyylioppaan kohta 2).
+3. **Välitallennus:** heti kun juttu on läpäissyt faktantarkistuksen (tai kirjattu hylätyksi), päivitä `tila/kasitellyt.json`, aja `python3 build.py`, tee commit ja pushaa (vaiheet 7–8). Älä kerää koko ajon töitä yhteen loppukommittiin.
+4. **Kokous käsitellyksi vasta valmiina:** kokous kirjataan `tila/kasitellyt.json`-tiedostoon vasta, kun kaikki siitä valitut jutut on julkaistu tai hylätty. Jos katto täyttyy kesken kokouksen, jätä kokous kirjaamatta. Ennen kuin valitset jutun, tarkista, ettei saman pykälän juttua ole jo `content/`-kansiossa, ettei sitä kirjoiteta toiseen kertaan.
+5. **Raportti:** kerro, montako juttua katosta käytettiin ja mitä jäi jonoon (kunnat ja arvio kokousten määrästä).
+
 ## Vaiheet
 
 1. **Hae uudet asiat** jokaisesta kunnasta, jonka `tila` on `mukana` (`kunnat.json`). Kuntia, joiden tila on `odottaa`, ei käsitellä: ne odottavat, että niiden haku on testattu, ja tila vaihdetaan erikseen.
@@ -26,7 +36,7 @@ Ajastettu tehtävä ajaa tämän prosessin kerran päivässä. Ihminen ei hyväk
 6. **Korjaa ja tarkista uudelleen** kerran. Jos faktapoikkeamia (*ei lähteessä*, *ristiriidassa*, *päätelmä*) tai puolueettomuuteen, yksityishenkilöihin tai mielipiteisiin liittyviä poikkeamia on vielä, **juttua ei julkaista**. Se kirjataan hylätyksi (ks. ”Hylätyt jutut”). Pituus ja muut muotoseikat ovat tavoitteita: ne korjataan, jos voidaan, mutta ne eivät estä julkaisua.
    - Tarkistuksen tulokset ovat toimituksen sisäistä aineistoa. Niitä ei näytetä sivustolla eikä tallenneta `content/`- tai `docs/`-kansioon. Lukijalle näkyy vain korjausmerkintä, kun julkaistua juttua korjataan.
 7. **Rakenna ja testaa:** `python3 build.py`, ja varmista, ettei sivuilla ole JavaScript-virheitä.
-8. **Julkaise:** commit ja push main-haaraan. Commit-viestiin listataan uudet jutut ja Tulossa-muutokset.
+8. **Julkaise:** commit ja push main-haaraan jokaisen valmiin jutun jälkeen (ks. ”Ajon työmäärä ja välitallennus”). Commit-viestiin listataan uudet jutut ja Tulossa-muutokset.
 9. **Raportti:** lyhyt yhteenveto siitä, mitä julkaistiin, mitä hylättiin ja miksi.
 
 ## Hylätyt jutut
@@ -75,6 +85,10 @@ Raporttiin kirjataan aina palautteiden tiivistelmä: montako tuli, mitä niissä
 
 Kun `kunnat.json`-tiedostoon on lisätty kunta, jonka kokouksia ei vielä ole `tila/kasitellyt.json`-tiedostossa, sen viimeisen 30 päivän pöytäkirjat käsitellään kerran samoilla säännöillä ja faktantarkistuksella, ja sen esityslistoista täytetään Tulossa päätettäväksi -sivu. Jos kunnan julkaisupalvelu ei vastaa, asia kirjataan päivän raporttiin, eikä kunnasta julkaista mitään arvailun varassa.
 
+- **Yksi kunta kerrallaan**, ja vain sen verran kuin katossa on tilaa normaalin työn jälkeen. Seuraava kunta aloitetaan vasta, kun edellinen on valmis. Järjestys on `kunnat.json`-tiedoston järjestys.
+- Aloitusjakso kiinnitetään, ettei se liu'u päivittäin: kun kunnan käsittely aloitetaan, kirjaa `tila/kasitellyt.json`-tiedoston kenttään `aloitukset` kunnalle `{"alku": "<aloituspäivä − 30 pv>", "loppu": "<aloituspäivä>", "tehty": false}`. Seuraavissa ajoissa jatketaan samaa aikaväliä.
+- Kun aikavälin kaikki kokoukset on kirjattu käsitellyiksi, merkitse `tehty: true`. Siitä eteenpäin kunta on mukana normaalissa päivittäisessä työssä (järjestyksen ryhmä 3). Ennen sitä sen uudet pöytäkirjat käsitellään aloituksen yhteydessä.
+
 ## Takautuva täydennys
 
-`tila/kasitellyt.json`-tiedoston kentässä `taydennys` on aikaväli, jonka pöytäkirjat käsitellään kerran jälkikäteen. Jos `tehty` on `false` **eikä ajo ole ensimmäinen ajo** (eli `kokoukset`-lista ei ole tyhjä), käsittele normaalin työn lisäksi kaikkien kuntien pöytäkirjat ajalta `alku`–`loppu` samoilla säännöillä ja faktantarkistuksella. Merkitse sen jälkeen `tehty: true`. Vanhemmat kokoukset löytyvät toimielinkohtaisista listoista (`…/cgi/DREQUEST.PHP?page=meetings&id=<toimielimen numero>`, numerot kokouslistan sivulta), koska etusivun kokouslista näyttää vain uusimmat. Tulossa-sivuja täydennys ei koske.
+`tila/kasitellyt.json`-tiedoston kentässä `taydennys` on aikaväli, jonka pöytäkirjat käsitellään kerran jälkikäteen. Jos `tehty` on `false` **eikä ajo ole ensimmäinen ajo** (eli `kokoukset`-lista ei ole tyhjä), käsittele normaalin työn lisäksi kaikkien kuntien pöytäkirjat ajalta `alku`–`loppu` samoilla säännöillä ja faktantarkistuksella. Täydennys tehdään vasta, kun kaikkien uusien kuntien aloitus on valmis, ja vain sen verran kuin katossa on tilaa: yksi kunta kerrallaan. Valmis kunta lisätään kenttään `kasitellyt_kunnat`. Kun kaikki kunnat ovat siinä, merkitse `tehty: true`. Vanhemmat kokoukset löytyvät toimielinkohtaisista listoista (`…/cgi/DREQUEST.PHP?page=meetings&id=<toimielimen numero>`, numerot kokouslistan sivulta), koska etusivun kokouslista näyttää vain uusimmat. Tulossa-sivuja täydennys ei koske.
