@@ -1,0 +1,35 @@
+{
+  "kunta": "porvoo",
+  "pvm": "2026-11-03",
+  "toimielin": "Kaupunkikehityslautakunta",
+  "pykala": "§ 175",
+  "aiheet": [
+    "liikenne"
+  ],
+  "otsikko": "Pysäköinti on Porvoossa maksutonta joulukuun lauantaina 19.12.",
+  "ingressi": "Kaupunkikehityslautakunta päätti, että pysäköinti kaupungin maksullisilla paikoilla on maksutonta joulunavauksen lauantaina 28.11. ja joulukuun lauantaisin. Viimeinen maksuton lauantai on 19.12.2026.",
+  "merkitys": "Jos pysäköit Porvoossa kaupungin hallinnoimalle maksulliselle pysäköintipaikalle lauantaina 19.12.2026, pysäköinti on maksutonta.",
+  "teksti": [
+    "Lautakunta päätti, että pysäköinti on maksutonta lauantaisin **28.11., 5.12., 12.12. ja 19.12.2026**. Maksuttomuus koskee kaikkia Porvoon kaupungin hallinnoimia maksullisia pysäköintipaikkoja.",
+    "Päätösehdotuksessa maksuttomia lauantaita oli kolme. Lautakunta päätti yksimielisesti aloittaa maksuttoman lauantaipysäköinnin jo 28.11.2026 Porvoon joulunavausviikonlopun yhteydessä.",
+    "Lauantai 26.12.2026 on pyhäpäivä, jolloin pysäköinti on muutenkin maksutonta.",
+    "Valmistelun mukaan joulukuun maksuton pysäköinti päätettiin säilyttää vuodelle 2026 vakauttamistoimenpiteistä keskusteltaessa. Kolmen maksuttoman lauantain kustannukseksi arvioitiin noin 15 000 euroa, josta menetettyä pysäköintituloa noin 12 000 euroa."
+  ],
+  "paivamaarat": [
+    {
+      "pvm": "2026-12-19",
+      "mita": "Viimeinen maksuton lauantai kaupungin maksullisilla pysäköintipaikoilla."
+    }
+  ],
+  "lahteet": [
+    {
+      "nimi": "Kaupunkikehityslautakunta 3.11.2026 § 175 (verkkosivu)",
+      "url": "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261794-10"
+    },
+    {
+      "nimi": "Kaupunkikehityslautakunta 3.11.2026 § 175 (PDF)",
+      "url": "https://porvoofi.oncloudos.com/kokous/20261794-10.PDF"
+    }
+  ],
+  "julkaistu": "2026-12-18"
+}
