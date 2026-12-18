@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "pvm": "2026-12-07",
+    "toimielin": "Kaupunginvaltuusto",
+    "aiheet": [
+      "rakentaminen"
+    ],
+    "otsikko": "Kulmakatu 1:n asemakaavan muutos",
+    "kuvaus": "Valtuuston esityslistalla on asemakaavan muutos, jolla Kinnarissa puretun päiväkodin tontti ja viereinen autosäilytyspaikkojen korttelialue muutetaan pientalojen alueeksi. Alueelle sallittaisiin rivitaloja, kytkettyjä pientaloja ja erillisiä pientaloja.",
+    "url": "https://jarvenpaa.cloudnc.fi/fi-FI/content/47069/16659"
+  },
+  {
+    "pvm": "2026-12-21",
+    "toimielin": "Kaupunginhallitus",
+    "aiheet": [
+      "liikenne"
+    ],
+    "otsikko": "Valtuustoaloite kävelykadun osittaisesta avaamisesta autoliikenteelle",
+    "kuvaus": "Kaupunginhallitus käsittelee aloitetta selvittää kävelykadun osittaista avaamista yksisuuntaiselle ajoneuvoliikenteelle. Esityksen mukaan aloite ei etene jatkovalmisteluun, koska sillä on alle 13 valtuutetun kannatus. Asia siirrettiin 14.12. jatkokokoukseen.",
+    "url": "https://jarvenpaa.cloudnc.fi/fi-FI/content/47367/16690"
+  }
+]

@@ -1532,6 +1532,195 @@
       "pvm": "2026-10-19",
       "toimielin": "Kaupunginhallitus",
       "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Kaupunkikehityslautakunta/Kokous_20102026",
+      "pvm": "2026-10-20",
+      "toimielin": "Kaupunkikehityslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Opetus_ja_kasvatuslautakunta/Kokous_22102026",
+      "pvm": "2026-10-22",
+      "toimielin": "Opetus- ja kasvatuslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Kaupunginhallitus/Kokous_26102026",
+      "pvm": "2026-10-26",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Nuorisovaltuusto/Kokous_28102026",
+      "pvm": "2026-10-28",
+      "toimielin": "Nuorisovaltuusto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Talous_ja_konsernijaosto/Kokous_28102026",
+      "pvm": "2026-10-28",
+      "toimielin": "Talous ja konsernijaosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Tarkastuslautakunta/Kokous_28102026",
+      "pvm": "2026-10-28",
+      "toimielin": "Tarkastuslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Kaupunginhallitus/Kokous_2112026",
+      "pvm": "2026-11-02",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "KeskiUudenmaan_tyoumlllisyysalueen_johtokunta/Kokous_3112026",
+      "pvm": "2026-11-03",
+      "toimielin": "Keski-Uudenmaan työllisyysalueen johtokunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Kaupunginhallitus/Kokous_5112026",
+      "pvm": "2026-11-05",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Kaupunginhallitus/Kokous_9112026",
+      "pvm": "2026-11-09",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Tarkastuslautakunta/Kokous_11112026",
+      "pvm": "2026-11-11",
+      "toimielin": "Tarkastuslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Kaupunginvaltuusto/Kokous_16112026",
+      "pvm": "2026-11-16",
+      "toimielin": "Kaupunginvaltuusto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Kaupunkikehityslautakunta/Kokous_17112026",
+      "pvm": "2026-11-17",
+      "toimielin": "Kaupunkikehityslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Hyvinvointilautakunta/Kokous_18112026",
+      "pvm": "2026-11-18",
+      "toimielin": "Hyvinvointilautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Opetus_ja_kasvatuslautakunta/Kokous_19112026",
+      "pvm": "2026-11-19",
+      "toimielin": "Opetus- ja kasvatuslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Kaupunginhallitus/Kokous_23112026",
+      "pvm": "2026-11-23",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Lupajaosto/Kokous_24112026",
+      "pvm": "2026-11-24",
+      "toimielin": "Lupajaosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Nuorisovaltuusto/Kokous_25112026",
+      "pvm": "2026-11-25",
+      "toimielin": "Nuorisovaltuusto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Talous_ja_konsernijaosto/Kokous_25112026",
+      "pvm": "2026-11-25",
+      "toimielin": "Talous ja konsernijaosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Kaupunginhallitus/Kokous_30112026",
+      "pvm": "2026-11-30",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Keskisen_Uudenmaan_Musiikkiopiston_johtokunta/Kokous_1122026",
+      "pvm": "2026-12-01",
+      "toimielin": "Keskisen Uudenmaan Musiikkiopiston johtokunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "KeskiUudenmaan_tyoumlllisyysalueen_johtokunta/Kokous_8122026",
+      "pvm": "2026-12-08",
+      "toimielin": "Keski-Uudenmaan työllisyysalueen johtokunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Jaumlrvenpaumlaumln_Veden_johtokunta/Kokous_9122026",
+      "pvm": "2026-12-09",
+      "toimielin": "Järvenpään Veden johtokunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Tarkastuslautakunta/Kokous_9122026",
+      "pvm": "2026-12-09",
+      "toimielin": "Tarkastuslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Kaupunginhallitus/Kokous_14122026",
+      "pvm": "2026-12-14",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Kaupunkikehityslautakunta/Kokous_15122026",
+      "pvm": "2026-12-15",
+      "toimielin": "Kaupunkikehityslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "jarvenpaa",
+      "id": "Opetus_ja_kasvatuslautakunta/Kokous_17122026",
+      "pvm": "2026-12-17",
+      "toimielin": "Opetus- ja kasvatuslautakunta",
+      "kasitelty": "2026-12-18"
     }
   ],
   "taydennys": {
@@ -1576,7 +1765,7 @@
     "jarvenpaa": {
       "alku": "2026-10-19",
       "loppu": "2026-12-18",
-      "tehty": false
+      "tehty": true
     }
   }
 }
