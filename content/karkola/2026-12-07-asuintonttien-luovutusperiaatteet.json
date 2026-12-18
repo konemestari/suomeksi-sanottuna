@@ -1,0 +1,35 @@
+{
+  "kunta": "karkola",
+  "pvm": "2026-12-07",
+  "toimielin": "Kunnanvaltuusto",
+  "pykala": "§ 62",
+  "aiheet": [
+    "rakentaminen"
+  ],
+  "otsikko": "Kärkölän kunnan tonttien rakentamisaika pitenee kahdesta vuodesta kolmeen",
+  "ingressi": "Valtuusto hyväksyi kunnan omistamien asuintonttien uudet luovutusperiaatteet, jotka tulevat voimaan 1.1.2027. Yksi merkittävä muutos on, että rakentamisvelvollisuuden määräaika pitenee kahdesta vuodesta kolmeen.",
+  "merkitys": "Kun kunta myy tai vuokraa asuintontin uusien periaatteiden mukaan, rakentamisvelvollisuuden täyttämiseen on kolme vuotta aikaa. Tontin voi jatkossa myös varata.",
+  "teksti": [
+    "Kärkölän kunnan tonttien luovutusperiaatteita on muutettu viimeksi vuonna 2016 ja maapohjan osalta vuonna 2019. Valmistelun mukaan periaatteet ovat olleet pirstaleisia, ja ne koottiin nyt yhteen päätökseen.",
+    "Valmistelun mukaan yksi merkittävä muutos on **rakentamisvelvollisuuden määräajan pidentäminen kahdesta vuodesta kolmeen**. Muutoksella pyritään antamaan tontin saajalle aiempaa realistisempi ja joustavampi aika rakentaa. Periaatteisiin lisättiin myös mahdollisuus varata tontti ja ohjeet varaamisen menettelystä.",
+    "Valtuusto lisäsi periaatteisiin yksimielisesti määräyksen, jonka mukaan tonttien yhdistämisen yhteydessä vesi- ja viemäriverkostoon liittymisestä peritään hinnaston mukaiset rakentamismaksut erikseen kummankin tontin osalta.",
+    "Vanhoja periaatteita sovelletaan, jos myynti- tai vuokrauspäätös on tehty ennen 1.1.2027 mutta kauppakirjaa tai vuokrasopimusta ei ole vielä allekirjoitettu. Uudet periaatteet korvaavat kaikki aiemmat asuintonttien luovutusperiaatteet. Poikkeuksena ovat Unelmakoti maalle -omakotitonttikampanjaa 2026–2027 koskevat määräaikaiset periaatteet."
+  ],
+  "paivamaarat": [
+    {
+      "pvm": "2027-01-01",
+      "mita": "Asuintonttien uudet luovutusperiaatteet tulevat voimaan."
+    }
+  ],
+  "lahteet": [
+    {
+      "nimi": "Kunnanvaltuusto 7.12.2026 § 62 (verkkosivu)",
+      "url": "https://karkola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026687-3"
+    },
+    {
+      "nimi": "Kunnanvaltuusto 7.12.2026 § 62 (PDF)",
+      "url": "https://karkola.oncloudos.com/kokous/2026687-3.PDF"
+    }
+  ],
+  "julkaistu": "2026-12-18"
+}

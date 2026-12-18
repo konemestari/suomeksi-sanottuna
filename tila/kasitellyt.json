@@ -1098,6 +1098,104 @@
       "pvm": "2026-12-08",
       "toimielin": "Tarkastuslautakunta",
       "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026691",
+      "pvm": "2026-10-20",
+      "toimielin": "Tekninen lautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026688",
+      "pvm": "2026-10-26",
+      "toimielin": "Kunnanhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026697",
+      "pvm": "2026-10-27",
+      "toimielin": "Keskusvaalilautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026706",
+      "pvm": "2026-11-06",
+      "toimielin": "Tarkastuslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026686",
+      "pvm": "2026-11-09",
+      "toimielin": "Kunnanvaltuusto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026699",
+      "pvm": "2026-11-12",
+      "toimielin": "Sivistys- ja hyvinvointilautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026695",
+      "pvm": "2026-11-18",
+      "toimielin": "Tekninen lautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026700",
+      "pvm": "2026-11-23",
+      "toimielin": "Kunnanhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026707",
+      "pvm": "2026-12-04",
+      "toimielin": "Tarkastuslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026687",
+      "pvm": "2026-12-07",
+      "toimielin": "Kunnanvaltuusto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026705",
+      "pvm": "2026-12-09",
+      "toimielin": "Tekninen lautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026689",
+      "pvm": "2026-12-09",
+      "toimielin": "Ympäristölautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026704",
+      "pvm": "2026-12-10",
+      "toimielin": "Sivistys- ja hyvinvointilautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "karkola",
+      "id": "2026701",
+      "pvm": "2026-12-14",
+      "toimielin": "Kunnanhallitus",
+      "kasitelty": "2026-12-18"
     }
   ],
   "taydennys": {
@@ -1127,7 +1225,7 @@
     "karkola": {
       "alku": "2026-10-19",
       "loppu": "2026-12-18",
-      "tehty": false
+      "tehty": true
     }
   }
 }
