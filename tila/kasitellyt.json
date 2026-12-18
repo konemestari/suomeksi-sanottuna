@@ -531,6 +531,20 @@
       "pvm": "2026-10-26",
       "toimielin": "Kaupunginhallitus",
       "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "09C90369XC8B0X4444X881FX455609E3926E",
+      "pvm": "2026-11-10",
+      "toimielin": "Sivistysvaliokunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "orimattila",
+      "id": "8EF9EA94XB38FX4A96X920EX4B6B9CA6EEBD",
+      "pvm": "2026-12-14",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
     }
   ],
   "taydennys": {
