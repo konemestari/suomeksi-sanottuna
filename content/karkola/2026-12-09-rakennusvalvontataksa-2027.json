@@ -1,0 +1,40 @@
+{
+  "kunta": "karkola",
+  "pvm": "2026-12-09",
+  "toimielin": "Ympäristölautakunta",
+  "pykala": "§ 78",
+  "aiheet": [
+    "rakentaminen",
+    "talous"
+  ],
+  "otsikko": "Kärkölän rakennusvalvonnan maksut nousevat noin 5 prosenttia vuoden 2027 alussa",
+  "ingressi": "Ympäristölautakunta hyväksyi uuden rakennusvalvontataksan, joka tulee voimaan 1.1.2027. Hinnoittelua on korotettu noin 5 prosenttia.",
+  "merkitys": "Jos haet Kärkölässä esimerkiksi rakentamislupaa, maksu määräytyy 1.1.2027 alkaen uuden taksan mukaan. Siinä hinnoittelua on korotettu noin 5 prosenttia. Ennen 1.1.2027 tehdyt päätökset laskutetaan vanhan taksan mukaan.",
+  "teksti": [
+    "Rakennusvalvontataksassa määrätään maksuista, joita kunnan rakennusvalvonta perii toiminnastaan.",
+    "Valmistelun mukaan hinnoittelun muutokseen vaikuttavat yleisen arvonlisäverokannan nosto ja yleisen kustannustason nousu. **Hinnoittelua on korotettu noin 5 prosenttia.**",
+    "Uusi taksa tulee voimaan 1.1.2027, vaikka päätöksestä haettaisiin muutosta. Sitä sovelletaan lupapäätöksiin, jotka tehdään taksan voimaantulon jälkeen. Sitä ennen tehdyt päätökset laskutetaan nykyisen taksan mukaan.",
+    "Ympäristölautakunta hyväksyi taksan yksimielisesti."
+  ],
+  "paivamaarat": [
+    {
+      "pvm": "2027-01-01",
+      "mita": "Uusi rakennusvalvontataksa tulee voimaan."
+    }
+  ],
+  "lahteet": [
+    {
+      "nimi": "Ympäristölautakunta 9.12.2026 § 78 (verkkosivu)",
+      "url": "https://karkola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026689-5"
+    },
+    {
+      "nimi": "Ympäristölautakunta 9.12.2026 § 78 (PDF)",
+      "url": "https://karkola.oncloudos.com/kokous/2026689-5.PDF"
+    },
+    {
+      "nimi": "Ympäristölautakunta 9.12.2026 § 78, liite 1: rakennusvalvontataksa 2027 (PDF)",
+      "url": "https://karkola.oncloudos.com/kokous/2026689-5-41746.PDF"
+    }
+  ],
+  "julkaistu": "2026-12-18"
+}
