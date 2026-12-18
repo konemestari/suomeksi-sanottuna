@@ -1572,6 +1572,11 @@
       "alku": "2026-10-19",
       "loppu": "2026-12-18",
       "tehty": true
+    },
+    "jarvenpaa": {
+      "alku": "2026-10-19",
+      "loppu": "2026-12-18",
+      "tehty": false
     }
   }
 }
