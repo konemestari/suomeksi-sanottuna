@@ -1,0 +1,35 @@
+{
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-09",
+  "toimielin": "Järvenpään Veden johtokunta",
+  "pykala": "§ 25",
+  "aiheet": [
+    "talous"
+  ],
+  "otsikko": "Järvenpään Veden maksut nousevat huhtikuussa, perusmaksut 12 prosenttia",
+  "ingressi": "Järvenpään Veden johtokunta hyväksyi uuden hinnaston, joka tulee voimaan 1.4.2027. Valmistelun mukaan perusmaksut nousevat 12 prosenttia ja veden ja jäteveden käyttömaksut noin 7 prosenttia.",
+  "merkitys": "Valmistelun mukaan keskimääräiselle nelihenkiselle omakotiperheelle, joka käyttää vettä 150 kuutiometriä vuodessa, korotukset tarkoittavat noin 79 euroa vuodessa lisää arvonlisäveroineen. Uudet hinnat ovat voimassa 1.4.2027 alkaen.",
+  "teksti": [
+    "Johtokunta hyväksyi vesihuollon uuden käyttö-, perus- ja liittymismaksuhinnaston, joka tulee voimaan 1.4.2027.",
+    "Valmistelun mukaan Järvenpään Veden talousarvio vuodelle 2027 sisältää **perusmaksujen 12 prosentin** ja veden ja jäteveden **käyttömaksujen noin 7 prosentin** korotuksen. Liittymismaksut eivät nouse.",
+    "Valmistelun mukaan korotuksen jälkeen 150 kuutiometrin vuosikulutuksella vesi- ja jätevesimaksut sekä perusmaksut ovat yhteensä 1018,26 euroa vuodessa eli 6,79 euroa kuutiometriltä.",
+    "Valmistelun mukaan korotuksilla rahoitetaan investointeja ilman lainanottoa ja katetaan yleiskustannusten nousua sekä ostetun veden ja käsiteltävän jäteveden määrän ja kustannustason nousua. Lisäksi korotuksilla katetaan veden myynnin vähenemistä. Valmistelun mukaan myynti on vähentynyt, koska asiakkaiden kulutustottumukset ovat muuttuneet ja asunto-osakeyhtiöt ovat siirtyneet huoneistokohtaiseen vedenkulutuksen mittaukseen."
+  ],
+  "paivamaarat": [
+    {
+      "pvm": "2027-04-01",
+      "mita": "Järvenpään Veden uusi hinnasto tulee voimaan."
+    }
+  ],
+  "lahteet": [
+    {
+      "nimi": "Järvenpään Veden johtokunta 9.12.2026 § 25",
+      "url": "https://jarvenpaa.cloudnc.fi/fi-FI/content/47206/16674"
+    },
+    {
+      "nimi": "Liite: Taksakorotus 1.4.2027 alkaen (PDF)",
+      "url": "https://jarvenpaa.cloudnc.fi/download/noname/{e8d201a8-425b-4638-ad9e-4ced2404bbc3}/81140"
+    }
+  ],
+  "julkaistu": "2026-12-18"
+}
