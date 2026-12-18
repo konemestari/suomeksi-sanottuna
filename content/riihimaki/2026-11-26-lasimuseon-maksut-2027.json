@@ -1,0 +1,36 @@
+{
+  "kunta": "riihimaki",
+  "pvm": "2026-11-26",
+  "toimielin": "Elinvoimalautakunta",
+  "pykala": "§ 150",
+  "aiheet": [
+    "vapaa-aika",
+    "talous"
+  ],
+  "otsikko": "Lasimuseon opastukset riihimäkeläisille koululais- ja päiväkotiryhmille maksuttomia",
+  "ingressi": "Elinvoimalautakunta päätti Suomen lasimuseon opastusmaksujen muutoksista 1.1.2027 alkaen. Riihimäkeläisten päiväkoti- ja koululaisryhmien opastusmaksut poistuvat, ja muiden kuin päiväkoti- ja koululaisryhmien opastukset maksavat arkisin 60 ja viikonloppuisin 70 euroa.",
+  "merkitys": "Riihimäkeläiset päiväkoti- ja koululaisryhmät eivät maksa vuodesta 2027 alkaen opastusmaksua lasimuseossa. Muualta tulevien päiväkoti- ja koululaisryhmien opastusmaksu on edelleen 30 euroa.",
+  "teksti": [
+    "Lautakunta hyväksyi lasimuseon perusnäyttelyn ja vaihtuvien näyttelyiden opastusmaksut **1.1.2027 alkaen**:",
+    "- opastus arkisin 60 euroa (nyt 50 euroa) + sisäänpääsymaksu\n- opastus viikonloppuisin 70 euroa (nyt 60 euroa) + sisäänpääsymaksu\n- Riihimäen ulkopuoliset päiväkoti- ja koululaisryhmät 30 euroa, alle 18-vuotiaille ja ryhmän opettajille tai ohjaajille sisäänpääsy ilmainen\n- riihimäkeläisten päiväkoti- ja koululaisryhmien opastusmaksut poistuvat",
+    "Arki- ja viikonloppuopastusten hinnat ovat ilman arvonlisäveroa (alv 0 %). Lisäksi Ornamo ry:n jäsenten pääsymaksu nousee 6 eurosta 8 euroon, jolloin se on sama kuin museon muilla alennusryhmillä.",
+    "Valmistelun mukaan opastusmaksuja on tarkistettu viimeksi vuonna 2023, ja niitä on nyt verrattu seudun lähimuseoiden hintoihin. Korotuksella ei valmistelun mukaan todennäköisesti ole kielteistä vaikutusta ryhmäkäyntien määrään, koska suurin osa ryhmäkävijöistä maksaa pääsymaksunsa Museokortilla."
+  ],
+  "paivamaarat": [
+    {
+      "pvm": "2027-01-01",
+      "mita": "Lasimuseon uudet opastus- ja pääsymaksut tulevat voimaan."
+    }
+  ],
+  "lahteet": [
+    {
+      "nimi": "Elinvoimalautakunta 26.11.2026 § 150 (verkkosivu)",
+      "url": "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=603703"
+    },
+    {
+      "nimi": "Elinvoimalautakunta 26.11.2026 § 150 (PDF)",
+      "url": "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=3&docid=603703"
+    }
+  ],
+  "julkaistu": "2026-12-18"
+}
