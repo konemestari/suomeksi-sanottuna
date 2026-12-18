@@ -1196,6 +1196,167 @@
       "pvm": "2026-12-14",
       "toimielin": "Kunnanhallitus",
       "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9779",
+      "pvm": "2026-12-15",
+      "toimielin": "Tarkastuslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9775",
+      "pvm": "2026-12-14",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9769",
+      "pvm": "2026-12-09",
+      "toimielin": "Vammaisneuvosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9765",
+      "pvm": "2026-12-08",
+      "toimielin": "Vanhusneuvosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9744",
+      "pvm": "2026-12-07",
+      "toimielin": "Kaupunginvaltuusto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9735",
+      "pvm": "2026-12-03",
+      "toimielin": "Alueellinen ympäristöterveysjaosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9725",
+      "pvm": "2026-11-30",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9684",
+      "pvm": "2026-11-26",
+      "toimielin": "Elinvoimalautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9680",
+      "pvm": "2026-11-25",
+      "toimielin": "Sivistyksen ja hyvinvoinnin lautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9688",
+      "pvm": "2026-11-24",
+      "toimielin": "Tekninen lautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9699",
+      "pvm": "2026-11-18",
+      "toimielin": "Keskusvaalilautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9703",
+      "pvm": "2026-11-17",
+      "toimielin": "Tarkastuslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9707",
+      "pvm": "2026-11-16",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9676",
+      "pvm": "2026-11-11",
+      "toimielin": "Hyvinvointijaosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9667",
+      "pvm": "2026-11-09",
+      "toimielin": "Kaupunginvaltuusto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9622",
+      "pvm": "2026-11-05",
+      "toimielin": "Alueellinen työllisyysjaosto",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9656",
+      "pvm": "2026-11-02",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9635",
+      "pvm": "2026-10-29",
+      "toimielin": "Elinvoimalautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9609",
+      "pvm": "2026-10-28",
+      "toimielin": "Sivistyksen ja hyvinvoinnin lautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9613",
+      "pvm": "2026-10-27",
+      "toimielin": "Tekninen lautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9626",
+      "pvm": "2026-10-26",
+      "toimielin": "Vesihuoltoliikelaitoksen johtokunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9640",
+      "pvm": "2026-10-20",
+      "toimielin": "Tarkastuslautakunta",
+      "kasitelty": "2026-12-18"
+    },
+    {
+      "kunta": "riihimaki",
+      "id": "9631",
+      "pvm": "2026-10-19",
+      "toimielin": "Kaupunginhallitus",
+      "kasitelty": "2026-12-18"
     }
   ],
   "taydennys": {
@@ -1230,7 +1391,7 @@
     "riihimaki": {
       "alku": "2026-10-19",
       "loppu": "2026-12-18",
-      "tehty": false
+      "tehty": true
     }
   }
 }
