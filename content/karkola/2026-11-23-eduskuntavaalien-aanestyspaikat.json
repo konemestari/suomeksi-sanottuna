@@ -1,0 +1,38 @@
+{
+  "kunta": "karkola",
+  "pvm": "2026-11-23",
+  "toimielin": "Kunnanhallitus",
+  "pykala": "§ 219",
+  "aiheet": [],
+  "otsikko": "Eduskuntavaaleissa Kärkölässä äänestetään kunnanvirastolla, ennakkoon 7.–13.4.",
+  "ingressi": "Kunnanhallitus päätti Kärkölän äänestyspaikoista huhtikuun 2027 eduskuntavaaleissa. Sekä yleinen ennakkoäänestys että vaalipäivän äänestys järjestetään Kärkölän kunnanvirastolla Järvelässä.",
+  "merkitys": "Eduskuntavaaleissa voit äänestää ennakkoon 7.–13.4.2027 tai vaalipäivänä 18.4.2027 Kärkölän kunnanvirastolla osoitteessa Opintie 2, Järvelä.",
+  "teksti": [
+    "Eduskuntavaalit pidetään sunnuntaina 18.4.2027. Ennakkoäänestys kotimaassa on 7.–13.4.2027.",
+    "Kunnanhallitus päätti, että yleinen ennakkoäänestyspaikka ja vaalipäivän äänestyspaikka on **Kärkölän kunnanvirasto, Opintie 2, 16600 Järvelä**.",
+    "Ennakkoäänestyspaikka on auki arkisin klo 9–17 sekä lauantaisin ja sunnuntaisin klo 10–15.",
+    "Laitosäänestyspaikat ovat Nerolan palvelukoti (Kouluntie 27, Järvelä) ja Kantamo päihdekeskus (Kototie 22, Kärkölä).",
+    "Kunnanhallitus teki päätöksen yksimielisesti."
+  ],
+  "paivamaarat": [
+    {
+      "pvm": "2027-04-07",
+      "mita": "Ennakkoäänestys alkaa. Se päättyy 13.4.2027."
+    },
+    {
+      "pvm": "2027-04-18",
+      "mita": "Eduskuntavaalien vaalipäivä."
+    }
+  ],
+  "lahteet": [
+    {
+      "nimi": "Kunnanhallitus 23.11.2026 § 219 (verkkosivu)",
+      "url": "https://karkola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026700-10"
+    },
+    {
+      "nimi": "Kunnanhallitus 23.11.2026 § 219 (PDF)",
+      "url": "https://karkola.oncloudos.com/kokous/2026700-10.PDF"
+    }
+  ],
+  "julkaistu": "2026-12-19"
+}
