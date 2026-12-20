@@ -28,14 +28,17 @@ JUURI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TANAAN = datetime.date.today()
 
 RUTIINI = re.compile(
-    r"laillisuus|päätösvaltaisuus|pöytäkirjan tarkast|tarkastajien valinta|pöytäkirjantarkast|"
+    r"laillisuu|päätösvaltaisuu|pöytäkirjan tarkast|tarkastajien valinta|pöytäkirjantarkast|"
     r"työjärjestys|työjärjestyksen|esityslistan hyväksy|kokouksen avaus|kokouksen avaaminen|kokouksen järjestäytyminen|"
     r"ilmoitusasiat|ilmoitettavat asiat|tiedoksi merkittävät|tiedoksiannot|tiedoksi saatetut|tiedonannot|"
     r"viranhaltijapäätökset|viranhaltijoiden päätökset|otto-oikeu|ottomenettely|kuntalain 92|päätösten seuraaminen|"
     r"päätösten täytäntöönpano|kokouksen päättäminen|valitusosoitus|muutoksenhakuohjaus|^läsnäolijat$|"
     r"esittely- ja keskusteluasiat|kehitys- ja keskusteluasiat|sidonnaisuu|kyselytunti|^uudet valtuustoaloitteet$|"
     r"kokoukset (ja pöytäkirjojen nähtävänä pito )?(vuodelle |keväällä |syksyllä )?\d{4}|kokousajat|"
-    r"pöytäkirjojen nähtävänä pito", re.I)
+    r"pöytäkirjojen nähtävänä pito|muutoksenhakukielto|oikaisuvaatimusohje|^kunnallisvalitus(ohje)?$|"
+    r"käsiteltävät asiat ja käsittelyjärjestys|saapuneet kirjelmät|saapuneista|toimielinten pöytäkirjat|"
+    r"pöytäkirjojen valvonta|päätösten valvonta|^lautakuntien pöytäkirjat$|ajankohtais|kokousaikataulu|"
+    r"laskujen hyväksyjät|kuukausiraportti|talousseuranta|talouden seuranta|talouden raportointi", re.I)
 LIPUT = {"äänestys": r"äänest", "palautus": r"palautet|palautti", "pöydälle": r"pöydälle",
          "eriävä": r"eriävä"}
 
