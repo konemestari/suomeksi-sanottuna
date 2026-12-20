@@ -8,11 +8,27 @@ Asukas on keskiössä. Palvelu tehdään asukkaalle, ei kunnalle, puolueille tai
 
 ## 2. Mistä kirjoitetaan
 
+**Tavoite: jokainen tärkeä päätös löytyy sivustolta.** Kaikista kokouksista ei kirjoiteta. Puuttuva tärkeä juttu on kattavuusvirhe, ja se on yhtä vakava kuin faktavirhe.
+
 - **Juttuja tehdään vain pöytäkirjoista ja viranhaltijapäätöksistä** eli jo tehdyistä päätöksistä. Esityslistat menevät vain kunnan *Tulossa päätettäväksi* -sivulle (`content/<kunta>/tulossa.json`).
-- **Valintaperuste on vaikutus asukkaan arkeen:** koulut ja päivähoito, maksut ja verot, kaavat ja rakentaminen kotikulmilla, tiet ja liikenne, palvelujen muutokset, liikunta ja vapaa-aika, ympäristö.
-- **Ei kirjoiteta** rutiinipykälistä (laillisuus, tarkastajat, työjärjestys, ilmoitusasiat), kunnan sisäisistä järjestelyistä ilman näkyvää vaikutusta eikä henkilöstöasioista.
+
+**Päätös on tärkeä, jos se täyttää yhdenkin kriteerin:**
+
+1. **Asukkaan rahat:** veroprosentit, maksut ja taksat (esim. päivähoito, vesi, jätehuolto, liikuntapaikat) sekä avustusten jakoperusteet.
+2. **Palvelut:** koulu, päiväkoti, kirjasto, liikuntapaikka tai muu palvelu perustetaan, lakkautetaan tai siirretään, tai sen laajuus tai aukiolo muuttuu olennaisesti.
+3. **Maankäyttö:** yleiskaava, asemakaava tai sen muutos (myös käynnistäminen ja nähtäville asettaminen), rakennusjärjestys, iso rakennus- tai tiehanke.
+4. **Kunnan suunta ja talous:** talousarvio ja sen muutos, tilinpäätös, strategia, investointiohjelma, lainanotto, suuri hankinta tai kiinteistökauppa. Hankinta, investointi tai kauppa on aina tärkeä, jos sen arvo on vähintään 0,5 % kunnan talousarvion toimintamenoista (raja `kunnat.json`-tiedoston kentässä `isoraha`, kun se on laskettu). Pienemmät arvioidaan muiden kriteerien kautta.
+5. **Asukkaan vaikutusmahdollisuus:** päätös avaa määräajan tai kuulemisen, esimerkiksi muistutuksen, mielipiteen, haun tai valituksen.
+6. **Aloitteet:** valtuustoaloitteet ja kuntalaisaloitteet sekä niihin annetut vastaukset.
+7. **Erimielisyys:** asiasta äänestettiin, se palautettiin valmisteluun, siitä jätettiin eriävä mielipide tai päätös poikkeaa esityksestä.
+8. **Valtuusto:** valtuuston asioista kirjoitetaan oletuksena aina. Poikkeuksia ovat rutiinipykälät ja henkilövalinnat.
+
+**Asian vaiheet:** jos asian käsittely jatkuu toisessa toimielimessä (esim. lautakunta → kunnanhallitus → valtuusto), juttu kirjoitetaan, kun lopullinen päättäjä on päättänyt. Sitä ennen asia näkyy Tulossa päätettäväksi -sivulla.
+
+**Pöydälle pantu asia:** siitä ei kirjoiteta juttua. Asia pysyy Tulossa päätettäväksi -sivulla merkinnällä ”pantiin pöydälle”, ja juttu kirjoitetaan, kun asiasta päätetään.
+
+- **Ei kirjoiteta** rutiinipykälistä (laillisuus, tarkastajat, työjärjestys, ilmoitusasiat, kokousajat), kunnan sisäisistä järjestelyistä ilman asukkaalle näkyvää vaikutusta, henkilöstöasioista eikä luottamushenkilöiden valinnoista.
 - **Ei koskaan kirjoiteta yksityishenkilöistä:** ei rakennuslupien hakijoita, ei sosiaali- tai terveysasioita, ei yksittäisiä työntekijöitä, ei salassa pidettäviä asioita. Kiinteistöä tai tonttia koskevassa asiassa ei mainita omistajan nimeä.
-- Yhdestä kokouksesta tehdään enintään 2–3 juttua. Kymmenen hyvää juttua on parempi kuin sata tasapaksua.
 
 ## 3. Miten kirjoitetaan
 
@@ -67,3 +83,4 @@ Virhe korjataan heti, kun se huomataan. Juttuun lisätään kenttä `"korjaus"`,
 - Esityslistan asukkaalle tärkeät asiat, 1–3 virkettä per asia, otsikko arkikielellä.
 - Puhutaan aina ehdotuksena (”Ehdotuksen mukaan…”, ”Lautakunta päättää…”).
 - Kun pöytäkirja julkaistaan, asia poistetaan listalta, ja jos se täyttää kohdan 2 kriteerit, siitä kirjoitetaan juttu.
+- Pöydälle pantu asia jää listalle, ja sen kuvaukseen lisätään, että asia pantiin pöydälle ja milloin.

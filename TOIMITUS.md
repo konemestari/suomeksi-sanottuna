@@ -1,27 +1,46 @@
 # Toimitusprosessi (automaattinen)
 
-Ajastettu tehtävä ajaa tämän prosessin kerran päivässä. Ihminen ei hyväksy juttuja etukäteen. Laatu varmistetaan tyylioppaalla (TYYLIOPAS.md), riippumattomalla faktantarkistuksella ja lukijapalautteella.
+**Tavoite: jokainen tärkeä päätös (TYYLIOPAS kohta 2) löytyy sivustolta.** Kaikista kokouksista ei kirjoiteta. Puuttuva tärkeä juttu on kattavuusvirhe, ja se on yhtä vakava kuin faktavirhe. Ihminen ei hyväksy juttuja etukäteen. Laatu varmistetaan tyylioppaalla (TYYLIOPAS.md), riippumattomalla faktantarkistuksella, kattavuustarkastuksella ja lukijapalautteella.
 
-## Ajon työmäärä ja välitallennus
+## Aikataulu ja tekijät
 
-Ajon käytettävissä oleva kiintiö on rajallinen. Jos ajo katkeaa kesken, kaikki tallentamaton työ häviää ja seuraava ajo aloittaa saman työn alusta. Siksi:
+| Milloin | Mitä | Kuka |
+|---|---|---|
+| ma, ti, ke, to ja la klo 3.40 | Päiväajo (vaiheet 1–9) | ajastettu tehtävä |
+| pe klo 5.40 | Viikkoajo: päiväajo ja viikkotehtävät (ks. ”Viikkotehtävät”) | ajastettu tehtävä |
+| su | ei ajoa | |
+| to, tarvittaessa | lisäajo, jos viikkokiintiötä on jäljellä | julkaisija käynnistää |
+| erikseen | uuden kunnan mukaanotto (ks. ”Uusi kunta”) | chatissa julkaisijan kanssa |
 
-1. **Katto:** yhdessä ajossa kirjoitetaan ja faktantarkistetaan enintään **8 juttua**. Kattoon lasketaan uudet jutut, uudelleen kirjoitettavat hylätyt jutut sekä palautteen ja jälkitarkastuksen perusteella korjatut jutut. Hylätyksi päätynyt juttu lasketaan myös, koska sen tarkistus on jo tehty. Tulossa päätettäväksi -sivujen päivitys ei kuulu kattoon.
-2. **Järjestys:** (1) lukijapalaute, (2) maanantaisin jälkitarkastus, (3) jo aloitettujen kuntien uudet pöytäkirjat, (4) uuden kunnan aloitus (ks. ”Uusi kunta”). Kun katto täyttyy, loput jäävät seuraaviin ajoihin. Saman ryhmän sisällä tärkeimmät ja asukkaita laajimmin koskevat asiat ensin (tyylioppaan kohta 2).
-3. **Välitallennus:** heti kun juttu on läpäissyt faktantarkistuksen (tai kirjattu hylätyksi), päivitä `tila/kasitellyt.json`, aja `python3 build.py`, tee commit ja pushaa (vaiheet 7–8). Älä kerää koko ajon töitä yhteen loppukommittiin.
-4. **Kokous käsitellyksi vasta valmiina:** kokous kirjataan `tila/kasitellyt.json`-tiedostoon vasta, kun kaikki siitä valitut jutut on julkaistu tai hylätty. Jos katto täyttyy kesken kokouksen, jätä kokous kirjaamatta. Ennen kuin valitset jutun, tarkista, ettei saman pykälän juttua ole jo `content/`-kansiossa, ettei sitä kirjoiteta toiseen kertaan.
-5. **Raportti:** kerro, montako juttua katosta käytettiin ja mitä jäi jonoon (kunnat ja arvio kokousten määrästä).
+Viikkokiintiö nollautuu perjantaina klo 5.00. Raskain työ tehdään heti sen jälkeen, jotta mahdollinen ylitys huomataan viikon alussa. Päiväajot ovat yöllä, jotta ne eivät kuluta samaa viiden tunnin ikkunaa kuin julkaisijan oma käyttö. Ajo ei näe kiintiönsä kulutusta: julkaisija seuraa sitä ja säätää budjettia.
+
+## Ajon budjetti ja välitallennus
+
+Jos ajo katkeaa kesken, tallentamaton työ häviää. Siksi:
+
+1. **Budjetti:** päiväajossa kirjoitetaan ja faktantarkistetaan enintään **4 juttua**, viikkoajossa enintään **4 juttua** viikkotehtävien lisäksi. Budjettiin lasketaan uudet jutut, uudelleen kirjoitettavat hylätyt jutut sekä palautteen ja jälkitarkastuksen perusteella korjatut jutut. Hylätyksi päätynyt juttu lasketaan myös, koska sen tarkistus on jo tehty. Haku, lajittelu ja Tulossa päätettäväksi -sivujen päivitys eivät kuulu budjettiin.
+2. **Järjestys:** (1) lukijapalaute, (2) perjantaina viikkotehtävät, (3) tärkeät asiat (`tila/valinnat.json`, tila `odottaa`) vanhimmasta alkaen, saman päivän sisällä valtuuston asiat ensin ja sitten asukkaita laajimmin koskevat.
+3. **Tärkeää asiaa ei pudoteta:** se odottaa tiedostossa `tila/valinnat.json`, kunnes siitä on julkaistu juttu tai se on kirjattu hylätyksi. Jos vanhin odottava asia on yli 7 päivää vanha, se mainitaan raportin alussa.
+4. **Välitallennus:** heti kun juttu on läpäissyt faktantarkistuksen (tai kirjattu hylätyksi), päivitä `tila/valinnat.json`, aja `python3 build.py`, tee commit ja pushaa (vaiheet 7–8). Älä kerää koko ajon töitä yhteen loppukommittiin.
+5. **Kokous käsitellyksi:** kokous kirjataan `tila/kasitellyt.json`-tiedostoon, kun sen jokainen pykälä on lajiteltu ja kirjattu `tila/valinnat.json`-tiedostoon. Tärkeät asiat jatkavat siellä tilassa `odottaa`. Ennen kuin kirjoitat jutun, tarkista, ettei saman pykälän juttua ole jo `content/`-kansiossa.
+6. **Raportti:** kerro, montako juttua budjetista käytettiin, montako tärkeää asiaa odottaa ja vanhimman ikä, haun virheet sekä vahdin yhteenvetorivi.
 
 ## Vaiheet
 
-1. **Hae uudet asiat** jokaisesta kunnasta, jonka `tila` on `mukana` (`kunnat.json`). Kuntia, joiden tila on `odottaa`, ei käsitellä: ne odottavat, että niiden haku on testattu, ja tila vaihdetaan erikseen.
-   Hakutapa riippuu kunnan järjestelmästä (`kunnat.json`, kenttä `jarjestelma`). README:n kohdassa ”Aineiston haku” on tarkat osoitteet.
-   - **dynasty** (`*.oncloudos.com`): kokouslista `…/cgi/DREQUEST.PHP?page=meeting_frames` (näkyy, onko kokouksesta julkaistu esityslista vai pöytäkirja), kokouksen asiat `…?page=meeting&id=<id>`, yksittäinen pykälä `…?page=meetingitem&id=<id>` (`tools/hae_pykala.py`), viranhaltijapäätökset `…?page=official_frames`
-   - **ktweb** (Riihimäki, Hyvinkää): `tools/hae_ktweb.py` – `kokoukset` (pöytäkirjat), `esityslistat`, `pykalat`, `liitteet`, `vhp` (viranhaltijapäätökset), `teksti`
-   - **cloudnc** (Järvenpää): `tools/hae_cloudnc.py` – `uudet` (etusivun uudet pöytäkirjat ja esityslistat), `toimielimet`, `kokoukset`, `pykalat`, `vhp`, `teksti` (tulostaa myös liitteiden osoitteet). Jutun lähteeksi pykälän osoite muodossa `/fi-FI/content/<asia-id>/<kokous-id>`.
-   - Käsitellyt kokoukset kirjataan tiedostoon `tila/kasitellyt.json`, ettei samaa asiaa käsitellä kahdesti.
-2. **Päivitä Tulossa päätettäväksi:** poista asiat, joiden kokouksesta on julkaistu pöytäkirja, ja lisää uusien esityslistojen asukkaalle tärkeät asiat.
-3. **Valitse jutut** uusista pöytäkirjoista tyylioppaan kohdan 2 mukaan. Ota mukaan myös hylätyt jutut, joihin on merkitty, että ne kirjoitetaan uudelleen (palaute-repon avoimet issuet tunnisteella `hylatty`, ks. ”Hylätyt jutut”), ja sulje issue, kun juttu on julkaistu.
+1. **Hae uudet asiat:** `python3 tools/vahti.py` (perjantaina `python3 tools/vahti.py --vhp`). Vahti käy läpi kaikki kunnat, joiden `tila` on `mukana` (`kunnat.json`), ja kirjoittaa uudet pöytäkirjat, esityslistat ja viranhaltijapäätökset tiedostoon `tila/jono.json`. Tiedostoa ei commitoida, koska otsikoissa voi olla yksityishenkilöiden nimiä. Kuntia, joiden tila on `odottaa`, ei käsitellä.
+   - Vahti merkitsee pöytäkirjan pykälät: `rutiini` (otsikko rutiinilistalla), `liput` (päätösosassa äänestys, palautus, pöydälle tai eriävä; `LUKEMATTA` = tekstiä ei saatu) ja `seurattu` (asia on kunnan Tulossa päätettäväksi -listalla).
+   - `VIRHE`-rivi tarkoittaa, että kunnan haku epäonnistui. Se kirjataan raporttiin, eikä kunnasta päätellä, ettei uusia asioita ole.
+   - Jos tulosteessa on `JONO TYHJÄ`, avoimia palautteita ei ole eikä yksikään asia odota, ajo päättyy heti yhden rivin raporttiin.
+   - Yksittäisen asian lähteet haetaan järjestelmän työkalulla (`kunnat.json`, kenttä `jarjestelma`; README:n kohta ”Aineiston haku”): **dynasty** `tools/hae_pykala.py`, **ktweb** `tools/hae_ktweb.py`, **cloudnc** `tools/hae_cloudnc.py`. CloudNC-jutun lähteeksi pykälän osoite muodossa `/fi-FI/content/<asia-id>/<kokous-id>`.
+2. **Päivitä Tulossa päätettäväksi:** poista asiat, joiden kokouksesta on julkaistu pöytäkirja (pöydälle pantu asia jää listalle, TYYLIOPAS kohta 8), ja lisää uusien esityslistojen asukkaalle tärkeät asiat. Jokaiseen uuteen asiaan lisätään kenttä `"lahde_otsikko"` (esityslistan alkuperäinen otsikko sellaisenaan), jonka avulla vahti tunnistaa asian, kun pöytäkirja julkaistaan. Käsitellyt esityslistat kirjataan `tila/kasitellyt.json`-tiedoston listaan `esityslistat` (`{"kunta", "id", "pvm", "toimielin", "kasitelty"}`, id kuten vahdin tulosteessa).
+3. **Lajittele** jokainen uusi pöytäkirjan pykälä TYYLIOPPAAN kohdan 2 mukaan:
+   - `rutiini: true` → ohitetaan syykoodilla `rutiini`.
+   - Muut ratkaistaan otsikon perusteella, jos se on selvä. Epäselvistä sekä kaikista, joilla on `liput`, luetaan päätösehdotus ja päätös (ei liitteitä).
+   - `seurattu: true` → tärkeä, ellei ohitukselle kirjata syykoodia.
+   - Jatkuu toisessa toimielimessä → syykoodi `ketju` (asia näkyy seuraavan toimielimen Tulossa-listalla). Pöydälle pantu → `poydalle`.
+   - Kirjaa jokainen pykälä tiedostoon `tila/valinnat.json`: avaimena pykälän osoite, arvona `{"kunta", "pvm", "toimielin", "tila", "kriteeri", "syy", "lajiteltu"}`. `tila` on `odottaa`, `julkaistu`, `hylatty` tai `ohitettu`; tärkeällä asialla `kriteeri` on numero 1–8, ohitetulla `syy` on koodi: `rutiini`, `henkilo`, `sisainen`, `yksityinen`, `ketju`, `poydalle`, `ei_vaikutusta` tai `muu`. Tiedostoon ei kirjoiteta otsikoita, nimiä eikä vapaata tekstiä.
+   - Viranhaltijapäätökset lajitellaan vain perjantain viikkoajossa samoilla kriteereillä. Käsitellyt päätökset kirjataan `tila/kasitellyt.json`-tiedoston kohtaan `vhp` (`{"<kunta>": ["<id>", …]}`; yli 60 päivää vanhat id:t voi poistaa).
+   - Juttuja kirjoitetaan tilan `odottaa` asioista budjetin verran. Mukaan otetaan myös hylätyt jutut, joihin on merkitty, että ne kirjoitetaan uudelleen (palaute-repon avoimet issuet tunnisteella `hylatty`, ks. ”Hylätyt jutut”); issue suljetaan, kun juttu on julkaistu. Kun juttu julkaistaan tai hylätään, sen tila päivitetään tiedostoon `tila/valinnat.json`.
 4. **Lue lähteet kokonaan ennen kirjoittamista:** `python3 tools/hae_lahteet.py <juttu.json>` hakee jutun kaikki lähteet katkaisematta: pykälän verkkosivun, pykälän PDF:n ja liite-PDF:t. Lue aina varsinainen *Päätös*-kohta, koska kokous on voinut muuttaa ehdotusta. Sen paikka riippuu järjestelmästä: **Dynasty** ja **CloudNC** – pykälän lopussa (CloudNC:ssä aiemmat käsittelyt ovat ennen sitä); **KTweb** – pykälän *alussa*, ja rivin ”=== AIEMMAT KÄSITTELYT (Päätöshistoria) ===” jälkeen tulevat päätökset ovat muiden kokousten päätöksiä, eivät tämän. Jos luku tai tieto on vain liitteessä, liite lisätään jutun `lahteet`-listaan. `tools/hae_pykala.py` palauttaa myös koko tekstin; älä anna sille merkkirajaa.
    **Tärkeät päivämäärät** lisätään tyylioppaan kohdan 3b mukaan. Laskettu määräaika tehdään aina `tools/laske_maaraaika.py`-skriptillä.
    **Kirjoita** jutut tiedostoiksi `content/<kunta>/<pvm>-<lyhyt-nimi>.json`. Pvm on kokouksen päivä. Lisää kenttä `"julkaistu"` (julkaisupäivä, VVVV-KK-PP). Korjauksen yhteydessä lisätään `"muokattu"` samassa muodossa. Hakukoneet käyttävät näitä päivämääriä.
@@ -36,7 +55,7 @@ Ajon käytettävissä oleva kiintiö on rajallinen. Jos ajo katkeaa kesken, kaik
 6. **Korjaa ja tarkista uudelleen** kerran. Jos faktapoikkeamia (*ei lähteessä*, *ristiriidassa*, *päätelmä*) tai puolueettomuuteen, yksityishenkilöihin tai mielipiteisiin liittyviä poikkeamia on vielä, **juttua ei julkaista**. Se kirjataan hylätyksi (ks. ”Hylätyt jutut”). Pituus ja muut muotoseikat ovat tavoitteita: ne korjataan, jos voidaan, mutta ne eivät estä julkaisua.
    - Tarkistuksen tulokset ovat toimituksen sisäistä aineistoa. Niitä ei näytetä sivustolla eikä tallenneta `content/`- tai `docs/`-kansioon. Lukijalle näkyy vain korjausmerkintä, kun julkaistua juttua korjataan.
 7. **Rakenna ja testaa:** `python3 build.py`, ja varmista, ettei sivuilla ole JavaScript-virheitä.
-8. **Julkaise:** commit ja push main-haaraan jokaisen valmiin jutun jälkeen (ks. ”Ajon työmäärä ja välitallennus”). Commit-viestiin listataan uudet jutut ja Tulossa-muutokset.
+8. **Julkaise:** commit ja push main-haaraan jokaisen valmiin jutun jälkeen (ks. ”Ajon budjetti ja välitallennus”). Commit-viestiin listataan uudet jutut ja Tulossa-muutokset.
 9. **Raportti:** lyhyt yhteenveto siitä, mitä julkaistiin, mitä hylättiin ja miksi.
 
 ## Hylätyt jutut
@@ -45,14 +64,22 @@ Hylätyt jutut kirjataan yksityiseen palaute-repoon issueiksi, ei julkiseen repo
 `gh api -X POST repos/konemestari/suomeksi-sanottuna-palaute/issues -f title="Hylätty: <kunta>: <otsikko>" -f body="<lähde-URL, toimielin ja pykälä, syy, kirjoitetaanko uudelleen>" -f "labels[]=hylatty"`.
 Jos juttu voidaan kirjoittaa uudelleen myöhemmin, kirjoita runkoon ”Kirjoitetaan uudelleen: kyllä” ja jätä issue auki. Muuten sulje se heti. Jutun tekstiä tai tarkistuksen yksityiskohtia ei kopioida julkiseen repoon.
 
-## Viikoittainen jälkitarkastus
+## Viikkotehtävät (perjantain viikkoajo)
 
-Maanantain ajossa tehdään normaalin työn lisäksi jälkitarkastus:
+Päiväajon lisäksi:
 
-1. Valitse kaksi julkaistua juttua satunnaisesti. Ohita jutut, jotka on jälkitarkastettu viimeisen kahdeksan viikon aikana (palaute-repon issuet tunnisteella `jalkitarkastus`, myös suljetut).
-2. Käynnistä kummallekin uusi erillinen agentti, joka ei ole nähnyt jutun kirjoittamista eikä aiempia tarkistuksia. Agentti lukee lähteet ensisijaisesti PDF-tiedostoista (`tools/hae_lahteet.py` hakee ne) ja tarkistaa jutun samoilla säännöillä kuin vaiheessa 5, korjausmerkinnät mukaan lukien.
-3. Jos virheitä löytyy, juttu korjataan kohdan ”Palaute ja korjaukset” tapaan korjausmerkinnällä ja ajetaan faktantarkistuksen läpi.
-4. Kirjaa tulos suljetuksi issueksi tunnisteella `jalkitarkastus` (otsikko ”Jälkitarkastus: <tiedosto>”, runkoon tulos ja tehdyt korjaukset), ja kerro tulos päivän raportissa.
+1. **Viranhaltijapäätökset:** viikon uudet päätökset lajitellaan (vaihe 3).
+2. **Jälkitarkastus:**
+   1. Valitse kaksi julkaistua juttua satunnaisesti. Ohita jutut, jotka on jälkitarkastettu viimeisen kahdeksan viikon aikana (palaute-repon issuet tunnisteella `jalkitarkastus`, myös suljetut).
+   2. Käynnistä kummallekin uusi erillinen agentti, joka ei ole nähnyt jutun kirjoittamista eikä aiempia tarkistuksia. Agentti lukee lähteet ensisijaisesti PDF-tiedostoista (`tools/hae_lahteet.py` hakee ne) ja tarkistaa jutun samoilla säännöillä kuin vaiheessa 5, korjausmerkinnät mukaan lukien.
+   3. Jos virheitä löytyy, juttu korjataan kohdan ”Palaute ja korjaukset” tapaan korjausmerkinnällä ja ajetaan faktantarkistuksen läpi.
+   4. Kirjaa tulos suljetuksi issueksi tunnisteella `jalkitarkastus` (otsikko ”Jälkitarkastus: <tiedosto>”, runkoon tulos ja tehdyt korjaukset).
+3. **Kattavuustarkastus:**
+   1. Kunta vaihtuu viikoittain: `kunnat.json`-tiedoston mukana olevista kunnista valitaan se, jonka järjestysnumero on ISO-viikkonumero jaettuna kuntien määrällä -jakojäännös (ensimmäinen kunta = 0).
+   2. Käynnistä erillinen agentti, joka ei ole nähnyt lajittelua. Se saa TYYLIOPPAAN kohdan 2 ja kunnan edellisen seitsemän päivän pykälät, joiden tila on `ohitettu` (`tila/valinnat.json`), hakee niiden otsikot lähteestä ja lukee epäselvistä päätösehdotuksen ja päätöksen.
+   3. Jokainen ohitettu tärkeä asia on kattavuusvirhe: sen tila muutetaan `odottaa`, ja siitä tehdään issue palaute-repoon tunnisteella `kattavuus` (otsikko ”Kattavuus: <kunta>: <toimielin> <pvm> §<nro>”, runkoon osoite, kriteeri ja ohituksen syykoodi). Issue suljetaan, kun juttu on julkaistu.
+   4. Jos virhe johtui rutiinilistasta tai kriteerin tulkinnasta, raporttiin kirjataan ehdotus tarkennuksesta. Kriteerejä ja rutiinilistaa muutetaan vain julkaisijan päätöksellä.
+4. **Viikkoyhteenveto** raportin alkuun: julkaistut jutut, hylätyt, kattavuusvirheet, faktavirheet (jälkitarkastus ja palaute), odottavien tärkeiden asioiden määrä ja vanhimman ikä. Kattavuus- ja faktavirheiden tavoite on nolla.
 
 ## Palaute ja korjaukset
 
@@ -74,17 +101,17 @@ Raporttiin kirjataan aina palautteiden tiivistelmä: montako tuli, mitä niissä
 1. **Jokaisella termillä on vähintään yksi lähde** (`lahteet`: nimi ja osoite). Lähteeksi kelpaa laki Finlexissä, ministeriön tai muun viranomaisen sivu, Kuntaliiton julkaisu tai kunnan hallintosääntö. Lakiin viitattaessa nimeen merkitään pykälät. `build.py` keskeyttää rakentamisen, jos termiltä puuttuu lähde.
 2. **Jokainen selityksen väite pitää löytyä lähteestä.** Selitykset ovat yleispäteviä, eivät kuntakohtaisia (paitsi nimityserot, joille on lähde).
 3. **Uusi termi tai muutettu selitys julkaistaan vain riippumattoman tarkistuksen jälkeen.** Tarkistaja on erillinen agentti, joka ei ole nähnyt kirjoitusvaihetta. Se avaa lähteen ja vertaa jokaisen väitteen. Jos poikkeamia jää, muutosta ei julkaista.
-4. Kun termiin liittyvä laki muuttuu (esim. uusi alueidenkäyttölaki 1.1.2027), selitys ja lähde tarkistetaan uudelleen. Viikoittaisessa jälkitarkastuksessa katsotaan, onko jonkin sanastossa mainitun lain muutos tullut voimaan.
+4. Kun termiin liittyvä laki muuttuu (esim. uusi alueidenkäyttölaki 1.1.2027), selitys ja lähde tarkistetaan uudelleen. Perjantain jälkitarkastuksessa katsotaan, onko jonkin sanastossa mainitun lain muutos tullut voimaan.
 5. Päivittäinen automaatio ei lisää uusia termejä omin päin, vaan kirjaa raporttiin ehdotuksen, jos sama selittämätön termi toistuu jutuissa.
 
-## Ensimmäinen ajo
+## Ensimmäinen ajo uudella mallilla
 
-`tila/kasitellyt.json` on tyhjä. Ensimmäisellä kerralla käsitellään kunkin kunnan viimeisen 30 päivän pöytäkirjat, ja nykyisten juttujen aiheita ei kirjoiteta uudelleen. Lisäksi jo julkaistut jutut ajetaan faktantarkistuksen läpi, ja virheet korjataan korjausmerkinnällä.
+`tila/valinnat.json` on tyhjä, eikä `tila/kasitellyt.json`-tiedostossa ole vielä listaa `esityslistat`. Siksi vahti näyttää ensimmäisellä kerralla kaikki etusivujen esityslistat uusina: ne verrataan nykyisiin Tulossa päätettäväksi -listoihin, ja vain puuttuvat tärkeät asiat lisätään. Ensimmäisessä perjantaiajossa vahti näyttää viranhaltijapäätökset 21 päivän ajalta.
 
 ## Uusi kunta
 
 Kun `kunnat.json`-tiedostoon on lisätty kunta, jonka kokouksia ei vielä ole `tila/kasitellyt.json`-tiedostossa, sen viimeisen 60 päivän pöytäkirjat käsitellään kerran samoilla säännöillä ja faktantarkistuksella, ja sen esityslistoista täytetään Tulossa päätettäväksi -sivu. Näin jokainen kunta saa mukaan tullessaan saman verran historiaa. Vanhemmat kokoukset löytyvät toimielinkohtaisista listoista (Dynastyssä `…/cgi/DREQUEST.PHP?page=meetings&id=<toimielimen numero>`, numerot kokouslistan sivulta), koska etusivun kokouslista näyttää vain uusimmat. Jos kunnan julkaisupalvelu ei vastaa, asia kirjataan päivän raporttiin, eikä kunnasta julkaista mitään arvailun varassa.
 
-- **Yksi kunta kerrallaan**, ja vain sen verran kuin katossa on tilaa normaalin työn jälkeen. Seuraava kunta aloitetaan vasta, kun edellinen on valmis. Järjestys on `kunnat.json`-tiedoston järjestys.
+- **Mukaanotto tehdään chatissa julkaisijan kanssa, ei ajastetussa ajossa:** yksi kunta kerrallaan, ja julkaisija hyväksyy ennen seuraavaa kuntaa. Paras ajankohta on perjantai tai lauantai, kun viikkokiintiötä on eniten jäljellä. Aloitusjakson pykälät lajitellaan ja kirjataan `tila/valinnat.json`-tiedostoon samoin kuin päivittäisessä työssä.
 - Aloitusjakso kiinnitetään, ettei se liu'u päivittäin: kun kunnan käsittely aloitetaan, kirjaa `tila/kasitellyt.json`-tiedoston kenttään `aloitukset` kunnalle `{"alku": "<aloituspäivä − 60 pv>", "loppu": "<aloituspäivä>", "tehty": false}`. Seuraavissa ajoissa jatketaan samaa aikaväliä.
-- Kun aikavälin kaikki kokoukset on kirjattu käsitellyiksi, merkitse `tehty: true`. Siitä eteenpäin kunta on mukana normaalissa päivittäisessä työssä (järjestyksen ryhmä 3). Ennen sitä sen uudet pöytäkirjat käsitellään aloituksen yhteydessä.
+- Kun aikavälin kaikki kokoukset on kirjattu käsitellyiksi, merkitse `tehty: true`. Siitä eteenpäin kunta on mukana normaalissa päivittäisessä työssä. Ennen sitä sen uudet pöytäkirjat käsitellään aloituksen yhteydessä.
