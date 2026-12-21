@@ -61,6 +61,8 @@ Jos ajo katkeaa kesken, tallentamaton työ häviää. Siksi:
 
 ## Hylätyt jutut
 
+Palaute-repo on yksityinen, joten ajon pitää liittää se itselleen ennen käyttöä (add_repo: owner `konemestari`, repo `suomeksi-sanottuna-palaute`, access `push`); `gh api` toimii vasta sen jälkeen. Jos liittäminen tai issuen teko epäonnistuu, hylätyn jutun tila merkitään tiedostoon `tila/valinnat.json` arvoksi `hylatty` (syy `muu`), jotta sitä ei kirjoiteta joka ajossa uudelleen, ja asia kerrotaan raportin alussa.
+
 Hylätyt jutut kirjataan yksityiseen palaute-repoon issueiksi, ei julkiseen repoon:
 `gh api -X POST repos/konemestari/suomeksi-sanottuna-palaute/issues -f title="Hylätty: <kunta>: <otsikko>" -f body="<lähde-URL, toimielin ja pykälä, syy, kirjoitetaanko uudelleen>" -f "labels[]=hylatty"`.
 Jos juttu voidaan kirjoittaa uudelleen myöhemmin, kirjoita runkoon ”Kirjoitetaan uudelleen: kyllä” ja jätä issue auki. Muuten sulje se heti. Jutun tekstiä tai tarkistuksen yksityiskohtia ei kopioida julkiseen repoon.
