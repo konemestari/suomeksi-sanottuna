@@ -1351,5 +1351,192 @@
   "kriteeri": null,
   "syy": "rutiini",
   "lajiteltu": "2026-12-21"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=EEB22C7BX5D60X42D4XA948X7D8E61BB1053-5": {
+  "kunta": "loviisa",
+  "pvm": "2026-11-11",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=EEB22C7BX5D60X42D4XA948X7D8E61BB1053-6": {
+  "kunta": "loviisa",
+  "pvm": "2026-11-11",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=EEB22C7BX5D60X42D4XA948X7D8E61BB1053-4": {
+  "kunta": "loviisa",
+  "pvm": "2026-11-11",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=EEB22C7BX5D60X42D4XA948X7D8E61BB1053-7": {
+  "kunta": "loviisa",
+  "pvm": "2026-11-11",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=EEB22C7BX5D60X42D4XA948X7D8E61BB1053-9": {
+  "kunta": "loviisa",
+  "pvm": "2026-11-11",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=7C815124XBFE5X42EAXBB65X74AF76C73F61-4": {
+  "kunta": "loviisa",
+  "pvm": "2026-11-12",
+  "toimielin": "Kulttuuri- ja hyvinvointilautakunta",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=E50A645BXE2C5X48C3X8486X5CD0A1B273B7-5": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-15",
+  "toimielin": "Rakennus- ja ympäristölautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=DC9C4AE5X013AX429DX8199XEE5C14DAF39B-5": {
+  "kunta": "loviisa",
+  "pvm": "2026-11-25",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=DC9C4AE5X013AX429DX8199XEE5C14DAF39B-6": {
+  "kunta": "loviisa",
+  "pvm": "2026-11-25",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=84DDC9DDXFC98X42A5X8DDFX76FD2C64CCE9-4": {
+  "kunta": "loviisa",
+  "pvm": "2026-10-28",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=AB453C0AXA3D0X4BE3X93A2XC2CD694BB8E0-4": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-10",
+  "toimielin": "Tekninen lautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=AB453C0AXA3D0X4BE3X93A2XC2CD694BB8E0-5": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-10",
+  "toimielin": "Tekninen lautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=AB453C0AXA3D0X4BE3X93A2XC2CD694BB8E0-7": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-10",
+  "toimielin": "Tekninen lautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=E0FEE663X2036X4FCDXA08EX3DEF7B7B73AD-5": {
+  "kunta": "loviisa",
+  "pvm": "2026-11-26",
+  "toimielin": "Tekninen lautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=20261514-4": {
+  "kunta": "loviisa",
+  "pvm": "2026-10-29",
+  "toimielin": "Tekninen lautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=20261514-5": {
+  "kunta": "loviisa",
+  "pvm": "2026-10-29",
+  "toimielin": "Tekninen lautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=20261514-8": {
+  "kunta": "loviisa",
+  "pvm": "2026-10-29",
+  "toimielin": "Tekninen lautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-21",
+  "takautuva": true,
+  "aloitus": true
  }
 }

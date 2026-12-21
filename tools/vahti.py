@@ -38,7 +38,7 @@ RUTIINI = re.compile(
     r"pöytäkirjojen nähtävänä pito|muutoksenhakukielto|oikaisuvaatimusohje|^kunnallisvalitus(ohje)?$|"
     r"käsiteltävät asiat ja käsittelyjärjestys|saapuneet kirjelmät|saapuneista|toimielinten pöytäkirjat|"
     r"pöytäkirjojen valvonta|päätösten valvonta|^lautakuntien pöytäkirjat$|ajankohtais|kokousaikataulu|"
-    r"laskujen hyväksyjät|kuukausiraportti|talousseuranta|talouden seuranta|talouden raportointi", re.I)
+    r"laskujen hyväksyjät|ilmoitusasio|^tiedoksi$|esteellisyy|sihteerin valinta|julkipano|kokouspäiv|lautakuntien ja jaostojen päätökset|kuukausiraportti|talousseuranta|talouden seuranta|talouden raportointi", re.I)
 LIPUT = {"äänestys": r"äänest", "palautus": r"palautet|palautti", "pöydälle": r"pöydälle",
          "eriävä": r"eriävä"}
 

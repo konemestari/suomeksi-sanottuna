@@ -1,2046 +1,2212 @@
 {
-  "kokoukset": [
-    {
-      "kunta": "askola",
-      "id": "2026452",
-      "pvm": "2026-11-16",
-      "toimielin": "Vammaisneuvosto",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "askola",
-      "id": "2026448",
-      "pvm": "2026-11-19",
-      "toimielin": "Elinympäristölautakunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "askola",
-      "id": "2026425",
-      "pvm": "2026-11-19",
-      "toimielin": "Osaaminen ja elämänlaatu -lautakunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "askola",
-      "id": "2026453",
-      "pvm": "2026-11-25",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "askola",
-      "id": "2026450",
-      "pvm": "2026-12-03",
-      "toimielin": "Rakennus- ja ympäristöjaosto",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "askola",
-      "id": "2026454",
-      "pvm": "2026-12-09",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026584",
-      "pvm": "2026-11-16",
-      "toimielin": "Kunnanvaltuusto",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026574",
-      "pvm": "2026-11-23",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026616",
-      "pvm": "2026-11-24",
-      "toimielin": "Sivistyslautakunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026546",
-      "pvm": "2026-11-24",
-      "toimielin": "Hyvinvointilautakunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026630",
-      "pvm": "2026-12-02",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026585",
-      "pvm": "2026-12-07",
-      "toimielin": "Kunnanvaltuusto",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026612",
-      "pvm": "2026-12-08",
-      "toimielin": "Tekninen ja elinvoimalautakunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026498",
-      "pvm": "2026-12-09",
-      "toimielin": "Kuntakehityslautakunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261026",
-      "pvm": "2026-11-16",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261024",
-      "pvm": "2026-11-17",
-      "toimielin": "Sivistyslautakunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261025",
-      "pvm": "2026-11-18",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261027",
-      "pvm": "2026-11-23",
-      "toimielin": "Tulevaisuusvaliokunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "2026972",
-      "pvm": "2026-11-26",
-      "toimielin": "Tekninen lautakunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261029",
-      "pvm": "2026-11-30",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "2026987",
-      "pvm": "2026-12-01",
-      "toimielin": "Liikelaitosten johtokunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "2026985",
-      "pvm": "2026-12-01",
-      "toimielin": "Maankäyttölautakunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261032",
-      "pvm": "2026-12-02",
-      "toimielin": "Vammaisneuvosto",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261177",
-      "pvm": "2026-11-16",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261175",
-      "pvm": "2026-11-16",
-      "toimielin": "Valtuusto",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261166",
-      "pvm": "2026-11-17",
-      "toimielin": "Varhaiskasvatusvaliokunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261174",
-      "pvm": "2026-11-18",
-      "toimielin": "Koulutusvaliokunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261162",
-      "pvm": "2026-11-19",
-      "toimielin": "Rakennus- ja ympäristövaliokunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261178",
-      "pvm": "2026-11-23",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261173",
-      "pvm": "2026-11-24",
-      "toimielin": "Arjen ja vapaa-ajan valiokunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261184",
-      "pvm": "2026-12-01",
-      "toimielin": "Maankäyttö- ja elinkeinojaosto",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261161",
-      "pvm": "2026-12-02",
-      "toimielin": "Sipoon Vesi -liikelaitoksen johtokunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261183",
-      "pvm": "2026-12-02",
-      "toimielin": "Suomenkielinen koulutusjaosto",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261186",
-      "pvm": "2026-12-02",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261185",
-      "pvm": "2026-12-03",
-      "toimielin": "Svenska utbildningssektionen",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261187",
-      "pvm": "2026-12-07",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261181",
-      "pvm": "2026-12-10",
-      "toimielin": "Rakennus- ja ympäristövaliokunta",
-      "kasitelty": "2026-12-15"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026497",
-      "pvm": "2026-11-11",
-      "toimielin": "Kuntakehityslautakunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026632",
-      "pvm": "2026-11-11",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026611",
-      "pvm": "2026-11-10",
-      "toimielin": "Tekninen ja elinvoimalautakunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026573",
-      "pvm": "2026-11-09",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026633",
-      "pvm": "2026-10-29",
-      "toimielin": "Keskusvaalilautakunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026615",
-      "pvm": "2026-10-27",
-      "toimielin": "Sivistyslautakunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026610",
-      "pvm": "2026-10-27",
-      "toimielin": "Tekninen ja elinvoimalautakunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026572",
-      "pvm": "2026-10-26",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026496",
-      "pvm": "2026-10-21",
-      "toimielin": "Kuntakehityslautakunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026545",
-      "pvm": "2026-10-20",
-      "toimielin": "Hyvinvointilautakunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026627",
-      "pvm": "2026-10-19",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261023",
-      "pvm": "2026-11-11",
-      "toimielin": "Valtuusto",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261022",
-      "pvm": "2026-11-02",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261019",
-      "pvm": "2026-10-28",
-      "toimielin": "Valtuusto",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "2026984",
-      "pvm": "2026-10-27",
-      "toimielin": "Maankäyttölautakunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "2026986",
-      "pvm": "2026-10-27",
-      "toimielin": "Liikelaitosten johtokunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261014",
-      "pvm": "2026-10-27",
-      "toimielin": "Hyvinvointilautakunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "2026988",
-      "pvm": "2026-10-22",
-      "toimielin": "Tekninen lautakunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261015",
-      "pvm": "2026-10-22",
-      "toimielin": "Sivistyslautakunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261020",
-      "pvm": "2026-10-21",
-      "toimielin": "Vammaisneuvosto",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261018",
-      "pvm": "2026-10-19",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261159",
-      "pvm": "2026-11-10",
-      "toimielin": "Tekninen valiokunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261168",
-      "pvm": "2026-11-09",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261169",
-      "pvm": "2026-11-09",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261172",
-      "pvm": "2026-11-05",
-      "toimielin": "Nuorisovaltuusto",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261164",
-      "pvm": "2026-11-05",
-      "toimielin": "Maankäyttö- ja elinkeinojaosto",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261170",
-      "pvm": "2026-11-04",
-      "toimielin": "Vanhusneuvosto",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261158",
-      "pvm": "2026-11-04",
-      "toimielin": "Suomenkielinen koulutusjaosto",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261171",
-      "pvm": "2026-11-04",
-      "toimielin": "Saaristovaltuuskunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261163",
-      "pvm": "2026-11-03",
-      "toimielin": "Svenska utbildningssektionen",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261156",
-      "pvm": "2026-11-03",
-      "toimielin": "Rakennus- ja ympäristövaliokunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261165",
-      "pvm": "2026-10-28",
-      "toimielin": "Vammaisneuvosto",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261151",
-      "pvm": "2026-10-28",
-      "toimielin": "Koulutusvaliokunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261160",
-      "pvm": "2026-10-26",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261152",
-      "pvm": "2026-10-22",
-      "toimielin": "Varhaiskasvatusvaliokunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261143",
-      "pvm": "2026-10-22",
-      "toimielin": "Rakennus- ja ympäristövaliokunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261154",
-      "pvm": "2026-10-21",
-      "toimielin": "Arjen ja vapaa-ajan valiokunta",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261150",
-      "pvm": "2026-10-19",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-16"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "B1F334EBX809BX47BBX91A2X5FA43FF7C413",
-      "pvm": "2026-10-26",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "09C90369XC8B0X4444X881FX455609E3926E",
-      "pvm": "2026-11-10",
-      "toimielin": "Sivistysvaliokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "8EF9EA94XB38FX4A96X920EX4B6B9CA6EEBD",
-      "pvm": "2026-12-14",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "EC7475C0XCB5EX416AXA692XFDB36FBF1836",
-      "pvm": "2026-10-19",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "609DB0F2X86C5X4A86X9FECXC4B5F469DBFE",
-      "pvm": "2026-10-26",
-      "toimielin": "Kaupunginvaltuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "8B6DBFDBXE6BBX4153X97BAXAEF72F174164",
-      "pvm": "2026-10-27",
-      "toimielin": "Hyvinvoinnin ja osallisuuden jaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "07C98C94XC30DX4815X84EAX325C88B50457",
-      "pvm": "2026-10-27",
-      "toimielin": "Nuorisovaltuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "F8EE5E4EXD827X4FF5XBC26XC2310AE9609A",
-      "pvm": "2026-10-30",
-      "toimielin": "Vanhus- ja vammaisneuvosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "5951042AX66C6X432FXB6FAX80B684EDF853",
-      "pvm": "2026-11-04",
-      "toimielin": "Lupajaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "54AD680EXF021X4FCFXA0C9XC9B4C8DF2E5B",
-      "pvm": "2026-11-09",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "075C3F2EX4373X49BBX9B99X7E247D01A618",
-      "pvm": "2026-11-16",
-      "toimielin": "Kaupunginvaltuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "41DB216BXB037X4C55XA0E8X4298AF40FA9B",
-      "pvm": "2026-11-17",
-      "toimielin": "Elinvoimavaliokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "DDC43BCEX932AX4BA6X97AEX396CD66D809F",
-      "pvm": "2026-11-17",
-      "toimielin": "Yhteistoimintajaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "8DA5006FX77B1X46EEX89DAX40465CED74C6",
-      "pvm": "2026-11-23",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "F24744E9X5874X4555X9979X61139CFBB356",
-      "pvm": "2026-11-23",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "CB3CB1ADX2442X405CXB697X96E43CB48BB1",
-      "pvm": "2026-11-24",
-      "toimielin": "Hyvinvoinnin ja osallisuuden jaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "2B5F1092X8EECX4A8DX96D4X8AA809FB71EA",
-      "pvm": "2026-11-30",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "BDE75BCCX1B13X42A9X89F4X6DDB2E1A6723",
-      "pvm": "2026-12-02",
-      "toimielin": "Lupajaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "23708ED9XA1B8X4CB2X88C6X2031DE65EF46",
-      "pvm": "2026-12-08",
-      "toimielin": "Elinvoimavaliokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "EA4EB81FXFFC9X4579XAB32XCD178E4BB071",
-      "pvm": "2026-10-19",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "0DC9C5C7X6AE8X4C28XB4D5X87BB577890FA",
-      "pvm": "2026-10-19",
-      "toimielin": "Vesihuoltoliikelaitoksen johtokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "9F96E733XC387X4E93X806EX1C02CB77C6D7",
-      "pvm": "2026-10-20",
-      "toimielin": "Kasvatus- ja sivistyslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "55653730X3E43X49CFXB468XBE84EDEAAA0B",
-      "pvm": "2026-10-20",
-      "toimielin": "Tekninen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "7A6477F9X6035X4F4DXB47AX9B01B664A8EE",
-      "pvm": "2026-10-21",
-      "toimielin": "Kulttuuri- ja vapaa-aikalautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "440E926EX35BBX4AC2XA451X34ABBB10292C",
-      "pvm": "2026-10-21",
-      "toimielin": "Kuntakehityslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "AC993580X6865X4267X9087X2BB5F978CABC",
-      "pvm": "2026-10-22",
-      "toimielin": "Elinvoimajaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "75BF5CC1XFE8AX4BB8X91D1X0287457CF60F",
-      "pvm": "2026-10-26",
-      "toimielin": "Ikäihmisten neuvosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "12C32BE7X9506X4ADAX9C19XDC2EE8BD2478",
-      "pvm": "2026-10-26",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "00286D4DXEF48X4A1DX9436XE4EA5839412D",
-      "pvm": "2026-10-26",
-      "toimielin": "Lapsi- ja perheasiainneuvosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "4CCE9C47X4EBCX4DB0X9CE5X685769D3D79C",
-      "pvm": "2026-10-27",
-      "toimielin": "Hyvinvoinnin ja terveyden edistämisen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "08A94E2FX1EB9X44DEXAB42X2DFE22F7C1DC",
-      "pvm": "2026-11-02",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "3D023FCFX8759X4337XA993XD6ECBEDA6781",
-      "pvm": "2026-11-09",
-      "toimielin": "Valtuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "C4990B04XE2BDX4CF6X861BXEC15659D2B56",
-      "pvm": "2026-11-10",
-      "toimielin": "Keski-Uudenmaan ympäristölautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "A48150DBX43AEX4F04X87A7X2DB23D904BC9",
-      "pvm": "2026-11-11",
-      "toimielin": "Kuntakehityslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "576DCA79X896DX49DFXB9D7X155692D6EF7E",
-      "pvm": "2026-11-11",
-      "toimielin": "Vammaisneuvosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "DD89133DX311FX419CX9666XE9F09DE4DA4D",
-      "pvm": "2026-11-12",
-      "toimielin": "Keskusvaalilautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "4B06705DXC3F2X4183XBD78XEABAE1E58E13",
-      "pvm": "2026-11-12",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "94746BA0X7668X4735XB679XAB0C5FD4E930",
-      "pvm": "2026-11-16",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "6EC327BDXBE24X4941X8C25XD51A2699ACD6",
-      "pvm": "2026-11-17",
-      "toimielin": "Kasvatus- ja sivistyslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "FFDCE3C1X37F4X48D8XBF02XD4DCBCCE8BC3",
-      "pvm": "2026-11-17",
-      "toimielin": "Tekninen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "C0B7EB18X4838X40AFX896FX5250FD8CE643",
-      "pvm": "2026-11-18",
-      "toimielin": "Kulttuuri- ja vapaa-aikalautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "EB1CF4F3X0D61X47FFX95A7X91ACAD8F80DB",
-      "pvm": "2026-11-18",
-      "toimielin": "Vesihuoltoliikelaitoksen johtokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "60C6102EX1DF4X4A77XAD26X4D1FB73857E6",
-      "pvm": "2026-11-19",
-      "toimielin": "Elinvoimajaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "D09431EAX3652X4FF7X9B60X005F53CFC33A",
-      "pvm": "2026-11-23",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "BD66A073X1F74X4CBDX8BA6X4C98ADA5D836",
-      "pvm": "2026-11-26",
-      "toimielin": "Rakennusvalvontajaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "0C6C5DB6X85A8X42B0X91E7X39B372FCA63D",
-      "pvm": "2026-11-27",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "F0A7F02AX04CBX4E78XADF1X889B7A674B1A",
-      "pvm": "2026-11-30",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "E158B949XD490X48BAXBD34X67729FEF3B08",
-      "pvm": "2026-12-01",
-      "toimielin": "Hyvinvoinnin ja terveyden edistämisen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "E2614E18X7FADX47A5X93B0X1AA3E88BE885",
-      "pvm": "2026-12-07",
-      "toimielin": "Valtuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "AF518242X8796X4572X8A1AX9E4DCE0D86AA",
-      "pvm": "2026-12-07",
-      "toimielin": "Vammaisneuvosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "5CEAE4E1X04EEX4C58X8898XDEC823DB9BAE",
-      "pvm": "2026-12-08",
-      "toimielin": "Kasvatus- ja sivistyslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "087BE715XFE0EX4529X9623X53B33780DB15",
-      "pvm": "2026-12-08",
-      "toimielin": "Tekninen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "D19DC6C9XE29DX42B8XA2F1XC80FDA95C0EE",
-      "pvm": "2026-12-09",
-      "toimielin": "Kulttuuri- ja vapaa-aikalautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "27F5B763X79DCX4CEBXAB8BXC51D8577A456",
-      "pvm": "2026-12-09",
-      "toimielin": "Kuntakehityslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "5A141722X18BFX4775XBD12X7EA95A836125",
-      "pvm": "2026-12-10",
-      "toimielin": "Elinvoimajaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "606455E3X84FCX43C6X8DBAX2B0335ECABC2",
-      "pvm": "2026-12-10",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "8E9E208AXB157X4041X97E9XFB8971669AFB",
-      "pvm": "2026-12-15",
-      "toimielin": "Keski-Uudenmaan ympäristölautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "AAA2A40FX45D9X4EDEXAA29XA98FB727F7CC",
-      "pvm": "2026-12-15",
-      "toimielin": "Vesihuoltoliikelaitoksen johtokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261802",
-      "pvm": "2026-10-19",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261759",
-      "pvm": "2026-10-20",
-      "toimielin": "Kasvun ja oppimisen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261789",
-      "pvm": "2026-10-20",
-      "toimielin": "Lupa- ja valvontalautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261748",
-      "pvm": "2026-10-21",
-      "toimielin": "Työllisyysalueen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261804",
-      "pvm": "2026-10-26",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261854",
-      "pvm": "2026-10-27",
-      "toimielin": "Liikelaitos Porvoon ateria- ja puhtauspalveluiden johtokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261822",
-      "pvm": "2026-10-27",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261833",
-      "pvm": "2026-11-02",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261794",
-      "pvm": "2026-11-03",
-      "toimielin": "Kaupunkikehityslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261767",
-      "pvm": "2026-11-05",
-      "toimielin": "Ympäristöterveysjaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261826",
-      "pvm": "2026-11-09",
-      "toimielin": "Kaupunginhallituksen konsernijaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261704",
-      "pvm": "2026-11-10",
-      "toimielin": "Elinvoimalautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261907",
-      "pvm": "2026-11-11",
-      "toimielin": "Kaupunginvaltuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261847",
-      "pvm": "2026-11-12",
-      "toimielin": "Suomenkielinen koulutusjaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261836",
-      "pvm": "2026-11-16",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261900",
-      "pvm": "2026-11-17",
-      "toimielin": "Liikelaitos Porvoon veden johtokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261790",
-      "pvm": "2026-11-17",
-      "toimielin": "Lupa- ja valvontalautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261828",
-      "pvm": "2026-11-17",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261761",
-      "pvm": "2026-11-19",
-      "toimielin": "Kasvun ja oppimisen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261838",
-      "pvm": "2026-11-23",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261819",
-      "pvm": "2026-11-24",
-      "toimielin": "Kaupunkikehityslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261840",
-      "pvm": "2026-11-30",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261848",
-      "pvm": "2026-12-08",
-      "toimielin": "Suomenkielinen koulutusjaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "porvoo",
-      "id": "20261830",
-      "pvm": "2026-12-08",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026691",
-      "pvm": "2026-10-20",
-      "toimielin": "Tekninen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026688",
-      "pvm": "2026-10-26",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026697",
-      "pvm": "2026-10-27",
-      "toimielin": "Keskusvaalilautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026706",
-      "pvm": "2026-11-06",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026686",
-      "pvm": "2026-11-09",
-      "toimielin": "Kunnanvaltuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026699",
-      "pvm": "2026-11-12",
-      "toimielin": "Sivistys- ja hyvinvointilautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026695",
-      "pvm": "2026-11-18",
-      "toimielin": "Tekninen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026700",
-      "pvm": "2026-11-23",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026707",
-      "pvm": "2026-12-04",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026687",
-      "pvm": "2026-12-07",
-      "toimielin": "Kunnanvaltuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026705",
-      "pvm": "2026-12-09",
-      "toimielin": "Tekninen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026689",
-      "pvm": "2026-12-09",
-      "toimielin": "Ympäristölautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026704",
-      "pvm": "2026-12-10",
-      "toimielin": "Sivistys- ja hyvinvointilautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026701",
-      "pvm": "2026-12-14",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9779",
-      "pvm": "2026-12-15",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9775",
-      "pvm": "2026-12-14",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9769",
-      "pvm": "2026-12-09",
-      "toimielin": "Vammaisneuvosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9765",
-      "pvm": "2026-12-08",
-      "toimielin": "Vanhusneuvosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9744",
-      "pvm": "2026-12-07",
-      "toimielin": "Kaupunginvaltuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9735",
-      "pvm": "2026-12-03",
-      "toimielin": "Alueellinen ympäristöterveysjaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9725",
-      "pvm": "2026-11-30",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9684",
-      "pvm": "2026-11-26",
-      "toimielin": "Elinvoimalautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9680",
-      "pvm": "2026-11-25",
-      "toimielin": "Sivistyksen ja hyvinvoinnin lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9688",
-      "pvm": "2026-11-24",
-      "toimielin": "Tekninen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9699",
-      "pvm": "2026-11-18",
-      "toimielin": "Keskusvaalilautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9703",
-      "pvm": "2026-11-17",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9707",
-      "pvm": "2026-11-16",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9676",
-      "pvm": "2026-11-11",
-      "toimielin": "Hyvinvointijaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9667",
-      "pvm": "2026-11-09",
-      "toimielin": "Kaupunginvaltuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9622",
-      "pvm": "2026-11-05",
-      "toimielin": "Alueellinen työllisyysjaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9656",
-      "pvm": "2026-11-02",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9635",
-      "pvm": "2026-10-29",
-      "toimielin": "Elinvoimalautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9609",
-      "pvm": "2026-10-28",
-      "toimielin": "Sivistyksen ja hyvinvoinnin lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9613",
-      "pvm": "2026-10-27",
-      "toimielin": "Tekninen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9626",
-      "pvm": "2026-10-26",
-      "toimielin": "Vesihuoltoliikelaitoksen johtokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9640",
-      "pvm": "2026-10-20",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9631",
-      "pvm": "2026-10-19",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14332",
-      "pvm": "2026-12-17",
-      "toimielin": "Ympäristölautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14336",
-      "pvm": "2026-12-16",
-      "toimielin": "Kulttuuri- ja hyvinvointilautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14323",
-      "pvm": "2026-12-16",
-      "toimielin": "Hyvinkään Veden johtokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14313",
-      "pvm": "2026-12-15",
-      "toimielin": "Opetuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14319",
-      "pvm": "2026-12-15",
-      "toimielin": "Tekninen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14294",
-      "pvm": "2026-12-14",
-      "toimielin": "Kaupunginvaltuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14271",
-      "pvm": "2026-12-10",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14327",
-      "pvm": "2026-12-07",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14290",
-      "pvm": "2026-11-30",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14225",
-      "pvm": "2026-11-26",
-      "toimielin": "Ympäristölautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14259",
-      "pvm": "2026-11-26",
-      "toimielin": "Kulttuuri- ja hyvinvointilautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14249",
-      "pvm": "2026-11-24",
-      "toimielin": "Tekninen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14255",
-      "pvm": "2026-11-24",
-      "toimielin": "Opetuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14245",
-      "pvm": "2026-11-24",
-      "toimielin": "Hyvinkään Veden johtokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14266",
-      "pvm": "2026-11-16",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14122",
-      "pvm": "2026-11-09",
-      "toimielin": "Kaupunginvaltuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14212",
-      "pvm": "2026-11-05",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14238",
-      "pvm": "2026-11-02",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14164",
-      "pvm": "2026-10-28",
-      "toimielin": "Kulttuuri- ja hyvinvointilautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14126",
-      "pvm": "2026-10-27",
-      "toimielin": "Tekninen lautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14151",
-      "pvm": "2026-10-27",
-      "toimielin": "Opetuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14157",
-      "pvm": "2026-10-27",
-      "toimielin": "Hyvinkään Veden johtokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14186",
-      "pvm": "2026-10-26",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14143",
-      "pvm": "2026-10-20",
-      "toimielin": "Ympäristölautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14175",
-      "pvm": "2026-10-19",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Kaupunkikehityslautakunta/Kokous_20102026",
-      "pvm": "2026-10-20",
-      "toimielin": "Kaupunkikehityslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Opetus_ja_kasvatuslautakunta/Kokous_22102026",
-      "pvm": "2026-10-22",
-      "toimielin": "Opetus- ja kasvatuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Kaupunginhallitus/Kokous_26102026",
-      "pvm": "2026-10-26",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Nuorisovaltuusto/Kokous_28102026",
-      "pvm": "2026-10-28",
-      "toimielin": "Nuorisovaltuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Talous_ja_konsernijaosto/Kokous_28102026",
-      "pvm": "2026-10-28",
-      "toimielin": "Talous ja konsernijaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Tarkastuslautakunta/Kokous_28102026",
-      "pvm": "2026-10-28",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Kaupunginhallitus/Kokous_2112026",
-      "pvm": "2026-11-02",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "KeskiUudenmaan_tyoumlllisyysalueen_johtokunta/Kokous_3112026",
-      "pvm": "2026-11-03",
-      "toimielin": "Keski-Uudenmaan työllisyysalueen johtokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Kaupunginhallitus/Kokous_5112026",
-      "pvm": "2026-11-05",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Kaupunginhallitus/Kokous_9112026",
-      "pvm": "2026-11-09",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Tarkastuslautakunta/Kokous_11112026",
-      "pvm": "2026-11-11",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Kaupunginvaltuusto/Kokous_16112026",
-      "pvm": "2026-11-16",
-      "toimielin": "Kaupunginvaltuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Kaupunkikehityslautakunta/Kokous_17112026",
-      "pvm": "2026-11-17",
-      "toimielin": "Kaupunkikehityslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Hyvinvointilautakunta/Kokous_18112026",
-      "pvm": "2026-11-18",
-      "toimielin": "Hyvinvointilautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Opetus_ja_kasvatuslautakunta/Kokous_19112026",
-      "pvm": "2026-11-19",
-      "toimielin": "Opetus- ja kasvatuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Kaupunginhallitus/Kokous_23112026",
-      "pvm": "2026-11-23",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Lupajaosto/Kokous_24112026",
-      "pvm": "2026-11-24",
-      "toimielin": "Lupajaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Nuorisovaltuusto/Kokous_25112026",
-      "pvm": "2026-11-25",
-      "toimielin": "Nuorisovaltuusto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Talous_ja_konsernijaosto/Kokous_25112026",
-      "pvm": "2026-11-25",
-      "toimielin": "Talous ja konsernijaosto",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Kaupunginhallitus/Kokous_30112026",
-      "pvm": "2026-11-30",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Keskisen_Uudenmaan_Musiikkiopiston_johtokunta/Kokous_1122026",
-      "pvm": "2026-12-01",
-      "toimielin": "Keskisen Uudenmaan Musiikkiopiston johtokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "KeskiUudenmaan_tyoumlllisyysalueen_johtokunta/Kokous_8122026",
-      "pvm": "2026-12-08",
-      "toimielin": "Keski-Uudenmaan työllisyysalueen johtokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Jaumlrvenpaumlaumln_Veden_johtokunta/Kokous_9122026",
-      "pvm": "2026-12-09",
-      "toimielin": "Järvenpään Veden johtokunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Tarkastuslautakunta/Kokous_9122026",
-      "pvm": "2026-12-09",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Kaupunginhallitus/Kokous_14122026",
-      "pvm": "2026-12-14",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Kaupunkikehityslautakunta/Kokous_15122026",
-      "pvm": "2026-12-15",
-      "toimielin": "Kaupunkikehityslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Opetus_ja_kasvatuslautakunta/Kokous_17122026",
-      "pvm": "2026-12-17",
-      "toimielin": "Opetus- ja kasvatuslautakunta",
-      "kasitelty": "2026-12-18"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026575",
-      "pvm": "2026-12-14",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261033",
-      "pvm": "2026-12-09",
-      "toimielin": "Valtuusto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261034",
-      "pvm": "2026-12-10",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261035",
-      "pvm": "2026-12-07",
-      "toimielin": "Vanhusneuvosto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261188",
-      "pvm": "2026-12-10",
-      "toimielin": "Arjen ja vapaa-ajan valiokunta ⁄ Utskottet för vardag och fritid",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261182",
-      "pvm": "2026-12-08",
-      "toimielin": "Tekninen valiokunta ⁄ Tekniska utskottet",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Nuorisovaltuusto/Kokous_18122026",
-      "pvm": "2026-12-18",
-      "toimielin": "Nuorisovaltuusto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Hyvinvointilautakunta/Kokous_16122026",
-      "pvm": "2026-12-16",
-      "toimielin": "Hyvinvointilautakunta",
-      "kasitelty": "2026-12-21"
-    }
+ "kokoukset": [
+  {
+   "kunta": "askola",
+   "id": "2026452",
+   "pvm": "2026-11-16",
+   "toimielin": "Vammaisneuvosto",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "askola",
+   "id": "2026448",
+   "pvm": "2026-11-19",
+   "toimielin": "Elinympäristölautakunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "askola",
+   "id": "2026425",
+   "pvm": "2026-11-19",
+   "toimielin": "Osaaminen ja elämänlaatu -lautakunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "askola",
+   "id": "2026453",
+   "pvm": "2026-11-25",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "askola",
+   "id": "2026450",
+   "pvm": "2026-12-03",
+   "toimielin": "Rakennus- ja ympäristöjaosto",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "askola",
+   "id": "2026454",
+   "pvm": "2026-12-09",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026584",
+   "pvm": "2026-11-16",
+   "toimielin": "Kunnanvaltuusto",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026574",
+   "pvm": "2026-11-23",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026616",
+   "pvm": "2026-11-24",
+   "toimielin": "Sivistyslautakunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026546",
+   "pvm": "2026-11-24",
+   "toimielin": "Hyvinvointilautakunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026630",
+   "pvm": "2026-12-02",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026585",
+   "pvm": "2026-12-07",
+   "toimielin": "Kunnanvaltuusto",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026612",
+   "pvm": "2026-12-08",
+   "toimielin": "Tekninen ja elinvoimalautakunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026498",
+   "pvm": "2026-12-09",
+   "toimielin": "Kuntakehityslautakunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261026",
+   "pvm": "2026-11-16",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261024",
+   "pvm": "2026-11-17",
+   "toimielin": "Sivistyslautakunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261025",
+   "pvm": "2026-11-18",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261027",
+   "pvm": "2026-11-23",
+   "toimielin": "Tulevaisuusvaliokunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "2026972",
+   "pvm": "2026-11-26",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261029",
+   "pvm": "2026-11-30",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "2026987",
+   "pvm": "2026-12-01",
+   "toimielin": "Liikelaitosten johtokunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "2026985",
+   "pvm": "2026-12-01",
+   "toimielin": "Maankäyttölautakunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261032",
+   "pvm": "2026-12-02",
+   "toimielin": "Vammaisneuvosto",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261177",
+   "pvm": "2026-11-16",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261175",
+   "pvm": "2026-11-16",
+   "toimielin": "Valtuusto",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261166",
+   "pvm": "2026-11-17",
+   "toimielin": "Varhaiskasvatusvaliokunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261174",
+   "pvm": "2026-11-18",
+   "toimielin": "Koulutusvaliokunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261162",
+   "pvm": "2026-11-19",
+   "toimielin": "Rakennus- ja ympäristövaliokunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261178",
+   "pvm": "2026-11-23",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261173",
+   "pvm": "2026-11-24",
+   "toimielin": "Arjen ja vapaa-ajan valiokunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261184",
+   "pvm": "2026-12-01",
+   "toimielin": "Maankäyttö- ja elinkeinojaosto",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261161",
+   "pvm": "2026-12-02",
+   "toimielin": "Sipoon Vesi -liikelaitoksen johtokunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261183",
+   "pvm": "2026-12-02",
+   "toimielin": "Suomenkielinen koulutusjaosto",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261186",
+   "pvm": "2026-12-02",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261185",
+   "pvm": "2026-12-03",
+   "toimielin": "Svenska utbildningssektionen",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261187",
+   "pvm": "2026-12-07",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261181",
+   "pvm": "2026-12-10",
+   "toimielin": "Rakennus- ja ympäristövaliokunta",
+   "kasitelty": "2026-12-15"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026497",
+   "pvm": "2026-11-11",
+   "toimielin": "Kuntakehityslautakunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026632",
+   "pvm": "2026-11-11",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026611",
+   "pvm": "2026-11-10",
+   "toimielin": "Tekninen ja elinvoimalautakunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026573",
+   "pvm": "2026-11-09",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026633",
+   "pvm": "2026-10-29",
+   "toimielin": "Keskusvaalilautakunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026615",
+   "pvm": "2026-10-27",
+   "toimielin": "Sivistyslautakunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026610",
+   "pvm": "2026-10-27",
+   "toimielin": "Tekninen ja elinvoimalautakunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026572",
+   "pvm": "2026-10-26",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026496",
+   "pvm": "2026-10-21",
+   "toimielin": "Kuntakehityslautakunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026545",
+   "pvm": "2026-10-20",
+   "toimielin": "Hyvinvointilautakunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026627",
+   "pvm": "2026-10-19",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261023",
+   "pvm": "2026-11-11",
+   "toimielin": "Valtuusto",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261022",
+   "pvm": "2026-11-02",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261019",
+   "pvm": "2026-10-28",
+   "toimielin": "Valtuusto",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "2026984",
+   "pvm": "2026-10-27",
+   "toimielin": "Maankäyttölautakunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "2026986",
+   "pvm": "2026-10-27",
+   "toimielin": "Liikelaitosten johtokunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261014",
+   "pvm": "2026-10-27",
+   "toimielin": "Hyvinvointilautakunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "2026988",
+   "pvm": "2026-10-22",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261015",
+   "pvm": "2026-10-22",
+   "toimielin": "Sivistyslautakunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261020",
+   "pvm": "2026-10-21",
+   "toimielin": "Vammaisneuvosto",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261018",
+   "pvm": "2026-10-19",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261159",
+   "pvm": "2026-11-10",
+   "toimielin": "Tekninen valiokunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261168",
+   "pvm": "2026-11-09",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261169",
+   "pvm": "2026-11-09",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261172",
+   "pvm": "2026-11-05",
+   "toimielin": "Nuorisovaltuusto",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261164",
+   "pvm": "2026-11-05",
+   "toimielin": "Maankäyttö- ja elinkeinojaosto",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261170",
+   "pvm": "2026-11-04",
+   "toimielin": "Vanhusneuvosto",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261158",
+   "pvm": "2026-11-04",
+   "toimielin": "Suomenkielinen koulutusjaosto",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261171",
+   "pvm": "2026-11-04",
+   "toimielin": "Saaristovaltuuskunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261163",
+   "pvm": "2026-11-03",
+   "toimielin": "Svenska utbildningssektionen",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261156",
+   "pvm": "2026-11-03",
+   "toimielin": "Rakennus- ja ympäristövaliokunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261165",
+   "pvm": "2026-10-28",
+   "toimielin": "Vammaisneuvosto",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261151",
+   "pvm": "2026-10-28",
+   "toimielin": "Koulutusvaliokunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261160",
+   "pvm": "2026-10-26",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261152",
+   "pvm": "2026-10-22",
+   "toimielin": "Varhaiskasvatusvaliokunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261143",
+   "pvm": "2026-10-22",
+   "toimielin": "Rakennus- ja ympäristövaliokunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261154",
+   "pvm": "2026-10-21",
+   "toimielin": "Arjen ja vapaa-ajan valiokunta",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261150",
+   "pvm": "2026-10-19",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-16"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "B1F334EBX809BX47BBX91A2X5FA43FF7C413",
+   "pvm": "2026-10-26",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "09C90369XC8B0X4444X881FX455609E3926E",
+   "pvm": "2026-11-10",
+   "toimielin": "Sivistysvaliokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "8EF9EA94XB38FX4A96X920EX4B6B9CA6EEBD",
+   "pvm": "2026-12-14",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "EC7475C0XCB5EX416AXA692XFDB36FBF1836",
+   "pvm": "2026-10-19",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "609DB0F2X86C5X4A86X9FECXC4B5F469DBFE",
+   "pvm": "2026-10-26",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "8B6DBFDBXE6BBX4153X97BAXAEF72F174164",
+   "pvm": "2026-10-27",
+   "toimielin": "Hyvinvoinnin ja osallisuuden jaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "07C98C94XC30DX4815X84EAX325C88B50457",
+   "pvm": "2026-10-27",
+   "toimielin": "Nuorisovaltuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "F8EE5E4EXD827X4FF5XBC26XC2310AE9609A",
+   "pvm": "2026-10-30",
+   "toimielin": "Vanhus- ja vammaisneuvosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "5951042AX66C6X432FXB6FAX80B684EDF853",
+   "pvm": "2026-11-04",
+   "toimielin": "Lupajaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "54AD680EXF021X4FCFXA0C9XC9B4C8DF2E5B",
+   "pvm": "2026-11-09",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "075C3F2EX4373X49BBX9B99X7E247D01A618",
+   "pvm": "2026-11-16",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "41DB216BXB037X4C55XA0E8X4298AF40FA9B",
+   "pvm": "2026-11-17",
+   "toimielin": "Elinvoimavaliokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "DDC43BCEX932AX4BA6X97AEX396CD66D809F",
+   "pvm": "2026-11-17",
+   "toimielin": "Yhteistoimintajaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "8DA5006FX77B1X46EEX89DAX40465CED74C6",
+   "pvm": "2026-11-23",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "F24744E9X5874X4555X9979X61139CFBB356",
+   "pvm": "2026-11-23",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "CB3CB1ADX2442X405CXB697X96E43CB48BB1",
+   "pvm": "2026-11-24",
+   "toimielin": "Hyvinvoinnin ja osallisuuden jaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "2B5F1092X8EECX4A8DX96D4X8AA809FB71EA",
+   "pvm": "2026-11-30",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "BDE75BCCX1B13X42A9X89F4X6DDB2E1A6723",
+   "pvm": "2026-12-02",
+   "toimielin": "Lupajaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "23708ED9XA1B8X4CB2X88C6X2031DE65EF46",
+   "pvm": "2026-12-08",
+   "toimielin": "Elinvoimavaliokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "EA4EB81FXFFC9X4579XAB32XCD178E4BB071",
+   "pvm": "2026-10-19",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "0DC9C5C7X6AE8X4C28XB4D5X87BB577890FA",
+   "pvm": "2026-10-19",
+   "toimielin": "Vesihuoltoliikelaitoksen johtokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "9F96E733XC387X4E93X806EX1C02CB77C6D7",
+   "pvm": "2026-10-20",
+   "toimielin": "Kasvatus- ja sivistyslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "55653730X3E43X49CFXB468XBE84EDEAAA0B",
+   "pvm": "2026-10-20",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "7A6477F9X6035X4F4DXB47AX9B01B664A8EE",
+   "pvm": "2026-10-21",
+   "toimielin": "Kulttuuri- ja vapaa-aikalautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "440E926EX35BBX4AC2XA451X34ABBB10292C",
+   "pvm": "2026-10-21",
+   "toimielin": "Kuntakehityslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "AC993580X6865X4267X9087X2BB5F978CABC",
+   "pvm": "2026-10-22",
+   "toimielin": "Elinvoimajaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "75BF5CC1XFE8AX4BB8X91D1X0287457CF60F",
+   "pvm": "2026-10-26",
+   "toimielin": "Ikäihmisten neuvosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "12C32BE7X9506X4ADAX9C19XDC2EE8BD2478",
+   "pvm": "2026-10-26",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "00286D4DXEF48X4A1DX9436XE4EA5839412D",
+   "pvm": "2026-10-26",
+   "toimielin": "Lapsi- ja perheasiainneuvosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "4CCE9C47X4EBCX4DB0X9CE5X685769D3D79C",
+   "pvm": "2026-10-27",
+   "toimielin": "Hyvinvoinnin ja terveyden edistämisen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "08A94E2FX1EB9X44DEXAB42X2DFE22F7C1DC",
+   "pvm": "2026-11-02",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "3D023FCFX8759X4337XA993XD6ECBEDA6781",
+   "pvm": "2026-11-09",
+   "toimielin": "Valtuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "C4990B04XE2BDX4CF6X861BXEC15659D2B56",
+   "pvm": "2026-11-10",
+   "toimielin": "Keski-Uudenmaan ympäristölautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "A48150DBX43AEX4F04X87A7X2DB23D904BC9",
+   "pvm": "2026-11-11",
+   "toimielin": "Kuntakehityslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "576DCA79X896DX49DFXB9D7X155692D6EF7E",
+   "pvm": "2026-11-11",
+   "toimielin": "Vammaisneuvosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "DD89133DX311FX419CX9666XE9F09DE4DA4D",
+   "pvm": "2026-11-12",
+   "toimielin": "Keskusvaalilautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "4B06705DXC3F2X4183XBD78XEABAE1E58E13",
+   "pvm": "2026-11-12",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "94746BA0X7668X4735XB679XAB0C5FD4E930",
+   "pvm": "2026-11-16",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "6EC327BDXBE24X4941X8C25XD51A2699ACD6",
+   "pvm": "2026-11-17",
+   "toimielin": "Kasvatus- ja sivistyslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "FFDCE3C1X37F4X48D8XBF02XD4DCBCCE8BC3",
+   "pvm": "2026-11-17",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "C0B7EB18X4838X40AFX896FX5250FD8CE643",
+   "pvm": "2026-11-18",
+   "toimielin": "Kulttuuri- ja vapaa-aikalautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "EB1CF4F3X0D61X47FFX95A7X91ACAD8F80DB",
+   "pvm": "2026-11-18",
+   "toimielin": "Vesihuoltoliikelaitoksen johtokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "60C6102EX1DF4X4A77XAD26X4D1FB73857E6",
+   "pvm": "2026-11-19",
+   "toimielin": "Elinvoimajaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "D09431EAX3652X4FF7X9B60X005F53CFC33A",
+   "pvm": "2026-11-23",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "BD66A073X1F74X4CBDX8BA6X4C98ADA5D836",
+   "pvm": "2026-11-26",
+   "toimielin": "Rakennusvalvontajaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "0C6C5DB6X85A8X42B0X91E7X39B372FCA63D",
+   "pvm": "2026-11-27",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "F0A7F02AX04CBX4E78XADF1X889B7A674B1A",
+   "pvm": "2026-11-30",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "E158B949XD490X48BAXBD34X67729FEF3B08",
+   "pvm": "2026-12-01",
+   "toimielin": "Hyvinvoinnin ja terveyden edistämisen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "E2614E18X7FADX47A5X93B0X1AA3E88BE885",
+   "pvm": "2026-12-07",
+   "toimielin": "Valtuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "AF518242X8796X4572X8A1AX9E4DCE0D86AA",
+   "pvm": "2026-12-07",
+   "toimielin": "Vammaisneuvosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "5CEAE4E1X04EEX4C58X8898XDEC823DB9BAE",
+   "pvm": "2026-12-08",
+   "toimielin": "Kasvatus- ja sivistyslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "087BE715XFE0EX4529X9623X53B33780DB15",
+   "pvm": "2026-12-08",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "D19DC6C9XE29DX42B8XA2F1XC80FDA95C0EE",
+   "pvm": "2026-12-09",
+   "toimielin": "Kulttuuri- ja vapaa-aikalautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "27F5B763X79DCX4CEBXAB8BXC51D8577A456",
+   "pvm": "2026-12-09",
+   "toimielin": "Kuntakehityslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "5A141722X18BFX4775XBD12X7EA95A836125",
+   "pvm": "2026-12-10",
+   "toimielin": "Elinvoimajaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "606455E3X84FCX43C6X8DBAX2B0335ECABC2",
+   "pvm": "2026-12-10",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "8E9E208AXB157X4041X97E9XFB8971669AFB",
+   "pvm": "2026-12-15",
+   "toimielin": "Keski-Uudenmaan ympäristölautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "AAA2A40FX45D9X4EDEXAA29XA98FB727F7CC",
+   "pvm": "2026-12-15",
+   "toimielin": "Vesihuoltoliikelaitoksen johtokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261802",
+   "pvm": "2026-10-19",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261759",
+   "pvm": "2026-10-20",
+   "toimielin": "Kasvun ja oppimisen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261789",
+   "pvm": "2026-10-20",
+   "toimielin": "Lupa- ja valvontalautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261748",
+   "pvm": "2026-10-21",
+   "toimielin": "Työllisyysalueen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261804",
+   "pvm": "2026-10-26",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261854",
+   "pvm": "2026-10-27",
+   "toimielin": "Liikelaitos Porvoon ateria- ja puhtauspalveluiden johtokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261822",
+   "pvm": "2026-10-27",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261833",
+   "pvm": "2026-11-02",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261794",
+   "pvm": "2026-11-03",
+   "toimielin": "Kaupunkikehityslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261767",
+   "pvm": "2026-11-05",
+   "toimielin": "Ympäristöterveysjaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261826",
+   "pvm": "2026-11-09",
+   "toimielin": "Kaupunginhallituksen konsernijaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261704",
+   "pvm": "2026-11-10",
+   "toimielin": "Elinvoimalautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261907",
+   "pvm": "2026-11-11",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261847",
+   "pvm": "2026-11-12",
+   "toimielin": "Suomenkielinen koulutusjaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261836",
+   "pvm": "2026-11-16",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261900",
+   "pvm": "2026-11-17",
+   "toimielin": "Liikelaitos Porvoon veden johtokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261790",
+   "pvm": "2026-11-17",
+   "toimielin": "Lupa- ja valvontalautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261828",
+   "pvm": "2026-11-17",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261761",
+   "pvm": "2026-11-19",
+   "toimielin": "Kasvun ja oppimisen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261838",
+   "pvm": "2026-11-23",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261819",
+   "pvm": "2026-11-24",
+   "toimielin": "Kaupunkikehityslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261840",
+   "pvm": "2026-11-30",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261848",
+   "pvm": "2026-12-08",
+   "toimielin": "Suomenkielinen koulutusjaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261830",
+   "pvm": "2026-12-08",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026691",
+   "pvm": "2026-10-20",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026688",
+   "pvm": "2026-10-26",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026697",
+   "pvm": "2026-10-27",
+   "toimielin": "Keskusvaalilautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026706",
+   "pvm": "2026-11-06",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026686",
+   "pvm": "2026-11-09",
+   "toimielin": "Kunnanvaltuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026699",
+   "pvm": "2026-11-12",
+   "toimielin": "Sivistys- ja hyvinvointilautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026695",
+   "pvm": "2026-11-18",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026700",
+   "pvm": "2026-11-23",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026707",
+   "pvm": "2026-12-04",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026687",
+   "pvm": "2026-12-07",
+   "toimielin": "Kunnanvaltuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026705",
+   "pvm": "2026-12-09",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026689",
+   "pvm": "2026-12-09",
+   "toimielin": "Ympäristölautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026704",
+   "pvm": "2026-12-10",
+   "toimielin": "Sivistys- ja hyvinvointilautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026701",
+   "pvm": "2026-12-14",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9779",
+   "pvm": "2026-12-15",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9775",
+   "pvm": "2026-12-14",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9769",
+   "pvm": "2026-12-09",
+   "toimielin": "Vammaisneuvosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9765",
+   "pvm": "2026-12-08",
+   "toimielin": "Vanhusneuvosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9744",
+   "pvm": "2026-12-07",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9735",
+   "pvm": "2026-12-03",
+   "toimielin": "Alueellinen ympäristöterveysjaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9725",
+   "pvm": "2026-11-30",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9684",
+   "pvm": "2026-11-26",
+   "toimielin": "Elinvoimalautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9680",
+   "pvm": "2026-11-25",
+   "toimielin": "Sivistyksen ja hyvinvoinnin lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9688",
+   "pvm": "2026-11-24",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9699",
+   "pvm": "2026-11-18",
+   "toimielin": "Keskusvaalilautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9703",
+   "pvm": "2026-11-17",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9707",
+   "pvm": "2026-11-16",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9676",
+   "pvm": "2026-11-11",
+   "toimielin": "Hyvinvointijaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9667",
+   "pvm": "2026-11-09",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9622",
+   "pvm": "2026-11-05",
+   "toimielin": "Alueellinen työllisyysjaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9656",
+   "pvm": "2026-11-02",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9635",
+   "pvm": "2026-10-29",
+   "toimielin": "Elinvoimalautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9609",
+   "pvm": "2026-10-28",
+   "toimielin": "Sivistyksen ja hyvinvoinnin lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9613",
+   "pvm": "2026-10-27",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9626",
+   "pvm": "2026-10-26",
+   "toimielin": "Vesihuoltoliikelaitoksen johtokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9640",
+   "pvm": "2026-10-20",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9631",
+   "pvm": "2026-10-19",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14332",
+   "pvm": "2026-12-17",
+   "toimielin": "Ympäristölautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14336",
+   "pvm": "2026-12-16",
+   "toimielin": "Kulttuuri- ja hyvinvointilautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14323",
+   "pvm": "2026-12-16",
+   "toimielin": "Hyvinkään Veden johtokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14313",
+   "pvm": "2026-12-15",
+   "toimielin": "Opetuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14319",
+   "pvm": "2026-12-15",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14294",
+   "pvm": "2026-12-14",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14271",
+   "pvm": "2026-12-10",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14327",
+   "pvm": "2026-12-07",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14290",
+   "pvm": "2026-11-30",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14225",
+   "pvm": "2026-11-26",
+   "toimielin": "Ympäristölautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14259",
+   "pvm": "2026-11-26",
+   "toimielin": "Kulttuuri- ja hyvinvointilautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14249",
+   "pvm": "2026-11-24",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14255",
+   "pvm": "2026-11-24",
+   "toimielin": "Opetuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14245",
+   "pvm": "2026-11-24",
+   "toimielin": "Hyvinkään Veden johtokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14266",
+   "pvm": "2026-11-16",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14122",
+   "pvm": "2026-11-09",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14212",
+   "pvm": "2026-11-05",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14238",
+   "pvm": "2026-11-02",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14164",
+   "pvm": "2026-10-28",
+   "toimielin": "Kulttuuri- ja hyvinvointilautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14126",
+   "pvm": "2026-10-27",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14151",
+   "pvm": "2026-10-27",
+   "toimielin": "Opetuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14157",
+   "pvm": "2026-10-27",
+   "toimielin": "Hyvinkään Veden johtokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14186",
+   "pvm": "2026-10-26",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14143",
+   "pvm": "2026-10-20",
+   "toimielin": "Ympäristölautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14175",
+   "pvm": "2026-10-19",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunkikehityslautakunta/Kokous_20102026",
+   "pvm": "2026-10-20",
+   "toimielin": "Kaupunkikehityslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Opetus_ja_kasvatuslautakunta/Kokous_22102026",
+   "pvm": "2026-10-22",
+   "toimielin": "Opetus- ja kasvatuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunginhallitus/Kokous_26102026",
+   "pvm": "2026-10-26",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Nuorisovaltuusto/Kokous_28102026",
+   "pvm": "2026-10-28",
+   "toimielin": "Nuorisovaltuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Talous_ja_konsernijaosto/Kokous_28102026",
+   "pvm": "2026-10-28",
+   "toimielin": "Talous ja konsernijaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Tarkastuslautakunta/Kokous_28102026",
+   "pvm": "2026-10-28",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunginhallitus/Kokous_2112026",
+   "pvm": "2026-11-02",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "KeskiUudenmaan_tyoumlllisyysalueen_johtokunta/Kokous_3112026",
+   "pvm": "2026-11-03",
+   "toimielin": "Keski-Uudenmaan työllisyysalueen johtokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunginhallitus/Kokous_5112026",
+   "pvm": "2026-11-05",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunginhallitus/Kokous_9112026",
+   "pvm": "2026-11-09",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Tarkastuslautakunta/Kokous_11112026",
+   "pvm": "2026-11-11",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunginvaltuusto/Kokous_16112026",
+   "pvm": "2026-11-16",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunkikehityslautakunta/Kokous_17112026",
+   "pvm": "2026-11-17",
+   "toimielin": "Kaupunkikehityslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Hyvinvointilautakunta/Kokous_18112026",
+   "pvm": "2026-11-18",
+   "toimielin": "Hyvinvointilautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Opetus_ja_kasvatuslautakunta/Kokous_19112026",
+   "pvm": "2026-11-19",
+   "toimielin": "Opetus- ja kasvatuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunginhallitus/Kokous_23112026",
+   "pvm": "2026-11-23",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Lupajaosto/Kokous_24112026",
+   "pvm": "2026-11-24",
+   "toimielin": "Lupajaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Nuorisovaltuusto/Kokous_25112026",
+   "pvm": "2026-11-25",
+   "toimielin": "Nuorisovaltuusto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Talous_ja_konsernijaosto/Kokous_25112026",
+   "pvm": "2026-11-25",
+   "toimielin": "Talous ja konsernijaosto",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunginhallitus/Kokous_30112026",
+   "pvm": "2026-11-30",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Keskisen_Uudenmaan_Musiikkiopiston_johtokunta/Kokous_1122026",
+   "pvm": "2026-12-01",
+   "toimielin": "Keskisen Uudenmaan Musiikkiopiston johtokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "KeskiUudenmaan_tyoumlllisyysalueen_johtokunta/Kokous_8122026",
+   "pvm": "2026-12-08",
+   "toimielin": "Keski-Uudenmaan työllisyysalueen johtokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Jaumlrvenpaumlaumln_Veden_johtokunta/Kokous_9122026",
+   "pvm": "2026-12-09",
+   "toimielin": "Järvenpään Veden johtokunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Tarkastuslautakunta/Kokous_9122026",
+   "pvm": "2026-12-09",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunginhallitus/Kokous_14122026",
+   "pvm": "2026-12-14",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunkikehityslautakunta/Kokous_15122026",
+   "pvm": "2026-12-15",
+   "toimielin": "Kaupunkikehityslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Opetus_ja_kasvatuslautakunta/Kokous_17122026",
+   "pvm": "2026-12-17",
+   "toimielin": "Opetus- ja kasvatuslautakunta",
+   "kasitelty": "2026-12-18"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026575",
+   "pvm": "2026-12-14",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261033",
+   "pvm": "2026-12-09",
+   "toimielin": "Valtuusto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261034",
+   "pvm": "2026-12-10",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261035",
+   "pvm": "2026-12-07",
+   "toimielin": "Vanhusneuvosto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261188",
+   "pvm": "2026-12-10",
+   "toimielin": "Arjen ja vapaa-ajan valiokunta ⁄ Utskottet för vardag och fritid",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261182",
+   "pvm": "2026-12-08",
+   "toimielin": "Tekninen valiokunta ⁄ Tekniska utskottet",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Nuorisovaltuusto/Kokous_18122026",
+   "pvm": "2026-12-18",
+   "toimielin": "Nuorisovaltuusto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Hyvinvointilautakunta/Kokous_16122026",
+   "pvm": "2026-12-16",
+   "toimielin": "Hyvinvointilautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "E225A9D8X7F75X4B6BX9D75XCB352F4C510B",
+   "pvm": "2026-12-03",
+   "toimielin": "Elinkeino- ja maaseutulautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "7C60DE4CX873EX4C12XB5E0X3D4A55759F66",
+   "pvm": "2026-11-05",
+   "toimielin": "Elinkeino- ja maaseutulautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "9088E4D9X4564X40C8X97E0X63D642FF85F0",
+   "pvm": "2026-12-14",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "C15F0335XAC87X436CX9500X85B3F504DF0C",
+   "pvm": "2026-12-07",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "1ED20A62X6A89X4890XA5B7XAD72DCA113CD",
+   "pvm": "2026-11-30",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "06C0604AXF93FX48A8X8414X4DCEFB975A28",
+   "pvm": "2026-11-09",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "8A1CDF90X9445X413CX8BECXE8F5B07EDB38",
+   "pvm": "2026-11-02",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "EEB22C7BX5D60X42D4XA948X7D8E61BB1053",
+   "pvm": "2026-11-11",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "7C815124XBFE5X42EAXBB65X74AF76C73F61",
+   "pvm": "2026-11-12",
+   "toimielin": "Kulttuuri- ja hyvinvointilautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "A4599DA6X8E61X4F70XBB78X63C3CC294A9E",
+   "pvm": "2026-12-01",
+   "toimielin": "Loviisan kansalaisopiston johtokunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "8762CA66X0130X44D8X8545X2454A9F9753A",
+   "pvm": "2026-12-15",
+   "toimielin": "Loviisan Vesiliikelaitos",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "718B9036X802CX4AE3X9F33XCA8554BC087B",
+   "pvm": "2026-11-03",
+   "toimielin": "Loviisan Vesiliikelaitos",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "E50A645BXE2C5X48C3X8486X5CD0A1B273B7",
+   "pvm": "2026-12-15",
+   "toimielin": "Rakennus- ja ympäristölautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "96DD0C04X18CBX4670X95BDX1CD4D24181A7",
+   "pvm": "2026-11-17",
+   "toimielin": "Rakennus- ja ympäristölautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "DC9C4AE5X013AX429DX8199XEE5C14DAF39B",
+   "pvm": "2026-11-25",
+   "toimielin": "Sivistyslautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "84DDC9DDXFC98X42A5X8DDFX76FD2C64CCE9",
+   "pvm": "2026-10-28",
+   "toimielin": "Sivistyslautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "222CDD60XED48X47FEX9623XB487B50FFE3F",
+   "pvm": "2026-12-03",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "51EA22E8XFEA2X4F11XA144X155A910ED5AB",
+   "pvm": "2026-11-09",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "AB453C0AXA3D0X4BE3X93A2XC2CD694BB8E0",
+   "pvm": "2026-12-10",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "E0FEE663X2036X4FCDXA08EX3DEF7B7B73AD",
+   "pvm": "2026-11-26",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "20261514",
+   "pvm": "2026-10-29",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "A3C75E26XD2FDX47BFXAE4EX2D319FB28861",
+   "pvm": "2026-11-27",
+   "toimielin": "Vanhusneuvosto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "17D91461X90D5X4DF0XAF4BXB48E8640FAE7",
+   "pvm": "2026-10-23",
+   "toimielin": "Vanhusneuvosto",
+   "kasitelty": "2026-12-21"
+  }
+ ],
+ "taydennys": {
+  "alku": "2026-10-16",
+  "loppu": "2026-11-14",
+  "tehty": false,
+  "kasitellyt_kunnat": [
+   "mantsala",
+   "nurmijarvi",
+   "sipoo",
+   "askola",
+   "orimattila"
   ],
-  "taydennys": {
-    "alku": "2026-10-16",
-    "loppu": "2026-11-14",
-    "tehty": false,
-    "kasitellyt_kunnat": [
-      "mantsala",
-      "nurmijarvi",
-      "sipoo",
-      "askola",
-      "orimattila"
-    ],
-    "huom": "16.12.2026: täydennys tehty Mäntsälälle, Nurmijärvelle, Sipoolle ja Askolalle. Orimattila, Tuusula ja Porvoo puuttuvat, koska niiden sivut eivät auenneet (HTTP 403 verkkoasetuksista). Merkitään tehdyksi, kun nekin on käsitelty. 18.12.2026: Orimattila käsitelty (16.10.–14.12.2026). 18.12.2026: erillinen täydennys poistettu ohjeista; puuttuvat kunnat käsitellään uuden kunnan mukaanotossa (60 pv, kenttä aloitukset)."
+  "huom": "16.12.2026: täydennys tehty Mäntsälälle, Nurmijärvelle, Sipoolle ja Askolalle. Orimattila, Tuusula ja Porvoo puuttuvat, koska niiden sivut eivät auenneet (HTTP 403 verkkoasetuksista). Merkitään tehdyksi, kun nekin on käsitelty. 18.12.2026: Orimattila käsitelty (16.10.–14.12.2026). 18.12.2026: erillinen täydennys poistettu ohjeista; puuttuvat kunnat käsitellään uuden kunnan mukaanotossa (60 pv, kenttä aloitukset)."
+ },
+ "aloitukset": {
+  "tuusula": {
+   "alku": "2026-10-19",
+   "loppu": "2026-12-18",
+   "tehty": true
   },
-  "aloitukset": {
-    "tuusula": {
-      "alku": "2026-10-19",
-      "loppu": "2026-12-18",
-      "tehty": true
-    },
-    "porvoo": {
-      "alku": "2026-10-19",
-      "loppu": "2026-12-18",
-      "tehty": true
-    },
-    "karkola": {
-      "alku": "2026-10-19",
-      "loppu": "2026-12-18",
-      "tehty": true
-    },
-    "riihimaki": {
-      "alku": "2026-10-19",
-      "loppu": "2026-12-18",
-      "tehty": true
-    },
-    "hyvinkaa": {
-      "alku": "2026-10-19",
-      "loppu": "2026-12-18",
-      "tehty": true
-    },
-    "jarvenpaa": {
-      "alku": "2026-10-19",
-      "loppu": "2026-12-18",
-      "tehty": true
-    }
+  "porvoo": {
+   "alku": "2026-10-19",
+   "loppu": "2026-12-18",
+   "tehty": true
   },
-  "esityslistat": [
-    {
-      "kunta": "mantsala",
-      "id": "2026547",
-      "pvm": "2026-12-15",
-      "toimielin": "Hyvinvointilautakunta",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026617",
-      "pvm": "2026-12-15",
-      "toimielin": "Sivistyslautakunta",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026603",
-      "pvm": "2026-11-26",
-      "toimielin": "Ikäihmisten neuvosto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026606",
-      "pvm": "2026-11-26",
-      "toimielin": "Lapsi- ja perheasiainneuvosto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026637",
-      "pvm": "2026-12-08",
-      "toimielin": "Nuorisovaltuusto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "mantsala",
-      "id": "2026619",
-      "pvm": "2026-11-25",
-      "toimielin": "Vammaisneuvosto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261036",
-      "pvm": "2026-12-14",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261030",
-      "pvm": "2026-12-15",
-      "toimielin": "Hyvinvointilautakunta",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "nurmijarvi",
-      "id": "20261031",
-      "pvm": "2026-12-17",
-      "toimielin": "Sivistyslautakunta",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261190",
-      "pvm": "2026-12-14",
-      "toimielin": "Valtuusto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261189",
-      "pvm": "2026-12-15",
-      "toimielin": "Koulutusvaliokunta ⁄ Utskottet för utbildning",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261179",
-      "pvm": "2026-11-23",
-      "toimielin": "Vammaisneuvosto ⁄ Rådet för personer med funktionsnedsättning",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261192",
-      "pvm": "2026-12-09",
-      "toimielin": "Vanhusneuvosto ⁄ Äldrerådet",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "sipoo",
-      "id": "20261193",
-      "pvm": "2026-12-17",
-      "toimielin": "Nuorisovaltuusto ⁄ Ungdomsfullmäktige",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "154769D0X1465X4916XA7EEX97FCD966BDD5",
-      "pvm": "2026-12-07",
-      "toimielin": "Kaupunginvaltuusto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "EF6630D2XF17EX41B2XB91AX040F6CA0AD37",
-      "pvm": "2026-12-09",
-      "toimielin": "Nuorisovaltuusto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "2FA05D9EX394FX4956X9F34X016A5F7F08B4",
-      "pvm": "2026-12-22",
-      "toimielin": "Sivistysvaliokunta",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "EECA0490XF8E7X40F1XBFA8X9B0B192907D3",
-      "pvm": "2026-12-14",
-      "toimielin": "Tarkastuslautakunta",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "orimattila",
-      "id": "33C9FEA1XD721X45E6X9573X003F2962D0B6",
-      "pvm": "2026-12-04",
-      "toimielin": "Vanhus- ja vammaisneuvosto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "B74D0660X3266X46EAX8735XAA167BBAEA9E",
-      "pvm": "2026-12-15",
-      "toimielin": "Ikäihmisten neuvosto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "418D7A0DXADBAX44FFXA994X219073F2E1C4",
-      "pvm": "2026-12-14",
-      "toimielin": "Kunnanhallitus",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "B5BA9172XE447X4CF6XBF31X4CEBDFF5383D",
-      "pvm": "2026-12-09",
-      "toimielin": "Lapsi- ja perheasiainneuvosto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "tuusula",
-      "id": "6A477759X04AFX4195XA32FX0EFC82C2BBFA",
-      "pvm": "2026-12-01",
-      "toimielin": "Nuorisovaltuusto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "karkola",
-      "id": "2026702",
-      "pvm": "2026-11-23",
-      "toimielin": "Vanhus- ja vammaisneuvosto",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9753",
-      "pvm": "2026-12-17",
-      "toimielin": "Elinvoimalautakunta: 13/2026",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9757",
-      "pvm": "2026-12-16",
-      "toimielin": "Sivistyksen ja hyvinvoinnin lautakunta: 12/2026",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9721",
-      "pvm": "2026-12-16",
-      "toimielin": "Vesihuoltoliikelaitoksen johtokunta: 8/2026",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "riihimaki",
-      "id": "9761",
-      "pvm": "2026-12-15",
-      "toimielin": "Tekninen lautakunta: 12/2026",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "hyvinkaa",
-      "id": "14365",
-      "pvm": "2026-12-21",
-      "toimielin": "Kaupunginhallitus: 28/2026",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Kaupunginhallitus/Kokous_21122026",
-      "pvm": "2026-12-21",
-      "toimielin": "Kaupunginhallitus",
-      "kasitelty": "2026-12-21"
-    },
-    {
-      "kunta": "jarvenpaa",
-      "id": "Kaupunginvaltuusto/Kokous_7122026",
-      "pvm": "2026-12-07",
-      "toimielin": "Kaupunginvaltuusto",
-      "kasitelty": "2026-12-21"
-    }
-  ]
+  "karkola": {
+   "alku": "2026-10-19",
+   "loppu": "2026-12-18",
+   "tehty": true
+  },
+  "riihimaki": {
+   "alku": "2026-10-19",
+   "loppu": "2026-12-18",
+   "tehty": true
+  },
+  "hyvinkaa": {
+   "alku": "2026-10-19",
+   "loppu": "2026-12-18",
+   "tehty": true
+  },
+  "jarvenpaa": {
+   "alku": "2026-10-19",
+   "loppu": "2026-12-18",
+   "tehty": true
+  },
+  "loviisa": {
+   "alku": "2026-10-22",
+   "loppu": "2026-12-21",
+   "tehty": true
+  }
+ },
+ "esityslistat": [
+  {
+   "kunta": "mantsala",
+   "id": "2026547",
+   "pvm": "2026-12-15",
+   "toimielin": "Hyvinvointilautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026617",
+   "pvm": "2026-12-15",
+   "toimielin": "Sivistyslautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026603",
+   "pvm": "2026-11-26",
+   "toimielin": "Ikäihmisten neuvosto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026606",
+   "pvm": "2026-11-26",
+   "toimielin": "Lapsi- ja perheasiainneuvosto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026637",
+   "pvm": "2026-12-08",
+   "toimielin": "Nuorisovaltuusto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026619",
+   "pvm": "2026-11-25",
+   "toimielin": "Vammaisneuvosto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261036",
+   "pvm": "2026-12-14",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261030",
+   "pvm": "2026-12-15",
+   "toimielin": "Hyvinvointilautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261031",
+   "pvm": "2026-12-17",
+   "toimielin": "Sivistyslautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261190",
+   "pvm": "2026-12-14",
+   "toimielin": "Valtuusto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261189",
+   "pvm": "2026-12-15",
+   "toimielin": "Koulutusvaliokunta ⁄ Utskottet för utbildning",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261179",
+   "pvm": "2026-11-23",
+   "toimielin": "Vammaisneuvosto ⁄ Rådet för personer med funktionsnedsättning",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261192",
+   "pvm": "2026-12-09",
+   "toimielin": "Vanhusneuvosto ⁄ Äldrerådet",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261193",
+   "pvm": "2026-12-17",
+   "toimielin": "Nuorisovaltuusto ⁄ Ungdomsfullmäktige",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "154769D0X1465X4916XA7EEX97FCD966BDD5",
+   "pvm": "2026-12-07",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "EF6630D2XF17EX41B2XB91AX040F6CA0AD37",
+   "pvm": "2026-12-09",
+   "toimielin": "Nuorisovaltuusto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "2FA05D9EX394FX4956X9F34X016A5F7F08B4",
+   "pvm": "2026-12-22",
+   "toimielin": "Sivistysvaliokunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "EECA0490XF8E7X40F1XBFA8X9B0B192907D3",
+   "pvm": "2026-12-14",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "33C9FEA1XD721X45E6X9573X003F2962D0B6",
+   "pvm": "2026-12-04",
+   "toimielin": "Vanhus- ja vammaisneuvosto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "B74D0660X3266X46EAX8735XAA167BBAEA9E",
+   "pvm": "2026-12-15",
+   "toimielin": "Ikäihmisten neuvosto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "418D7A0DXADBAX44FFXA994X219073F2E1C4",
+   "pvm": "2026-12-14",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "B5BA9172XE447X4CF6XBF31X4CEBDFF5383D",
+   "pvm": "2026-12-09",
+   "toimielin": "Lapsi- ja perheasiainneuvosto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "6A477759X04AFX4195XA32FX0EFC82C2BBFA",
+   "pvm": "2026-12-01",
+   "toimielin": "Nuorisovaltuusto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "karkola",
+   "id": "2026702",
+   "pvm": "2026-11-23",
+   "toimielin": "Vanhus- ja vammaisneuvosto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9753",
+   "pvm": "2026-12-17",
+   "toimielin": "Elinvoimalautakunta: 13/2026",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9757",
+   "pvm": "2026-12-16",
+   "toimielin": "Sivistyksen ja hyvinvoinnin lautakunta: 12/2026",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9721",
+   "pvm": "2026-12-16",
+   "toimielin": "Vesihuoltoliikelaitoksen johtokunta: 8/2026",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9761",
+   "pvm": "2026-12-15",
+   "toimielin": "Tekninen lautakunta: 12/2026",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14365",
+   "pvm": "2026-12-21",
+   "toimielin": "Kaupunginhallitus: 28/2026",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunginhallitus/Kokous_21122026",
+   "pvm": "2026-12-21",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunginvaltuusto/Kokous_7122026",
+   "pvm": "2026-12-07",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-21"
+  }
+ ]
 }
