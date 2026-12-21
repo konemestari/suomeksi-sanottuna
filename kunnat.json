@@ -5,7 +5,8 @@
     "genetiivi": "Mäntsälän",
     "lahde": "https://mantsalad10.oncloudos.com/",
     "tila": "mukana",
-    "jarjestelma": "dynasty"
+    "jarjestelma": "dynasty",
+    "muoto": "kunta"
   },
   {
     "slug": "nurmijarvi",
@@ -13,7 +14,8 @@
     "genetiivi": "Nurmijärven",
     "lahde": "https://nurmijarvi10.oncloudos.com/",
     "tila": "mukana",
-    "jarjestelma": "dynasty"
+    "jarjestelma": "dynasty",
+    "muoto": "kunta"
   },
   {
     "slug": "sipoo",
@@ -21,7 +23,8 @@
     "genetiivi": "Sipoon",
     "lahde": "https://sipoofi.oncloudos.com/",
     "tila": "mukana",
-    "jarjestelma": "dynasty"
+    "jarjestelma": "dynasty",
+    "muoto": "kunta"
   },
   {
     "slug": "askola",
@@ -29,7 +32,8 @@
     "genetiivi": "Askolan",
     "lahde": "https://askola.oncloudos.com/",
     "tila": "mukana",
-    "jarjestelma": "dynasty"
+    "jarjestelma": "dynasty",
+    "muoto": "kunta"
   },
   {
     "slug": "orimattila",
@@ -37,7 +41,8 @@
     "genetiivi": "Orimattilan",
     "lahde": "https://orimattilad10.oncloudos.com/",
     "tila": "mukana",
-    "jarjestelma": "dynasty"
+    "jarjestelma": "dynasty",
+    "muoto": "kaupunki"
   },
   {
     "slug": "tuusula",
@@ -45,7 +50,8 @@
     "genetiivi": "Tuusulan",
     "lahde": "https://tuusula.oncloudos.com/",
     "tila": "mukana",
-    "jarjestelma": "dynasty"
+    "jarjestelma": "dynasty",
+    "muoto": "kunta"
   },
   {
     "slug": "porvoo",
@@ -53,7 +59,8 @@
     "genetiivi": "Porvoon",
     "lahde": "https://porvoofi.oncloudos.com/",
     "tila": "mukana",
-    "jarjestelma": "dynasty"
+    "jarjestelma": "dynasty",
+    "muoto": "kaupunki"
   },
   {
     "slug": "karkola",
@@ -61,7 +68,8 @@
     "genetiivi": "Kärkölän",
     "lahde": "https://karkola.oncloudos.com/",
     "tila": "mukana",
-    "jarjestelma": "dynasty"
+    "jarjestelma": "dynasty",
+    "muoto": "kunta"
   },
   {
     "slug": "riihimaki",
@@ -69,7 +77,8 @@
     "genetiivi": "Riihimäen",
     "lahde": "https://kunta2.riihimaki.fi/ktwebscr/pk_tek_tweb.htm",
     "tila": "mukana",
-    "jarjestelma": "ktweb"
+    "jarjestelma": "ktweb",
+    "muoto": "kaupunki"
   },
   {
     "slug": "hyvinkaa",
@@ -77,7 +86,8 @@
     "genetiivi": "Hyvinkään",
     "lahde": "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/pk_tek_tweb.htm",
     "tila": "mukana",
-    "jarjestelma": "ktweb"
+    "jarjestelma": "ktweb",
+    "muoto": "kaupunki"
   },
   {
     "slug": "jarvenpaa",
@@ -85,7 +95,8 @@
     "genetiivi": "Järvenpään",
     "lahde": "https://jarvenpaa.cloudnc.fi/",
     "tila": "mukana",
-    "jarjestelma": "cloudnc"
+    "jarjestelma": "cloudnc",
+    "muoto": "kaupunki"
   },
   {
     "slug": "loviisa",
@@ -93,7 +104,8 @@
     "genetiivi": "Loviisan",
     "lahde": "https://loviisa.oncloudos.com/fi/",
     "tila": "mukana",
-    "jarjestelma": "dynasty"
+    "jarjestelma": "dynasty",
+    "muoto": "kaupunki"
   },
   {
     "slug": "pukkila",
@@ -101,6 +113,7 @@
     "genetiivi": "Pukkilan",
     "lahde": "https://www.pukkila.fi/kunta-ja-hallinto/paatoksenteko/esityslistat-poytakirjat-ja-viranhaltijapaato/",
     "tila": "mukana",
-    "jarjestelma": "docuware"
+    "jarjestelma": "docuware",
+    "muoto": "kunta"
   }
 ]

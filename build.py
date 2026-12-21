@@ -349,7 +349,7 @@ def main():
 <div class="lista">{''.join(rivi(n, kunnat, aiheet, '../') for n in omat)}</div>
 <p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>"""
         (kansio / "index.html").write_text(
-            sivu(f"{k['genetiivi']} kunnan päätökset selkeästi – {SITE_NAME}", kuntasivu, "../",
+            sivu(f"{k['genetiivi']} {'kaupungin' if k.get('muoto') == 'kaupunki' else 'kunnan'} päätökset selkeästi – {SITE_NAME}", kuntasivu, "../",
                  f"Mitä {k['genetiivi']} kunnassa päätettiin? {k['genetiivi']} valtuuston, hallituksen ja lautakuntien päätökset selkeästi.",
                  f"{BASE_URL}/{k['slug']}/", aktiivinen=k["slug"], kuva=f"jako-{k['slug']}.png",
                  lastmod=omat[0]["pvm"] if omat else None), encoding="utf-8")
