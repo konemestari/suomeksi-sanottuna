@@ -86,5 +86,21 @@
     "lahde": "https://jarvenpaa.cloudnc.fi/",
     "tila": "mukana",
     "jarjestelma": "cloudnc"
+  },
+  {
+    "slug": "loviisa",
+    "nimi": "Loviisa",
+    "genetiivi": "Loviisan",
+    "lahde": "https://loviisa.oncloudos.com/fi/",
+    "tila": "odottaa",
+    "jarjestelma": "dynasty"
+  },
+  {
+    "slug": "pukkila",
+    "nimi": "Pukkila",
+    "genetiivi": "Pukkilan",
+    "lahde": "https://www.pukkila.fi/kunta-ja-hallinto/paatoksenteko/esityslistat-poytakirjat-ja-viranhaltijapaato/",
+    "tila": "odottaa",
+    "jarjestelma": "docuware"
   }
 ]

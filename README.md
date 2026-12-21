@@ -8,6 +8,7 @@
 - `aiheet.json` – aiheet asukkaan arjen mukaan
 - `sanasto.json` – termien selitykset. Termin ensimmäinen esiintymä jutussa merkitään napautettavaksi (kenttä `haku` on säännöllinen lauseke), ja koko sanasto näkyy Miten kunnassa päätetään? -sivulla. Selitykset ovat yleispäteviä, eivät kuntakohtaisia. Jokaisella termillä on lähde, ja muutokset tarkistetaan TOIMITUS.md:n Sanasto-kohdan mukaan.
 - `content/<kunta>/<pvm>-<nimi>.json` – yksi juttu per tiedosto
+- `tools/hae_docuware.py` – Pukkilan DocuWare-julkaisu: kokouslista, kokouksen asiakirjat ja pykälät koko kokouksen PDF:stä. Loviisan Dynasty on polussa `/fi/` (`kunnat.json`, kenttä `lahde`).
 - `tools/vahti.py` – hakee kaikkien kuntien uudet pöytäkirjat, esityslistat ja viranhaltijapäätökset paikalliseen jonoon (`tila/jono.json`, ei commitoida). Toimitusprosessi ja aikataulu: TOIMITUS.md.
 - `tila/valinnat.json` – jokaisen lajitellun pykälän tila (odottaa, julkaistu, hylätty, ohitettu) ja kriteeri tai syykoodi. Ei otsikoita eikä nimiä.
 - `build.py` – rakentaa sivuston `docs/`-kansioon (ei riippuvuuksia)

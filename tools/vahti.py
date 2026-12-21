@@ -22,7 +22,7 @@ Jos kunnan haku epäonnistuu, se kerrotaan virheenä. Tyhjää tulosta ei tulkit
 import sys, os, re, json, html, datetime, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from verkko import hae, pura, html_tekstiksi
-import hae_ktweb, hae_cloudnc
+import hae_ktweb, hae_cloudnc, hae_docuware
 
 JUURI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TANAAN = datetime.date.today()
@@ -64,6 +64,9 @@ def pvm_iso(s):
 
 
 def paatososa(teksti, jarjestelma):
+    if jarjestelma == "docuware":  # Pukkila: "PÄÄTÖS:" isoin kirjaimin
+        i = teksti.rfind("PÄÄTÖS")
+        return teksti[i:] if i >= 0 else teksti[-3000:]
     """Karkea päätösosa lippuja varten. KTweb: alku ennen aiempia käsittelyjä. Muut: viimeisestä Päätös-sanasta loppuun."""
     if not teksti:
         return ""
@@ -151,6 +154,8 @@ def host_of(url):
 
 def hae_kunta(kunta, kasitellyt, vhp_mukaan):
     jar, host = kunta["jarjestelma"], host_of(kunta["lahde"])
+    if jar == "dynasty":  # mukana mahdollinen polku, esim. loviisa.oncloudos.com/fi
+        host = re.sub(r"^https?://", "", kunta["lahde"]).rstrip("/")
     slug = kunta["slug"]
     pk_tehty = {k["id"] for k in kasitellyt.get("kokoukset", []) if k["kunta"] == slug}
     epj_tehty = {k["id"] for k in kasitellyt.get("esityslistat", []) if k["kunta"] == slug}
@@ -187,6 +192,18 @@ def hae_kunta(kunta, kasitellyt, vhp_mukaan):
             kokoukset.append({"id": kid, "toimielin": kid.split("/")[0].replace("_", " "),
                               "pvm": pvm_iso(k["nimi"]), "tyyppi": tyyppi,
                               "pykalat": [{"nro": "", "otsikko": r["otsikko"], "url": r["url"]} for r in p["pykalat"]]})
+    elif jar == "docuware":
+        for k in hae_docuware.kokoukset(kunta["lahde"]):
+            if k["pvm"] and k["pvm"] < alku.isoformat():
+                continue
+            if k["id"] in pk_tehty:
+                continue
+            p = hae_docuware.pykalat(k["url"])
+            tyyppi = p["tyyppi"]
+            if tyyppi == "epj" and k["id"] in epj_tehty:
+                continue
+            kokoukset.append({"id": k["id"], "toimielin": k["toimielin"], "pvm": k["pvm"], "tyyppi": tyyppi,
+                              "pykalat": [{"nro": r["nro"], "otsikko": r["otsikko"], "url": r["url"]} for r in p["pykalat"]]})
     else:
         raise RuntimeError(f"Tuntematon järjestelmä {jar}")
 
@@ -200,6 +217,8 @@ def hae_kunta(kunta, kasitellyt, vhp_mukaan):
                 t = dynasty_teksti(p["url"])
             elif jar == "ktweb":
                 t = hae_ktweb.teksti(p["url"])
+            elif jar == "docuware":
+                t = hae_docuware.teksti(p["url"])
             else:
                 t = hae_cloudnc.teksti(p["url"])
             p["liput"] = liput(paatososa(t, jar)) if t else ["LUKEMATTA"]
@@ -208,7 +227,9 @@ def hae_kunta(kunta, kasitellyt, vhp_mukaan):
     if vhp_mukaan:
         nahty = set(kasitellyt.get("vhp", {}).get(slug, []))
         raja = (TANAAN - datetime.timedelta(days=21)).isoformat()
-        if jar == "dynasty":
+        if jar == "docuware":
+            lista = []  # Pukkila ei julkaise viranhaltijapäätöksiä listana DocuWaressa
+        elif jar == "dynasty":
             lista = dynasty_vhp(host)
         elif jar == "ktweb":
             lista = [{"id": re.search(r"docid=(\d+)", r["url"]).group(1), "pvm": pvm_iso(r["pvm"]), "otsikko": r["otsikko"],

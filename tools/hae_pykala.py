@@ -1,6 +1,9 @@
 import sys,re,html,subprocess
-def hae(host,id):
-    r=subprocess.run(["curl","-sf","-A","Mozilla/5.0","--max-time","30",f"https://{host}.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id={id}"],capture_output=True)
+def hae(host,id,polku=""):
+    """polku: esim. "/fi", jos kunnan Dynasty on osoitteessa https://<host>.oncloudos.com/fi/ (Loviisa)."""
+    return hae_url(f"https://{host}.oncloudos.com{polku}/cgi/DREQUEST.PHP?page=meetingitem&id={id}")
+def hae_url(url):
+    r=subprocess.run(["curl","-sf","-A","Mozilla/5.0","--max-time","30",url],capture_output=True)
     raw=r.stdout
     if r.returncode!=0 or not raw.strip():
         return None  # haku epäonnistui: lähde näkyy lukemattomana, ei tyhjänä
