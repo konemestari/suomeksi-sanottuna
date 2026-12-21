@@ -1938,6 +1938,48 @@
    "pvm": "2026-10-23",
    "toimielin": "Vanhusneuvosto",
    "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "pukkila",
+   "id": "Kunnanhallitus_15-2026",
+   "pvm": "2026-12-14",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "pukkila",
+   "id": "Kunnanvaltuusto_5-2026",
+   "pvm": "2026-12-07",
+   "toimielin": "Kunnanvaltuusto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "pukkila",
+   "id": "Kunnanhallitus_14-2026",
+   "pvm": "2026-12-07",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "pukkila",
+   "id": "Kunnanhallitus_13-2026",
+   "pvm": "2026-11-23",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "pukkila",
+   "id": "Kunnanvaltuusto_4-2026",
+   "pvm": "2026-11-10",
+   "toimielin": "Kunnanvaltuusto",
+   "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "pukkila",
+   "id": "Kunnanhallitus_12-2026",
+   "pvm": "2026-11-02",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-21"
   }
  ],
  "taydennys": {
@@ -1985,6 +2027,11 @@
    "tehty": true
   },
   "loviisa": {
+   "alku": "2026-10-22",
+   "loppu": "2026-12-21",
+   "tehty": true
+  },
+  "pukkila": {
    "alku": "2026-10-22",
    "loppu": "2026-12-21",
    "tehty": true
