@@ -310,10 +310,17 @@ def main():
             t["kunta"] = k["slug"]
             kaikki_tulossa.append(t)
 
-    # Etusivu
+    # Etusivu: rajauslause mukana olevista kunnista ja maakunnista (kunnat.json)
+    ELATIIVI = {"Uusimaa": "Uudeltamaalta", "Päijät-Häme": "Päijät-Hämeestä", "Kanta-Häme": "Kanta-Hämeestä",
+                "Kymenlaakso": "Kymenlaaksosta", "Pirkanmaa": "Pirkanmaalta"}
+    maakunnat = list(dict.fromkeys(k.get("maakunta", "") for k in KUNNAT if k.get("maakunta")))
+    mk = [ELATIIVI.get(m, m) for m in maakunnat]
+    mk_teksti = (", ".join(mk[:-1]) + " ja " + mk[-1]) if len(mk) > 1 else (mk[0] if mk else "")
+    rajaus = f"Mukana on {len(KUNNAT)} kuntaa" + (f" {mk_teksti}" if mk_teksti else "") + ". Uusia kuntia lisätään."
     etusivu = f"""<section class="alku">
   <h1>Mitä kunnassasi päätettiin?</h1>
   <p>Kuntien päätökset ovat julkisia, mutta pöytäkirjoja on vaikea lukea. Täällä ne kerrotaan suomeksi sanottuna – ja aina myös se, mitä päätös tarkoittaa sinulle. <a href="paatoksenteko.html">Miten kunnassa päätetään?</a></p>
+  <p class="rajaus"><strong>{rajaus}</strong></p>
   <p class="oma-kunta" hidden>Näytetään kuntasi <strong></strong> uutiset. <button class="linkkinappi" data-unohda>Näytä kaikki kunnat</button></p>
 </section>
 <section>
