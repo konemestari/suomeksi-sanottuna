@@ -1,0 +1,39 @@
+{
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "julkaistu": "2026-12-21",
+  "toimielin": "Kunnanhallitus",
+  "pykala": "§ 236",
+  "aiheet": [],
+  "otsikko": "Eduskuntavaalit 2027: ennakkoäänestys kunnantalolla, rautatieasemalla ja kyläkouluilla",
+  "ingressi": "Kunnanhallitus päätti Mäntsälän äänestyspaikoista huhtikuun 2027 eduskuntavaaleissa. Kunnantalon ja rautatieaseman lisäksi ennakkoon voi äänestää kyläkeskusten kouluilla ja kirjastoautossa, kussakin yhtenä päivänä.",
+  "merkitys": "Eduskuntavaaleissa voit äänestää ennakkoon 7.–13.4.2027 Mäntsälän kunnantalolla tai rautatieaseman äänestyspisteessä. Vaalipäivänä 18.4.2027 jokaisella Mäntsälän yhdeksällä äänestysalueella on oma äänestyspaikka.",
+  "teksti": [
+    "Eduskuntavaalit pidetään sunnuntaina 18.4.2027. Ennakkoäänestys kotimaassa on 7.–13.4.2027 ja ulkomailla 7.–10.4.2027.",
+    "Kunnantalo, Heikinkuja 4, on ennakkoäänestyspaikkana auki:\n- ke–pe 7.–9.4.2027 klo 9–18\n- la–su 10.–11.4.2027 klo 10–16\n- ma–ti 12.–13.4.2027 klo 9–20",
+    "Rautatieaseman äänestyspiste, Asemakatu 1, on auki:\n- ke–pe 7.–9.4.2027 klo 12–18\n- la–su 10.–11.4.2027 klo 10–16\n- ma–ti 12.–13.4.2027 klo 12–18",
+    "Lisäksi ennakkoon voi äänestää lyhyen aukiolon äänestyspaikoissa:\n- Hirvihaaran koulu, Kuntomajantie 30: ke 7.4.2027 klo 15–19\n- Sälinkään koulu, Kaanaantie 51: to 8.4.2027 klo 15–19\n- kirjastoauto Mustamäen kioskin vieressä hiekka-alueella, Mustamäentie 26: pe 9.4.2027 klo 15–19 (kirjastoauto ei ole esteetön)\n- Hyökännummen koulu, Nummelantie 11, Kellokoski: la 10.4.2027 klo 10–16\n- Nummisten koulu, Ojankulmantie 24: ma 12.4.2027 klo 15–19\n- Saaren koulu, Vanha maantie 2: ti 13.4.2027 klo 15–19",
+    "Vaalipäivän äänestyspaikat ovat äänestysalueittain:\n- Mäntsälä, eteläinen: Hepolan koulu, Sälinkääntie 78\n- Mäntsälä, läntinen: Mäntsälän lukio, Lukiontie 2\n- Mäntsälä, itäinen: kunnantalo, Heikinkuja 4\n- Numminen: Nummisten koulu, Ojankulmantie 24\n- Ohkola: Ohkolan koulu, Ohkolantie 391\n- Arola: Arolan vanha koulu, Arolan kylätie 143\n- Saari: Saaren koulu, Vanha maantie 2\n- Sälinkää: Sälinkään koulu, Kaanaantie 51\n- Sääksjärvi: Sääksjärven koulu, Sääksjärventie 526",
+    "Laitosäänestys järjestetään Mäntsälän terveyskeskuksessa, Kotokartanossa, Kivistöntien palvelutalossa, Mainiokoti Havukodossa, Attendo Onnissa, Mainiokoti Solinassa ja Ohkolan sairaalassa."
+  ],
+  "paivamaarat": [
+    {
+      "pvm": "2027-04-07",
+      "mita": "Ennakkoäänestys alkaa. Se päättyy 13.4.2027."
+    },
+    {
+      "pvm": "2027-04-18",
+      "mita": "Eduskuntavaalien vaalipäivä."
+    }
+  ],
+  "lahteet": [
+    {
+      "nimi": "Kunnanhallitus 14.12.2026 § 236 (verkkosivu)",
+      "url": "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-10"
+    },
+    {
+      "nimi": "Kunnanhallitus 14.12.2026 § 236 (PDF)",
+      "url": "https://mantsalad10.oncloudos.com/kokous/2026575-10.PDF"
+    }
+  ]
+}
