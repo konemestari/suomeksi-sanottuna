@@ -748,5 +748,608 @@
   "syy": null,
   "lajiteltu": "2026-12-20",
   "takautuva": true
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-1": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-2": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-3": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-4": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-5": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-6": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 7,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-7": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-8": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-9": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-10": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-11": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-12": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-13": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261033-1": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-09",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261033-2": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-09",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261033-3": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-09",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261033-4": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-09",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261033-5": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-09",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261033-6": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-09",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261033-7": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-09",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261033-8": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-09",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261033-9": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-09",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261033-10": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-09",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261034-1": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-10",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261034-2": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-10",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261034-3": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-10",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261034-4": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-10",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261034-5": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-10",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261035-1": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-07",
+  "toimielin": "Vanhusneuvosto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261035-2": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-07",
+  "toimielin": "Vanhusneuvosto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261035-3": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-07",
+  "toimielin": "Vanhusneuvosto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261035-4": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-07",
+  "toimielin": "Vanhusneuvosto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261035-5": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-07",
+  "toimielin": "Vanhusneuvosto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261035-6": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-07",
+  "toimielin": "Vanhusneuvosto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261035-7": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-07",
+  "toimielin": "Vanhusneuvosto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261035-8": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-07",
+  "toimielin": "Vanhusneuvosto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261188-1": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-10",
+  "toimielin": "Arjen ja vapaa-ajan valiokunta ⁄ Utskottet för vardag och fritid",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261188-2": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-10",
+  "toimielin": "Arjen ja vapaa-ajan valiokunta ⁄ Utskottet för vardag och fritid",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261188-3": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-10",
+  "toimielin": "Arjen ja vapaa-ajan valiokunta ⁄ Utskottet för vardag och fritid",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261188-4": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-10",
+  "toimielin": "Arjen ja vapaa-ajan valiokunta ⁄ Utskottet för vardag och fritid",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261188-5": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-10",
+  "toimielin": "Arjen ja vapaa-ajan valiokunta ⁄ Utskottet för vardag och fritid",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261188-6": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-10",
+  "toimielin": "Arjen ja vapaa-ajan valiokunta ⁄ Utskottet för vardag och fritid",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261188-7": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-10",
+  "toimielin": "Arjen ja vapaa-ajan valiokunta ⁄ Utskottet för vardag och fritid",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261188-8": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-10",
+  "toimielin": "Arjen ja vapaa-ajan valiokunta ⁄ Utskottet för vardag och fritid",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261188-9": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-10",
+  "toimielin": "Arjen ja vapaa-ajan valiokunta ⁄ Utskottet för vardag och fritid",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261188-10": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-10",
+  "toimielin": "Arjen ja vapaa-ajan valiokunta ⁄ Utskottet för vardag och fritid",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261182-1": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-08",
+  "toimielin": "Tekninen valiokunta ⁄ Tekniska utskottet",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261182-2": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-08",
+  "toimielin": "Tekninen valiokunta ⁄ Tekniska utskottet",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261182-3": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-08",
+  "toimielin": "Tekninen valiokunta ⁄ Tekniska utskottet",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261182-4": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-08",
+  "toimielin": "Tekninen valiokunta ⁄ Tekniska utskottet",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261182-5": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-08",
+  "toimielin": "Tekninen valiokunta ⁄ Tekniska utskottet",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261182-6": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-08",
+  "toimielin": "Tekninen valiokunta ⁄ Tekniska utskottet",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261182-7": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-08",
+  "toimielin": "Tekninen valiokunta ⁄ Tekniska utskottet",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261182-8": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-08",
+  "toimielin": "Tekninen valiokunta ⁄ Tekniska utskottet",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261182-9": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-08",
+  "toimielin": "Tekninen valiokunta ⁄ Tekniska utskottet",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47380/16692": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-18",
+  "toimielin": "Nuorisovaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47379/16692": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-18",
+  "toimielin": "Nuorisovaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47381/16692": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-18",
+  "toimielin": "Nuorisovaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47375/16691": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-16",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47376/16691": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-16",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47370/16691": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-16",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-21"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47374/16691": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-16",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47377/16691": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-16",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47372/16691": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-16",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47373/16691": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-16",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47371/16691": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-16",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-21"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47369/16691": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-16",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-21"
  }
 }

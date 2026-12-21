@@ -1,15 +1,5 @@
 [
   {
-    "pvm": "2026-12-09",
-    "toimielin": "Valtuusto",
-    "aiheet": [
-      "rakentaminen"
-    ],
-    "otsikko": "Röykkään omakotitontteja Kassakummuntien ja Porttipellontien alueelle",
-    "kuvaus": "Ehdotuksen mukaan Röykän Lopentien varren toteutumattomat työpaikka-alueet muutetaan asuin- ja liikekäyttöön. Alueelle tulisi 12 omakotitonttia, kaksi pientalotonttia ja tontti, jolle voi sijoittaa pienen kaupan ja polttoaineen jakeluaseman. Valtuusto päättää asemakaavamuutoksen hyväksymisestä.",
-    "url": "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261033-3"
-  },
-  {
     "pvm": "2026-12-14",
     "toimielin": "Kunnanhallitus",
     "aiheet": [
@@ -38,5 +28,16 @@
     "otsikko": "Missä eskari järjestetään syksyllä 2027",
     "kuvaus": "Lautakunta päättää, missä päiväkodeissa esiopetusta järjestetään lukuvuonna 2027–2028.",
     "url": "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261031-1"
+  },
+  {
+    "pvm": "2026-12-17",
+    "toimielin": "Sivistyslautakunta",
+    "aiheet": [
+      "koulut"
+    ],
+    "otsikko": "Montako oppilasta yläkoulujen seitsemänsille luokille syksyllä 2027",
+    "kuvaus": "Ehdotuksen mukaan sivistyslautakunta päättää ylä- ja yhtenäiskoulujen seitsemänsien luokkien enimmäisoppilasmäärät lukuvuodelle 2027–2028. Määrät olisivat sitova peruste, kun oppilaalle osoitetaan lähikoulu. Ne voitaisiin ylittää kuntaan tai kunnan sisällä muuttavien oppilaiden kohdalla.",
+    "url": "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261031-2",
+    "lahde_otsikko": "Seitsemänsien vuosiluokkien yleisopetuksen enimmäisoppilasmäärät lukuvuonna 2027–2028"
   }
 ]

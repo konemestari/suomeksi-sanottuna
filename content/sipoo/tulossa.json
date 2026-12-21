@@ -1,25 +1,5 @@
 [
   {
-    "pvm": "2026-12-08",
-    "toimielin": "Tekninen valiokunta",
-    "aiheet": [
-      "liikenne"
-    ],
-    "otsikko": "Pysyykö Kuninkaantie kaikille avoimena?",
-    "kuvaus": "Vanhusneuvosto teki kuntalaisaloitteen, jossa se esittää, että Kuninkaantie pysyisi avoimena kulkuväylänä Brobölentieltä Öljytielle ja siitä tehtäisiin kaavatie. Ehdotuksen mukaan valiokunta vastaa aloitteeseen. Vastausluonnoksen mukaan kunta ei pysty ottamaan vastuulleen yksityisteiden ylläpitoa, mutta tien valaistuksen ylläpito jatkuu.",
-    "url": "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261182-4"
-  },
-  {
-    "pvm": "2026-12-10",
-    "toimielin": "Arjen ja vapaa-ajan valiokunta",
-    "aiheet": [
-      "vapaa-aika"
-    ],
-    "otsikko": "Samat järjestyssäännöt kaikille liikuntapaikoille",
-    "kuvaus": "Ehdotuksen mukaan kaikilla Sipoon kunnan hallinnoimilla liikuntapaikoilla olisi jatkossa samat yleiset järjestyssäännöt. Nyt lähes jokaisella liikuntapaikalla on omat sääntönsä. Liikuntapalvelupäällikkö voisi lisäksi laatia paikkakohtaisia ohjeita, esimerkiksi uimarannalle ja tekojäälle.",
-    "url": "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261188-7"
-  },
-  {
     "pvm": "2026-12-14",
     "toimielin": "Valtuusto",
     "aiheet": [
@@ -28,6 +8,17 @@
     "otsikko": "Sipoon budjetti vuodelle 2027",
     "kuvaus": "Valtuusto päättää ensi vuoden talousarviosta. Esityksen mukaan kunnan talous on lähivuodet alijäämäinen. Kunnalla on kuitenkin aiemmilta vuosilta ylijäämää noin 43 miljoonaa euroa, joten välitöntä tasapainotusta ei vaadita.",
     "url": "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-12"
+  },
+  {
+    "pvm": "2026-12-14",
+    "toimielin": "Valtuusto",
+    "aiheet": [
+      "rakentaminen"
+    ],
+    "otsikko": "Söderkullaan uusi kauppakortteli Uuden Porvoontien varteen",
+    "kuvaus": "Valtuusto päättää Uuden Porvoontien kaupankortteli II -asemakaavan hyväksymisestä. Kaavan tarkoitus on mahdollistaa kaupan rakentaminen Söderkullan keskustaan ja uusi lähivirkistysalue Uuden Porvoontien varteen.",
+    "url": "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-7",
+    "lahde_otsikko": "S29 Uuden Porvoontien kaupankortteli II -asemakaava, hyväksyminen"
   },
   {
     "pvm": "2026-12-15",
