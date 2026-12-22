@@ -1980,6 +1980,90 @@
    "pvm": "2026-11-02",
    "toimielin": "Kunnanhallitus",
    "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026617",
+   "pvm": "2026-12-15",
+   "toimielin": "Sivistyslautakunta",
+   "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261036",
+   "pvm": "2026-12-14",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "154769D0X1465X4916XA7EEX97FCD966BDD5",
+   "pvm": "2026-12-07",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "EF6630D2XF17EX41B2XB91AX040F6CA0AD37",
+   "pvm": "2026-12-09",
+   "toimielin": "Nuorisovaltuusto",
+   "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "B74D0660X3266X46EAX8735XAA167BBAEA9E",
+   "pvm": "2026-12-15",
+   "toimielin": "Ikäihmisten neuvosto",
+   "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "418D7A0DXADBAX44FFXA994X219073F2E1C4",
+   "pvm": "2026-12-14",
+   "toimielin": "Kunnanhallitus",
+   "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "tuusula",
+   "id": "B5BA9172XE447X4CF6XBF31X4CEBDFF5383D",
+   "pvm": "2026-12-09",
+   "toimielin": "Lapsi- ja perheasiainneuvosto",
+   "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9753",
+   "pvm": "2026-12-17",
+   "toimielin": "Elinvoimalautakunta",
+   "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9757",
+   "pvm": "2026-12-16",
+   "toimielin": "Sivistyksen ja hyvinvoinnin lautakunta",
+   "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9721",
+   "pvm": "2026-12-16",
+   "toimielin": "Vesihuoltoliikelaitoksen johtokunta",
+   "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "riihimaki",
+   "id": "9761",
+   "pvm": "2026-12-15",
+   "toimielin": "Tekninen lautakunta",
+   "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "06C20935X982CX46C2XA2B4XA50D6F2001B5",
+   "pvm": "2026-12-02",
+   "toimielin": "Kulttuuri- ja hyvinvointilautakunta",
+   "kasitelty": "2026-12-22"
   }
  ],
  "taydennys": {
@@ -2254,6 +2338,20 @@
    "pvm": "2026-12-07",
    "toimielin": "Kaupunginvaltuusto",
    "kasitelty": "2026-12-21"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F",
+   "pvm": "2026-12-09",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "CB033A61X9A45X414CXBBE0X9D09645A607A",
+   "pvm": "2026-12-16",
+   "toimielin": "Sivistyslautakunta",
+   "kasitelty": "2026-12-22"
   }
  ]
 }
