@@ -1,0 +1,47 @@
+{
+  "kunta": "loviisa",
+  "pvm": "2026-12-02",
+  "julkaistu": "2026-12-22",
+  "toimielin": "Kulttuuri- ja hyvinvointilautakunta",
+  "pykala": "§ 155",
+  "aiheet": [
+    "vapaa-aika",
+    "talous"
+  ],
+  "otsikko": "Seurahuoneen juhlasalin tuntivuokra nousee vuoden 2027 alussa",
+  "ingressi": "Loviisan Seurahuoneen tilavuokrat ja flyygelin vuokra nousevat 1.1.2027. Esimerkiksi kulttuuritilaisuuden tai muun tapahtuman tuntivuokra on jatkossa 65 euroa ja arvonlisävero.",
+  "merkitys": "Jos vuokraat Loviisan keskustassa olevan Seurahuoneen juhlasalin esimerkiksi perhejuhlaan, kokoukseen tai konserttiin vuoden 2027 alusta alkaen, maksat aiempaa enemmän.",
+  "teksti": [
+    "Kulttuuri- ja hyvinvointilautakunta hyväksyi Seurahuoneen uudet vuokraussäännöt, tilavuokrat ja palvelumaksut. Uudet hinnat tulevat voimaan **1.1.2027**.",
+    "Seurahuone on kaupungin omistama historiallinen juhlasali Loviisan keskustassa. Saliin mahtuu 200 henkeä, ja sitä vuokrataan esimerkiksi perhejuhliin, kulttuuritapahtumiin, kokouksiin ja seminaareihin.",
+    "Uudet hinnat ovat:\n- kulttuuri- ja taidetilaisuudet ja muut tapahtumat: 65 euroa tunnilta, enintään 260 euroa päivässä\n- harjoitukset, kokoukset ja rakentamiskäyttö: 25 euroa tunnilta, enintään 100 euroa päivässä\n- flyygelin vuokra: 190 euroa käyttökerralta, viritys sisältyy hintaan",
+    "Hintoihin lisätään arvonlisävero. Päiväkohtainen enimmäisveloitus lasketaan neljältä tunnilta.",
+    "Vuonna 2025 hyväksytyssä hinnastossa tapahtumien tuntivuokra oli 60 euroa, harjoitusten ja kokousten 20 euroa ja flyygelin vuokra 180 euroa.",
+    "Valmistelun mukaan kaupungin tavoitteena on lisätä tulojaan vuonna 2027. Kaupunginhallituksen talousarvioehdotuksessa kulttuuri- ja hyvinvointipalvelujen tuloja on nostettu 30 000 eurolla.",
+    "Salin voi varata sähköisen varausjärjestelmän kautta. Varauksen voi tehdä 18 vuotta täyttänyt. Vähintään 48 tuntia ennen alkamista peruttua varausta ei laskuteta."
+  ],
+  "paivamaarat": [
+    {
+      "pvm": "2027-01-01",
+      "mita": "Seurahuoneen uudet vuokrat tulevat voimaan."
+    }
+  ],
+  "lahteet": [
+    {
+      "nimi": "Kulttuuri- ja hyvinvointilautakunta 2.12.2026 § 155 (verkkosivu)",
+      "url": "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=06C20935X982CX46C2XA2B4XA50D6F2001B5-6"
+    },
+    {
+      "nimi": "Kulttuuri- ja hyvinvointilautakunta 2.12.2026 § 155 (PDF)",
+      "url": "https://loviisa.oncloudos.com/fi/kokous/06C20935X982CX46C2XA2B4XA50D6F2001B5-6.PDF"
+    },
+    {
+      "nimi": "Liite: Seurahuoneen vuokrauksen säännöt, tilavuokra ja palvelumaksut 1.1.2027 (PDF)",
+      "url": "https://loviisa.oncloudos.com/fi/kokous/06C20935X982CX46C2XA2B4XA50D6F2001B5-6-83002.PDF"
+    },
+    {
+      "nimi": "Liite: Seurahuoneen vuokrauksen säännöt, tilavuokra ja palvelumaksut, KUHY 5.11.2025 (PDF)",
+      "url": "https://loviisa.oncloudos.com/fi/kokous/06C20935X982CX46C2XA2B4XA50D6F2001B5-6-65446.PDF"
+    }
+  ]
+}
