@@ -17,20 +17,39 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && kv.open) { kv.open = false; kv.querySelector("summary").focus(); } });
   }
 
+  // Tekstin koko: valinta muistetaan tässä selaimessa.
+  var tk = document.querySelector(".tekstikoko");
+  if (tk) {
+    var napit = tk.querySelectorAll("button"), juuriEl = document.documentElement;
+    var merkitse = function () { napit.forEach(function (n) { n.setAttribute("aria-pressed", String((juuriEl.dataset.koko || "") === n.dataset.koko)); }); };
+    napit.forEach(function (n) {
+      n.addEventListener("click", function () {
+        if (n.dataset.koko) juuriEl.dataset.koko = n.dataset.koko; else delete juuriEl.dataset.koko;
+        try { if (n.dataset.koko) localStorage.setItem("ss-koko", n.dataset.koko); else localStorage.removeItem("ss-koko"); } catch (e) {}
+        merkitse();
+      });
+    });
+    merkitse();
+    document.addEventListener("click", function (e) { if (tk.open && !tk.contains(e.target)) tk.open = false; });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && tk.open) { tk.open = false; tk.querySelector("summary").focus(); } });
+  }
+
+  // Lista näyttää 20 juttua kerrallaan. Suodatus koskee aina kaikkia juttuja.
+  var ERA = 20, raja = ERA;
+  var lisaaNappi = document.querySelector(".lisaa");
   var valittuKunta = "";
   var valittuAihe = "";
 
   function paivita() {
     var rivit = document.querySelectorAll(".lista .rivi");
     var juttuja = 0;
-    var nakyvia = 0;
     rivit.forEach(function (r) {
       var ok = (!valittuKunta || r.dataset.kunta === valittuKunta) &&
                (!valittuAihe || (" " + r.dataset.aiheet + " ").indexOf(" " + valittuAihe + " ") >= 0);
-      r.hidden = !ok;
       if (ok) juttuja++;
-      if (ok) nakyvia++;
+      r.hidden = !ok || (!!lisaaNappi && juttuja > raja);
     });
+    if (lisaaNappi) lisaaNappi.hidden = juttuja <= raja;
     var tyhja = document.querySelector(".tyhja");
     if (tyhja) {
       tyhja.hidden = juttuja > 0;
@@ -46,24 +65,21 @@
   var muisti = lue();
   if (oma && muisti && document.querySelector('.kuntanappi[data-kunta="' + muisti.slug + '"]')) {
     valittuKunta = muisti.slug;
-    oma.querySelector("strong").textContent = muisti.nimi;
+    oma.querySelector("b").textContent = muisti.nimi;
+    oma.href = muisti.slug + "/tulossa.html";
     oma.hidden = false;
+    document.querySelector(".alku").classList.add("palaava");
     document.querySelectorAll(".kuntanappi.valittu").forEach(function (n) { n.classList.remove("valittu"); });
     document.querySelector('.kuntanappi[data-kunta="' + muisti.slug + '"]').classList.add("valittu");
     if (kv) kv.querySelector(".kv-nimi").textContent = muisti.nimi;
-    oma.querySelector("[data-unohda]").addEventListener("click", function () {
-      unohda();
-      valittuKunta = "";
-      oma.hidden = true;
-      document.querySelectorAll(".kuntanappi").forEach(function (n) { n.classList.toggle("valittu", n.dataset.kunta === ""); });
-      if (kv) kv.querySelector(".kv-nimi").textContent = "Kaikki kunnat";
-      paivita();
-    });
   }
+
+  if (lisaaNappi) lisaaNappi.addEventListener("click", function () { raja += ERA; paivita(); });
 
   document.querySelectorAll(".aiheet .aihe").forEach(function (nappi) {
     nappi.addEventListener("click", function () {
       valittuAihe = nappi.dataset.aihe;
+      raja = ERA;
       document.querySelectorAll(".aiheet .aihe").forEach(function (n) { n.classList.toggle("valittu", n === nappi); });
       paivita();
     });

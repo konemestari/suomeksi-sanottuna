@@ -12,7 +12,7 @@
 - `tools/vahti.py` – hakee kaikkien kuntien uudet pöytäkirjat, esityslistat ja viranhaltijapäätökset paikalliseen jonoon (`tila/jono.json`, ei commitoida). Toimitusprosessi ja aikataulu: TOIMITUS.md.
 - `tila/valinnat.json` – jokaisen lajitellun pykälän tila (odottaa, julkaistu, hylätty, ohitettu) ja kriteeri tai syykoodi. Ei otsikoita eikä nimiä.
 - `build.py` – rakentaa sivuston `docs/`-kansioon (ei riippuvuuksia)
-- `tyyli.css`, `sivu.js` – ulkoasu ja pienet toiminnot (kunnan muistaminen, aihesuodatus, jakaminen, termiselitykset)
+- `tyyli.css`, `sivu.js` – ulkoasu ja pienet toiminnot (kunnan ja tekstin koon muistaminen, aihesuodatus, Näytä lisää, jakaminen, termiselitykset)
 
 ## Julkaisu
 

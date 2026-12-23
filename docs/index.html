@@ -17,23 +17,28 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://suomeksisanottuna.fi/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Suomeksi sanottuna", "url": "https://suomeksisanottuna.fi/", "inLanguage": "fi", "description": "Kuntasi päätökset selkeästi"}</script>
+<script>try{var k=localStorage.getItem("ss-koko");if(k)document.documentElement.dataset.koko=k}catch(e){}</script>
 <link rel="stylesheet" href="tyyli.css">
 </head>
 <body>
 <header class="ylapalkki">
   <a class="logo" href="index.html">Suomeksi <span>sanottuna</span></a>
+  <details class="tekstikoko"><summary aria-label="Tekstin koko">Aa</summary>
+    <div class="tk-paneeli" role="group" aria-label="Tekstin koko"><button type="button" data-koko="pieni">Pieni</button><button type="button" data-koko="">Normaali</button><button type="button" data-koko="suuri">Suuri</button></div>
+  </details>
   <p class="tagline">Kuntasi päätökset selkeästi</p>
-  <details class="kuntavalinta">
-  <summary><span class="kv-otsake">Kunta:</span> <span class="kv-nimi">Kaikki kunnat</span><span class="kv-nuoli" aria-hidden="true"></span></summary>
-  <nav class="kv-paneeli" aria-label="Valitse kunta"><a class="kuntanappi kaikki valittu" data-kunta="" href="index.html?kaikki">Kaikki kunnat</a><a class="kuntanappi" data-kunta="askola" href="askola/index.html">Askola</a><a class="kuntanappi" data-kunta="hyvinkaa" href="hyvinkaa/index.html">Hyvinkää</a><a class="kuntanappi" data-kunta="jarvenpaa" href="jarvenpaa/index.html">Järvenpää</a><a class="kuntanappi" data-kunta="karkola" href="karkola/index.html">Kärkölä</a><a class="kuntanappi" data-kunta="loviisa" href="loviisa/index.html">Loviisa</a><a class="kuntanappi" data-kunta="mantsala" href="mantsala/index.html">Mäntsälä</a><a class="kuntanappi" data-kunta="nurmijarvi" href="nurmijarvi/index.html">Nurmijärvi</a><a class="kuntanappi" data-kunta="orimattila" href="orimattila/index.html">Orimattila</a><a class="kuntanappi" data-kunta="porvoo" href="porvoo/index.html">Porvoo</a><a class="kuntanappi" data-kunta="pukkila" href="pukkila/index.html">Pukkila</a><a class="kuntanappi" data-kunta="riihimaki" href="riihimaki/index.html">Riihimäki</a><a class="kuntanappi" data-kunta="sipoo" href="sipoo/index.html">Sipoo</a><a class="kuntanappi" data-kunta="tuusula" href="tuusula/index.html">Tuusula</a></nav>
-</details>
+  
 </header>
 <main>
 <section class="alku">
   <h1>Mitä kunnassasi päätettiin?</h1>
-  <p>Kuntien päätökset ovat julkisia, mutta pöytäkirjoja on vaikea lukea. Täällä ne kerrotaan suomeksi sanottuna – ja aina myös se, mitä päätös tarkoittaa sinulle. <a href="paatoksenteko.html">Miten kunnassa päätetään?</a></p>
-  <p class="rajaus"><strong>Mukana on 13 kuntaa Uudeltamaalta, Päijät-Hämeestä ja Kanta-Hämeestä. Uusia kuntia lisätään.</strong></p>
-  <p class="oma-kunta" hidden>Näytetään kuntasi <strong></strong> uutiset. <button class="linkkinappi" data-unohda>Näytä kaikki kunnat</button></p>
+  <div class="esittely"><p>Kuntien päätökset ovat julkisia, mutta pöytäkirjoja on vaikea lukea. Täällä kerrotaan selkeästi, mitä päätettiin ja mitä se tarkoittaa sinulle.</p></div>
+  <details class="kuntavalinta">
+  <summary><span class="kv-otsake">Kunta:</span> <span class="kv-nimi">Kaikki kunnat</span><span class="kv-nuoli" aria-hidden="true"></span></summary>
+  <nav class="kv-paneeli" aria-label="Valitse kunta"><a class="kuntanappi kaikki valittu" data-kunta="" href="index.html?kaikki">Kaikki kunnat</a><a class="kuntanappi" data-kunta="askola" href="askola/index.html">Askola</a><a class="kuntanappi" data-kunta="hyvinkaa" href="hyvinkaa/index.html">Hyvinkää</a><a class="kuntanappi" data-kunta="jarvenpaa" href="jarvenpaa/index.html">Järvenpää</a><a class="kuntanappi" data-kunta="karkola" href="karkola/index.html">Kärkölä</a><a class="kuntanappi" data-kunta="loviisa" href="loviisa/index.html">Loviisa</a><a class="kuntanappi" data-kunta="mantsala" href="mantsala/index.html">Mäntsälä</a><a class="kuntanappi" data-kunta="nurmijarvi" href="nurmijarvi/index.html">Nurmijärvi</a><a class="kuntanappi" data-kunta="orimattila" href="orimattila/index.html">Orimattila</a><a class="kuntanappi" data-kunta="porvoo" href="porvoo/index.html">Porvoo</a><a class="kuntanappi" data-kunta="pukkila" href="pukkila/index.html">Pukkila</a><a class="kuntanappi" data-kunta="riihimaki" href="riihimaki/index.html">Riihimäki</a><a class="kuntanappi" data-kunta="sipoo" href="sipoo/index.html">Sipoo</a><a class="kuntanappi" data-kunta="tuusula" href="tuusula/index.html">Tuusula</a></nav>
+</details>
+  <p class="rajaus">Mukana on 13 kuntaa Uudeltamaalta, Päijät-Hämeestä ja Kanta-Hämeestä. Uusia kuntia lisätään.</p>
+  <a class="tulossa-laatikko oma-kunta" hidden href="#"><strong>Tulossa päätettäväksi</strong><span>Mistä <b></b> päättää seuraavaksi →</span></a>
 </section>
 <section>
   <h2 class="osio">Uusimmat</h2>
@@ -158,7 +163,256 @@
   <p class="meta"><span class="kunta">Orimattila</span> · Kaupunginvaltuusto · 7.12.2026</p>
   <h2><a href="orimattila/2026-12-07-talousarvio-2027.html">Talousarvio 2027 hyväksyttiin: investointeihin 9,2 miljoonaa euroa ja lainamäärä kasvaa</a></h2>
   <p>Orimattilan kaupunginvaltuusto hyväksyi vuoden 2027 talousarvion, joka on 1,6 miljoonaa euroa ylijäämäinen. Vuosikate ei riitä investointien kattamiseen, joten kaupungin lainamäärä kasvaa vuosina 2027–2029.</p>
+</article><article class="rivi" data-kunta="orimattila" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Orimattila</span> · Kaupunginvaltuusto · 7.12.2026</p>
+  <h2><a href="orimattila/2026-12-07-terveyskeskuksen-kauppa-siirtyy.html">Terveyskeskuksen kiinteistökauppa siirtyy vuodelle 2027, talousarviota muutettiin</a></h2>
+  <p>Orimattilan terveyskeskuksen kiinteistökauppa ei toteudu vuonna 2026, vaan se tehdään vuonna 2027. Kaupunginvaltuusto poisti kaupan tulot vuoden 2026 talousarviosta.</p>
+</article><article class="rivi" data-kunta="loviisa" data-aiheet="vapaa-aika talous">
+  <p class="meta"><span class="kunta">Loviisa</span> · Kulttuuri- ja hyvinvointilautakunta · 2.12.2026</p>
+  <h2><a href="loviisa/2026-12-02-liikuntavuorojen-maksut-palautettiin.html">Liikuntavuorojen ja salivuokrien uudet hinnat palautettiin valmisteluun</a></h2>
+  <p>Kulttuuri- ja hyvinvointilautakunta ei vielä päättänyt Loviisan liikuntatilojen harjoitusvuoromaksuista, tilavuokrista ja palvelumaksuista vuodelle 2027. Lautakunta palautti asian uuteen valmisteluun.</p>
+</article><article class="rivi" data-kunta="loviisa" data-aiheet="vapaa-aika talous">
+  <p class="meta"><span class="kunta">Loviisa</span> · Kulttuuri- ja hyvinvointilautakunta · 2.12.2026</p>
+  <h2><a href="loviisa/2026-12-02-seurahuoneen-vuokrat-2027.html">Seurahuoneen juhlasalin tuntivuokra nousee vuoden 2027 alussa</a></h2>
+  <p>Loviisan Seurahuoneen tilavuokrat ja flyygelin vuokra nousevat 1.1.2027. Esimerkiksi kulttuuritilaisuuden tai muun tapahtuman tuntivuokra on jatkossa 65 euroa ja arvonlisävero.</p>
+</article><article class="rivi" data-kunta="jarvenpaa" data-aiheet="">
+  <p class="meta"><span class="kunta">Järvenpää</span> · Kaupunginhallitus · 30.11.2026</p>
+  <h2><a href="jarvenpaa/2026-11-30-eduskuntavaalien-aanestyspaikat.html">Eduskuntavaalien ennakkoäänestys Järvenpää-talossa, Prismassa ja Saunakallion koululla</a></h2>
+  <p>Kaupunginhallitus päätti Järvenpään äänestyspaikoista huhtikuun 2027 eduskuntavaaleissa. Prisma-keskus on taas mukana ennakkoäänestyspaikkana.</p>
+</article><article class="rivi" data-kunta="riihimaki" data-aiheet="vapaa-aika">
+  <p class="meta"><span class="kunta">Riihimäki</span> · Kaupunginhallitus · 30.11.2026</p>
+  <h2><a href="riihimaki/2026-11-30-liikuntahalli-aiesopimus.html">Riihimäki ja Hyria suunnittelevat uutta liikuntahallia Sakonkadun kampukselle</a></h2>
+  <p>Kaupunginhallitus hyväksyi aiesopimuksen, jolla Riihimäen kaupunki ja Hyria koulutus Oy suunnittelevat uutta liikuntahallia Sakonkadun kampusalueelle. Kaupunki ei vielä sitoudu hankkeen toteuttamiseen.</p>
+</article><article class="rivi" data-kunta="tuusula" data-aiheet="talous koulut">
+  <p class="meta"><span class="kunta">Tuusula</span> · Kunnanhallitus · 30.11.2026</p>
+  <h2><a href="tuusula/2026-11-30-klemetskogin-alakoulu-myydaan.html">Klemetskogin alakoulun kiinteistö myydään huutokaupassa 73 600 eurolla</a></h2>
+  <p>Kunnanhallitus hyväksyi Klemetskogin alakoulun kiinteistön myynnin huutokaupan korkeimman tarjouksen tehneelle. Kauppahinta jäi alle kunnan asettaman 145 000 euron hintavarauksen.</p>
+</article><article class="rivi" data-kunta="nurmijarvi" data-aiheet="liikenne rakentaminen">
+  <p class="meta"><span class="kunta">Nurmijärvi</span> · Tekninen lautakunta · 26.11.2026</p>
+  <h2><a href="nurmijarvi/2026-11-26-katujen-rakentaminen-2027.html">Nämä Nurmijärven kadut ovat mukana vuoden 2027 rakentamisohjelmassa</a></h2>
+  <p>Kunta käyttää ensi vuonna noin 10,5 miljoonaa euroa muun muassa katuihin, työpaikka-alueisiin, päällystykseen, puistoihin ja liikuntapaikkoihin sekä valtion kanssa yhteisiin tiehankkeisiin. Katukohteista suurin on Viirinlaakso II:n päiväkodin ja koulun alue Klaukkalassa.</p>
+</article><article class="rivi" data-kunta="nurmijarvi" data-aiheet="vapaa-aika">
+  <p class="meta"><span class="kunta">Nurmijärvi</span> · Tekninen lautakunta · 26.11.2026</p>
+  <h2><a href="nurmijarvi/2026-11-26-torien-kehittaminen.html">Nurmijärven toreille ilmaiset lauantait ja kirpputori-illat vuonna 2027</a></h2>
+  <p>Torimyyjät saavat ensi vuonna myydä toreilla lauantaisin ilmaiseksi keväästä syksyyn. Kuntalaisille tulee ilmainen kirpputoripäivä torstai-iltaisin.</p>
+</article><article class="rivi" data-kunta="riihimaki" data-aiheet="vapaa-aika talous">
+  <p class="meta"><span class="kunta">Riihimäki</span> · Elinvoimalautakunta · 26.11.2026</p>
+  <h2><a href="riihimaki/2026-11-26-lasimuseon-maksut-2027.html">Lasimuseon opastukset riihimäkeläisille koululais- ja päiväkotiryhmille maksuttomia</a></h2>
+  <p>Elinvoimalautakunta päätti Suomen lasimuseon opastusmaksujen muutoksista 1.1.2027 alkaen. Riihimäkeläisten päiväkoti- ja koululaisryhmien opastusmaksut poistuvat, ja muiden kuin päiväkoti- ja koululaisryhmien opastukset maksavat arkisin 60 ja viikonloppuisin 70 euroa.</p>
+</article><article class="rivi" data-kunta="mantsala" data-aiheet="vapaa-aika koulut">
+  <p class="meta"><span class="kunta">Mäntsälä</span> · Hyvinvointilautakunta · 24.11.2026</p>
+  <h2><a href="mantsala/2026-11-24-puistoruokailu-2027.html">Lasten puistoruokailu jatkuu kesällä 2027 Mäntsälän keskustassa</a></h2>
+  <p>Lapsille tarkoitettu kesän puistoruokailu järjestetään taas kesäkuun kahtena ensimmäisenä viikkona keskustan alueella. Lisäksi selvitetään, voisivatko Hyökännummen lapset osallistua Tuusulan puistoruokailuun.</p>
+</article><article class="rivi" data-kunta="riihimaki" data-aiheet="liikenne vapaa-aika">
+  <p class="meta"><span class="kunta">Riihimäki</span> · Tekninen lautakunta · 24.11.2026</p>
+  <h2><a href="riihimaki/2026-11-24-kunnallistekniikan-investoinnit-2027.html">Ensi vuoden katuhankkeisiin Lasitehtaantien kiertoliittymä ja Telluskadun perusparannus</a></h2>
+  <p>Tekninen lautakunta hyväksyi kunnallistekniikan investointien työohjelman vuodelle 2027. Työohjelman kokonaisrahoitus on nettona 3 650 000 euroa.</p>
+</article><article class="rivi" data-kunta="karkola" data-aiheet="">
+  <p class="meta"><span class="kunta">Kärkölä</span> · Kunnanhallitus · 23.11.2026</p>
+  <h2><a href="karkola/2026-11-23-eduskuntavaalien-aanestyspaikat.html">Eduskuntavaaleissa Kärkölässä äänestetään kunnanvirastolla, ennakkoon 7.–13.4.</a></h2>
+  <p>Kunnanhallitus päätti Kärkölän äänestyspaikoista huhtikuun 2027 eduskuntavaaleissa. Sekä yleinen ennakkoäänestys että vaalipäivän äänestys järjestetään Kärkölän kunnanvirastolla Järvelässä.</p>
+</article><article class="rivi" data-kunta="mantsala" data-aiheet="rakentaminen ymparisto">
+  <p class="meta"><span class="kunta">Mäntsälä</span> · Kunnanhallitus · 23.11.2026</p>
+  <h2><a href="mantsala/2026-11-23-yleiskaava-2050-nahtaville.html">Mäntsälän yleiskaava 2050: tarkistettu ehdotus tulee nähtäville, muistutuksia voi jättää</a></h2>
+  <p>Koko kunnan maankäyttöä vuoteen 2050 ohjaavan yleiskaavan uusi ehdotus asetetaan nähtäville. Nähtävilläolon aikana asukkaat voivat jättää siitä muistutuksia.</p>
+</article><article class="rivi" data-kunta="tuusula" data-aiheet="rakentaminen ymparisto">
+  <p class="meta"><span class="kunta">Tuusula</span> · Kunnanhallitus · 23.11.2026</p>
+  <h2><a href="tuusula/2026-11-23-lahelanpelto-iii-kaavaehdotus.html">Lahelanpelto III:n kaavaehdotus nähtäville, alueelle 136 omakotitonttia</a></h2>
+  <p>Kunnanhallitus päätti asettaa Lahelanpelto III:n asemakaavaehdotuksen nähtäville. Valmistelun mukaan kaava mahdollistaa noin 950 uutta asukasta Lahelaan.</p>
+</article><article class="rivi" data-kunta="tuusula" data-aiheet="rakentaminen">
+  <p class="meta"><span class="kunta">Tuusula</span> · Kunnanhallitus · 23.11.2026</p>
+  <h2><a href="tuusula/2026-11-23-lansi-kolsa-asemakaava-nahtaville.html">Jokelan Länsi-Kolsaan suunnitellaan 33 omakotitonttia, kaavaehdotus nähtäville</a></h2>
+  <p>Kunnanhallitus asetti nähtäville Länsi-Kolsa I -asemakaavaehdotuksen. Ehdotus laajentaisi Jokelan taajaman nykyistä pientaloaluetta, ja alueelle voisi muuttaa noin 200 uutta asukasta.</p>
+</article><article class="rivi" data-kunta="askola" data-aiheet="ymparisto">
+  <p class="meta"><span class="kunta">Askola</span> · Elinympäristölautakunta · 19.11.2026</p>
+  <h2><a href="askola/2026-11-19-vesisuodattimet.html">Askolan vesilaitos asentaa vesisuodattimen vain, jos vesitutkimus löytää ongelman</a></h2>
+  <p>Vesilaitos ei enää asenna vedensuodattimia pelkästä pyynnöstä. Jos tutkimus osoittaa veden olevan kunnossa, tutkimuksen maksaa kiinteistön omistaja.</p>
+</article><article class="rivi" data-kunta="sipoo" data-aiheet="koulut">
+  <p class="meta"><span class="kunta">Sipoo</span> · Koulutusvaliokunta · 18.11.2026</p>
+  <h2><a href="sipoo/2026-11-18-lukkarin-koulu-vaistotilat.html">Lukkarin koulu pysyy väistötiloissa myös lukuvuonna 2027–2028</a></h2>
+  <p>Lukkarin koulun oppilaat opiskelevat nykyisissä väistötiloissa vielä seuraavankin lukuvuoden. Koulun pysyvästä paikasta päätetään myöhemmin erikseen.</p>
+</article><article class="rivi" data-kunta="tuusula" data-aiheet="talous rakentaminen">
+  <p class="meta"><span class="kunta">Tuusula</span> · Vesihuoltoliikelaitoksen johtokunta · 18.11.2026</p>
+  <h2><a href="tuusula/2026-11-18-tuusulan-veden-hinnasto-2027.html">Tuusulan Veden pientalojen liittymismaksut laskevat, kun huleveden liittymismaksu poistuu</a></h2>
+  <p>Tuusulan Veden uusi hinnasto tulee voimaan 1.1.2027, ja siitä poistuu huleveden liittymismaksu, koska hulevesistä vastaa 1.4.2026 alkaen kunta. Osa palvelumaksuista nousee.</p>
+</article><article class="rivi" data-kunta="nurmijarvi" data-aiheet="koulut">
+  <p class="meta"><span class="kunta">Nurmijärvi</span> · Sivistyslautakunta · 17.11.2026</p>
+  <h2><a href="nurmijarvi/2026-11-17-oppilaaksiottoalueet.html">Nurmijärvi luopuu alakoulujen lukituista oppilaaksiottoalueista vuoden 2027 alusta</a></h2>
+  <p>Koko kunta on 1.1.2027 alkaen yksi oppilaaksiottoalue. Lähikoulu ja eskaripaikka osoitetaan kaikille samoilla periaatteilla, mutta vapaata kouluvalintaa muutos ei tarkoita.</p>
+</article><article class="rivi" data-kunta="sipoo" data-aiheet="koulut">
+  <p class="meta"><span class="kunta">Sipoo</span> · Varhaiskasvatusvaliokunta · 17.11.2026</p>
+  <h2><a href="sipoo/2026-11-17-esiopetuspaikat-2027-2028.html">Lukkarin ja Sipoonjoen eskarit pysyvät väistötiloissa myös syksyllä 2027</a></h2>
+  <p>Sipoo päätti, missä esiopetusta järjestetään lukuvuonna 2027–2028. Lukkarin koulun sisäilmaongelmien vuoksi Lukkarin ja Sipoonjoen esiopetus jatkaa muissa kouluissa.</p>
+</article><article class="rivi" data-kunta="jarvenpaa" data-aiheet="rakentaminen">
+  <p class="meta"><span class="kunta">Järvenpää</span> · Kaupunginvaltuusto · 16.11.2026</p>
+  <h2><a href="jarvenpaa/2026-11-16-jyk-urheilukadun-pohjoispuolen-asemakaava.html">Vanhan yhteiskoulun tontille ja pallokentälle saa rakentaa kerrostaloja</a></h2>
+  <p>Valtuusto hyväksyi asemakaavan muutoksen, jonka mukaan Urheilukadun pohjoispuolelle entiselle Järvenpään yhteiskoulun tontille ja viereiselle pallokentälle voi rakentaa kerrostaloja.</p>
+</article><article class="rivi" data-kunta="jarvenpaa" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Järvenpää</span> · Kaupunginvaltuusto · 16.11.2026</p>
+  <h2><a href="jarvenpaa/2026-11-16-veroprosentit-2027.html">Järvenpään kunnallisvero pysyy 7,8 prosentissa, kiinteistöveroprosentit ennallaan</a></h2>
+  <p>Valtuusto päätti, että Järvenpään tuloveroprosentti on 7,8 vuonna 2027. Valmistelun mukaan se on sama kuin vuonna 2026, ja myös kiinteistöveroprosentit pysyvät ennallaan.</p>
+</article><article class="rivi" data-kunta="mantsala" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Mäntsälä</span> · Kunnanvaltuusto · 16.11.2026</p>
+  <h2><a href="mantsala/2026-11-16-veroprosentit-2027.html">Mäntsälän kunnallisvero ja kiinteistöveroprosentit pysyvät ennallaan vuonna 2027</a></h2>
+  <p>Mäntsälän kunnallisvero on vuonna 2027 edelleen 8,3 prosenttia. Myös kaikki kiinteistöveroprosentit pysyvät vuoden 2026 tasolla.</p>
+</article><article class="rivi" data-kunta="orimattila" data-aiheet="rakentaminen">
+  <p class="meta"><span class="kunta">Orimattila</span> · Kaupunginvaltuusto · 16.11.2026</p>
+  <h2><a href="orimattila/2026-11-16-kaavoitusohjelma-2027-2031.html">Kaavoitusohjelmaan uudet kaavahankkeet Pennalan asuintonteille ja keskustan Purotielle</a></h2>
+  <p>Valtuusto hyväksyi kaavoituskatsauksen 2026 ja kaavoitusohjelman vuosille 2027–2031. Ohjelmaan otettiin kaksi uutta kaavahanketta: uusien asuintonttien kaavoitus Pennalaan ja kaavamuutos keskustan Purotien rakentamattomille tonteille.</p>
+</article><article class="rivi" data-kunta="orimattila" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Orimattila</span> · Kaupunginvaltuusto · 16.11.2026</p>
+  <h2><a href="orimattila/2026-11-16-veroprosentit-2027.html">Kunnallisveroprosentti ja kiinteistöveroprosentit pysyvät vuonna 2027 ennallaan</a></h2>
+  <p>Tuloveroprosentti on vuonna 2027 edelleen 8,70. Valtuustossa esitettiin veron laskemista 8,50 prosenttiin, mutta esitys hävisi äänestyksessä.</p>
+</article><article class="rivi" data-kunta="orimattila" data-aiheet="rakentaminen talous">
+  <p class="meta"><span class="kunta">Orimattila</span> · Kaupunginvaltuusto · 16.11.2026</p>
+  <h2><a href="orimattila/2026-11-16-vesiliittymien-tuki-paattyy.html">Kaupungin tuki uusien asuinalueiden vesiliittymiin päättyy vuoden 2027 alussa</a></h2>
+  <p>Orimattila on tukenut Orimattilan Vesi Oy:tä siltä osin kuin liittymismaksut uusilla asemakaavoitetuilla asuinalueilla ylittävät tietyt rajat. Valtuusto päätti, että tukea ei myönnetä enää 1.1.2027 alkaen.</p>
+</article><article class="rivi" data-kunta="riihimaki" data-aiheet="rakentaminen">
+  <p class="meta"><span class="kunta">Riihimäki</span> · Kaupunginhallitus · 16.11.2026</p>
+  <h2><a href="riihimaki/2026-11-16-rakennusjarjestysehdotus-nahtavilla.html">Riihimäen uuden rakennusjärjestyksen ehdotus nähtävillä 21.12.2026 asti</a></h2>
+  <p>Kaupunginhallitus asetti Riihimäen uuden rakennusjärjestyksen ehdotuksen julkisesti nähtäville 19.11.–21.12.2026. Ehdotuksesta pyydetään samalla lausunnot.</p>
+</article><article class="rivi" data-kunta="sipoo" data-aiheet="vapaa-aika">
+  <p class="meta"><span class="kunta">Sipoo</span> · Valtuusto · 16.11.2026</p>
+  <h2><a href="sipoo/2026-11-16-liukuesteet-yli-70-vuotiaille.html">Sipoo ei jaa maksuttomia kenkien liukuesteitä yli 70-vuotiaille</a></h2>
+  <p>Valtuustoaloitteessa esitettiin, että kunta antaisi yli 70-vuotiaille sipoolaisille maksuttomat liukuesteet. Kunnan mukaan liukuesteiden jakaminen kuuluu hyvinvointialueelle, eikä kunta ryhdy jakamaan niitä.</p>
+</article><article class="rivi" data-kunta="sipoo" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Sipoo</span> · Valtuusto · 16.11.2026</p>
+  <h2><a href="sipoo/2026-11-16-veroprosentit-2027.html">Sipoon kiinteistöverot nousevat vuonna 2027, tulovero pysyy ennallaan</a></h2>
+  <p>Valtuusto nosti useimpia kiinteistöveroprosentteja 0,05 prosenttiyksikköä äänin 22–20. Tuloveroprosentti on ensi vuonna edelleen 6,8.</p>
+</article><article class="rivi" data-kunta="askola" data-aiheet="rakentaminen">
+  <p class="meta"><span class="kunta">Askola</span> · Kunnanvaltuusto · 11.11.2026</p>
+  <h2><a href="askola/2026-11-11-amisto-vanha-lukio-asemakaava.html">Vanhan lukion ja entisen ammattikoulun alueelle sallitaan liiketiloja ja asuntoja</a></h2>
+  <p>Valtuusto hyväksyi asemakaavan muutoksen, jolla Askolan vanhan lukion ja entisen ammattikoulun kortteleita voidaan käyttää muuhunkin kuin opetukseen. Alueelle saa jatkossa sijoittaa liiketiloja, asuntoja ja palveluasumista.</p>
+</article><article class="rivi" data-kunta="askola" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Askola</span> · Kunnanvaltuusto · 11.11.2026</p>
+  <h2><a href="askola/2026-11-11-veroprosentit-2027.html">Askolan kunnallisvero ja kiinteistöverot pysyvät ensi vuonna ennallaan</a></h2>
+  <p>Tuloveroprosentti on vuonna 2027 edelleen 9,2. Valtuustossa esitettiin myös korotusta 9,9 prosenttiin, mutta se hävisi äänestyksessä.</p>
+</article><article class="rivi" data-kunta="nurmijarvi" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Nurmijärvi</span> · Valtuusto · 11.11.2026</p>
+  <h2><a href="nurmijarvi/2026-11-11-veroprosentit-2027.html">Kunnallisveroprosentti ja kiinteistöveroprosentit pysyvät ennallaan vuonna 2027</a></h2>
+  <p>Valtuusto päätti, että Nurmijärven tuloveroprosentti on vuonna 2027 edelleen 7,90 prosenttia. Myös kiinteistöveroprosentit pysyvät vuoden 2026 tasolla.</p>
+</article><article class="rivi" data-kunta="porvoo" data-aiheet="rakentaminen">
+  <p class="meta"><span class="kunta">Porvoo</span> · Kaupunginvaltuusto · 11.11.2026</p>
+  <h2><a href="porvoo/2026-11-11-uusi-rakennusjarjestys.html">Porvoon uusi rakennusjärjestys voimaan 1.1.2027</a></h2>
+  <p>Valtuusto hyväksyi Porvoolle uuden rakennusjärjestyksen. Se korvaa vuonna 2007 hyväksytyn rakennusjärjestyksen ja tulee voimaan 1.1.2027, vaikka päätöksestä valitettaisiin.</p>
+</article><article class="rivi" data-kunta="porvoo" data-aiheet="talous rakentaminen">
+  <p class="meta"><span class="kunta">Porvoo</span> · Kaupunginvaltuusto · 11.11.2026</p>
+  <h2><a href="porvoo/2026-11-11-veroprosentit-2027.html">Porvoon kunnallisvero 7,1 % vuonna 2027, rakentamattomien tonttien vero nousee</a></h2>
+  <p>Valtuusto vahvisti Porvoon tuloveroprosentiksi 7,1 vuodelle 2027. Rakentamattoman rakennuspaikan kiinteistöveroksi tulee 4,00 prosenttia, muihin kiinteistöveroihin ei tehty muutoksia.</p>
+</article><article class="rivi" data-kunta="orimattila" data-aiheet="vapaa-aika talous">
+  <p class="meta"><span class="kunta">Orimattila</span> · Sivistysvaliokunta · 10.11.2026</p>
+  <h2><a href="orimattila/2026-11-10-liikuntatilojen-hinnasto-2027.html">Liikuntatilojen vuokrat nousevat yleisesti 6 %, paikallisten yksilöhinnat eivät nouse</a></h2>
+  <p>Orimattilan liikuntatilojen ja -toiminnan uusi hinnasto tulee voimaan 1.1.2027. Paikallisten yksilöhinnat eivät nouse, mutta tila- ja kenttävuokriin tulee yleisesti 6 prosentin korotus.</p>
+</article><article class="rivi" data-kunta="orimattila" data-aiheet="koulut">
+  <p class="meta"><span class="kunta">Orimattila</span> · Sivistysvaliokunta · 10.11.2026</p>
+  <h2><a href="orimattila/2026-11-10-lumate-luokka-erkon-yhteiskouluun.html">Erkon yhteiskouluun Lumate-linja yläkoulun 7.–9. luokille elokuusta 2027</a></h2>
+  <p>Sivistysvaliokunta päätti perustaa Erkon yhteiskouluun luonnontieteisiin, matematiikkaan, teknologiaan ja taiteeseen painottuvan Lumate-linjan vuosiluokille 7–9. Luokalle haetaan kuudennen luokan keväällä.</p>
+</article><article class="rivi" data-kunta="orimattila" data-aiheet="vapaa-aika">
+  <p class="meta"><span class="kunta">Orimattila</span> · Sivistysvaliokunta · 10.11.2026</p>
+  <h2><a href="orimattila/2026-11-10-mallusjoen-luistelujaa-ja-ladut.html">Kaupunki lopettaa Mallusjoen luistelujään ja latujen ylläpidon Järvikunnan koululla</a></h2>
+  <p>Kaupunki on myynyt Mallusjoen kylässä sijaitsevan entisen Järvikunnan koulun. Siksi kaupunki lopettaa koulun yhteydessä olleen luistelujään ja koulun pihapiiristä lähtevien latujen ylläpidon.</p>
+</article><article class="rivi" data-kunta="hyvinkaa" data-aiheet="koulut">
+  <p class="meta"><span class="kunta">Hyvinkää</span> · Kaupunginvaltuusto · 9.11.2026</p>
+  <h2><a href="hyvinkaa/2026-11-09-ridasjarven-koulu-jatkaa.html">Ridasjärven koulu jatkaa, valtuusto hylkäsi lakkauttamisen äänin 26–24</a></h2>
+  <p>Kaupunginhallitus esitti, että Ridasjärven koulun ja päiväkodin toiminnasta luovutaan 1.8.2027. Valtuusto päätti äänestyksen jälkeen, että koulu jatkaa, kunnes oppilasmäärä alittaa 30 tai koulu tarvitsee mittavan remontin tai peruskorjauksen.</p>
+</article><article class="rivi" data-kunta="hyvinkaa" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Hyvinkää</span> · Kaupunginvaltuusto · 9.11.2026</p>
+  <h2><a href="hyvinkaa/2026-11-09-sairaalanmaen-osakkeet-husille.html">Hyvinkää myy sairaala-alueen kiinteistöyhtiön osakkeensa HUSille, hinta-arvio 17 miljoonaa</a></h2>
+  <p>Valtuusto hyväksyi, että kaupunki myy osakkeensa Kiinteistö Oy Hyvinkään Sairaalanmäestä HUS-yhtymälle. Valmistelun mukaan lopullisen kauppahinnan arvioidaan olevan noin 17 miljoonaa euroa.</p>
+</article><article class="rivi" data-kunta="hyvinkaa" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Hyvinkää</span> · Kaupunginvaltuusto · 9.11.2026</p>
+  <h2><a href="hyvinkaa/2026-11-09-veroprosentit-2027.html">Hyvinkään kunnallisvero pysyy 7,7 prosentissa, myös kiinteistöverot ennallaan</a></h2>
+  <p>Valtuusto vahvisti Hyvinkään tuloveroprosentiksi 7,7 vuodelle 2027, saman kuin vuonna 2026. Esitys kiinteistöverojen laskemisesta hävisi äänin 45–6.</p>
+</article><article class="rivi" data-kunta="karkola" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Kärkölä</span> · Kunnanvaltuusto · 9.11.2026</p>
+  <h2><a href="karkola/2026-11-09-veroprosentit-2027.html">Kärkölän kunnallisvero pysyy 9,4 prosentissa, valtuusto hylkäsi alennuksen äänin 12–11</a></h2>
+  <p>Kunnanhallitus esitti Kärkölän tuloveroprosentin laskemista 9,4:stä 9,3:een. Valtuusto päätti nimenhuutoäänestyksessä äänin 12–11 pitää veroprosentin ennallaan.</p>
+</article><article class="rivi" data-kunta="riihimaki" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Riihimäki</span> · Kaupunginvaltuusto · 9.11.2026</p>
+  <h2><a href="riihimaki/2026-11-09-tulovero-nousee-8-3.html">Riihimäen kunnallisvero nousee 7,9:stä 8,3 prosenttiin vuonna 2027</a></h2>
+  <p>Valtuusto päätti nostaa Riihimäen tuloveroprosentin 8,3:een vuodelle 2027. Ehdotus veron pitämisestä 7,9 prosentissa hävisi äänestyksessä 25–16.</p>
+</article><article class="rivi" data-kunta="tuusula" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Tuusula</span> · Valtuusto · 9.11.2026</p>
+  <h2><a href="tuusula/2026-11-09-veroprosentit-2027.html">Tuusulan kunnallisvero 7,30 % vuonna 2027, veroprosentteja ei nosteta</a></h2>
+  <p>Valtuusto vahvisti Tuusulan tuloveroprosentiksi 7,30 vuodelle 2027. Valtuustossa esitettiin veron nostamista 7,5 prosenttiin, mutta esitys hävisi äänestyksessä 35–16.</p>
+</article><article class="rivi" data-kunta="porvoo" data-aiheet="liikenne">
+  <p class="meta"><span class="kunta">Porvoo</span> · Kaupunkikehityslautakunta · 3.11.2026</p>
+  <h2><a href="porvoo/2026-11-03-maksuton-lauantaipysakointi.html">Pysäköinti on Porvoossa maksutonta joulukuun lauantaina 19.12.</a></h2>
+  <p>Kaupunkikehityslautakunta päätti, että pysäköinti kaupungin maksullisilla paikoilla on maksutonta joulunavauksen lauantaina 28.11. ja joulukuun lauantaisin. Viimeinen maksuton lauantai on 19.12.2026.</p>
+</article><article class="rivi" data-kunta="hyvinkaa" data-aiheet="liikenne">
+  <p class="meta"><span class="kunta">Hyvinkää</span> · Kaupunginhallitus · 2.11.2026</p>
+  <h2><a href="hyvinkaa/2026-11-02-maksullinen-pysakointi-hangonsilta.html">Hangonsillan uusi pysäköintihalli tulee maksulliseksi, Areenan kävijöille 1,5 euroa tunti</a></h2>
+  <p>Kaupunginhallitus päätti periä maksuja Hangonsillan uudessa pysäköintihallissa viimeistään Hyvinkää Areenan käyttöönoton yhteydessä. Samalla se päätti, että kaupunki voi jatkossa tapauskohtaisesti periä pysäköintimaksuja muillakin yleisillä pysäköintialueilla, jos kaupunginhallitus päättää siitä erikseen.</p>
+</article><article class="rivi" data-kunta="porvoo" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Porvoo</span> · Kaupunginhallitus · 2.11.2026</p>
+  <h2><a href="porvoo/2026-11-02-keskuspelastusasema-myydaan.html">Porvoon keskuspelastusasema myydään hyvinvointialueelle 6,4 miljoonalla eurolla</a></h2>
+  <p>Kaupunginhallitus päätti myydä Ruiskumestarinkadulla sijaitsevan keskuspelastusaseman rakennuksen Itä-Uudenmaan hyvinvointialueelle. Tontti vuokrataan hyvinvointialueelle 30 vuodeksi.</p>
+</article><article class="rivi" data-kunta="riihimaki" data-aiheet="talous ymparisto">
+  <p class="meta"><span class="kunta">Riihimäki</span> · Kaupunginhallitus · 2.11.2026</p>
+  <h2><a href="riihimaki/2026-11-02-riihimaen-veden-yhtiottamisen-esiselvitys.html">Riihimäen Vedestä yhtiöittämisen esiselvitys – johtokunta esittää myös Hyvinkää-selvitystä</a></h2>
+  <p>Kaupunginhallitus päätti, että Riihimäen vesihuoltoliikelaitoksen yhtiöittämisestä laaditaan esiselvitys. Vesihuoltoliikelaitoksen johtokunta on lisäksi esittänyt kaupunginhallitukselle selvitystä Hyvinkään ja Riihimäen vesilaitosten yhdistämisestä.</p>
+</article><article class="rivi" data-kunta="riihimaki" data-aiheet="vapaa-aika">
+  <p class="meta"><span class="kunta">Riihimäki</span> · Sivistyksen ja hyvinvoinnin lautakunta · 28.10.2026</p>
+  <h2><a href="riihimaki/2026-10-28-taidekoulun-kadentaitojen-linja.html">Riihimäen taidekoulu lopettaa aikuisten kädentaitojen linjan elokuussa 2027</a></h2>
+  <p>Sivistyksen ja hyvinvoinnin lautakunta päätti luopua aikuisten kädentaitojen linjasta Riihimäen taidekoululla 1.8.2027 alkaen. Taidekoulun opetus keskittyy sen jälkeen kuvataiteeseen.</p>
+</article><article class="rivi" data-kunta="hyvinkaa" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Hyvinkää</span> · Hyvinkään Veden johtokunta · 27.10.2026</p>
+  <h2><a href="hyvinkaa/2026-10-27-hyvinkaan-veden-hinnasto-2027.html">Hyvinkään Veden perusmaksut muuttuvat, mekaanisen mittarin taloissa vesilasku nousee</a></h2>
+  <p>Hyvinkään Veden uusi hinnasto tulee voimaan 1.1.2027. Veden ja jäteveden käyttömaksut pysyvät ennallaan, mutta perusmaksut määräytyvät jatkossa vain mittarin koon mukaan.</p>
+</article><article class="rivi" data-kunta="mantsala" data-aiheet="koulut liikenne">
+  <p class="meta"><span class="kunta">Mäntsälä</span> · Sivistyslautakunta · 27.10.2026</p>
+  <h2><a href="mantsala/2026-10-27-koulukuljetus-pohjoinen-pikatie.html">Koulukuljetukset muuttuvat Pohjoisen Pikatien ja Orimattilantien risteysalueella</a></h2>
+  <p>Sivistyslautakunta päätti, että Koululiitu-tarkastelun mukaan Pohjoisen Pikatien risteysalue on turvaton koulutie 3. luokan loppuun asti ja osa Orimattilantiestä 4. luokan loppuun asti. Alueen koulukuljetusjärjestelyt muutetaan tämän mukaisiksi.</p>
+</article><article class="rivi" data-kunta="mantsala" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Mäntsälä</span> · Tekninen ja elinvoimalautakunta · 27.10.2026</p>
+  <h2><a href="mantsala/2026-10-27-kunnan-vuokrat-2027.html">Kunnan vuokra-asuntojen ja -tilojen vuokrat nousevat useimmiten 2 prosenttia vuonna 2027</a></h2>
+  <p>Tekninen ja elinvoimalautakunta päätti korottaa kunnan omistamien asuntojen ja toimitilojen vuokria 1.1.2027 alkaen. Useimmissa kohteissa korotus on 2 prosenttia.</p>
+</article><article class="rivi" data-kunta="mantsala" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Mäntsälä</span> · Tekninen ja elinvoimalautakunta · 27.10.2026</p>
+  <h2><a href="mantsala/2026-10-27-toripaikkojen-sahko.html">Toripaikan sähkö maksaa yli viikon varauksissa 20 senttiä kilowattitunnilta vuodesta 2027</a></h2>
+  <p>Mäntsälän toripaikkojen pitkäaikaisvarauksissa sähköstä peritään 1.1.2027 alkaen todellisen kulutuksen mukaan 20 senttiä kilowattitunnilta ilman arvonlisäveroa. Itse toripaikat ovat taksan mukaan maksuttomia.</p>
+</article><article class="rivi" data-kunta="nurmijarvi" data-aiheet="talous">
+  <p class="meta"><span class="kunta">Nurmijärvi</span> · Liikelaitosten johtokunta · 27.10.2026</p>
+  <h2><a href="nurmijarvi/2026-10-27-vesilaskut-vuokra-asunnot.html">Uusissa vuokrasuhteissa vesilasku menee vuoden 2027 alusta kiinteistön omistajalle</a></h2>
+  <p>Nurmijärven Vesi lähettää 1.1.2027 alkaen kuluttaja-asiakkaiden vesilaskut kiinteistön omistajalle. Muutos koskee vain vuokrasuhteita, jotka alkavat 1.1.2027 tai sen jälkeen.</p>
+</article><article class="rivi" data-kunta="orimattila" data-aiheet="ymparisto rakentaminen">
+  <p class="meta"><span class="kunta">Orimattila</span> · Kaupunginhallitus · 26.10.2026</p>
+  <h2><a href="orimattila/2026-10-26-metsolan-aurinkovoimala-kaavaehdotus.html">Pennalan Metsolaan suunnitellun aurinkovoimalan kaavaehdotus nähtäville</a></h2>
+  <p>Kaupunginhallitus päätti asettaa nähtäville Metsolan osayleiskaavamuutoksen ehdotuksen. Kaava mahdollistaisi noin 53 hehtaarin aurinkovoimalan Pennalaan datakeskusalueen pohjoispuolelle.</p>
+</article><article class="rivi" data-kunta="orimattila" data-aiheet="rakentaminen ymparisto">
+  <p class="meta"><span class="kunta">Orimattila</span> · Kaupunginhallitus · 26.10.2026</p>
+  <h2><a href="orimattila/2026-10-26-pennala-virenoja-aurinkovoimala-kaava.html">Pennalan ja keskustan väliin suunnitellun aurinkovoimalan kaavaehdotus nähtäville</a></h2>
+  <p>Kaupunginhallitus päätti asettaa nähtäville Pennala-Virenoja osayleiskaavamuutoksen ehdotuksen. Aurinkoenergian tuotantoon varattu alue on pienentynyt luonnoksen 275 hehtaarista noin 163 hehtaariin.</p>
+</article><article class="rivi" data-kunta="sipoo" data-aiheet="liikenne">
+  <p class="meta"><span class="kunta">Sipoo</span> · Kunnanhallitus · 26.10.2026</p>
+  <h2><a href="sipoo/2026-10-26-boxin-liityntapysakointi.html">Boxin liityntäpysäköinti odottaa koko Sipoon selvitystä – maanomistaja ei myy aluetta</a></h2>
+  <p>Kunnanhallitus vastasi kuntalaisaloitteeseen, jossa toivottiin Boxiin yleistä pysäköintialuetta bussilla kulkeville. Kunta aikoo ensin selvittää liityntäpysäköinnin tarpeet koko kunnan alueella.</p>
+</article><article class="rivi" data-kunta="nurmijarvi" data-aiheet="liikenne">
+  <p class="meta"><span class="kunta">Nurmijärvi</span> · Tekninen lautakunta · 22.10.2026</p>
+  <h2><a href="nurmijarvi/2026-10-22-uudet-suojatiet.html">Viisi uutta tai parannettua suojatietä Klaukkalaan, Kirkonkylään ja Rajamäelle</a></h2>
+  <p>Tekninen lautakunta hyväksyi katusuunnitelmat viidelle suojatielle. Klaukkalantielle tulee korotettu suojatie Seurantien liittymään, ja neljän muun suojatien yhteyteen tehdään lyhyet jalankulku- ja pyörätiet.</p>
+</article><article class="rivi" data-kunta="sipoo" data-aiheet="ymparisto liikenne">
+  <p class="meta"><span class="kunta">Sipoo</span> · Rakennus- ja ympäristövaliokunta · 22.10.2026</p>
+  <h2><a href="sipoo/2026-10-22-kito-navarholmen-nopeusrajoitus.html">Sipoo ei puolla veneiden nopeusrajoitusta Kitön ja Navarholmenin välille</a></h2>
+  <p>Traficom pyysi Sipoolta lausuntoa esityksestä, jolla Kitön ja Navarholmenin saarten väliselle vesialueelle tulisi 10 km/h nopeusrajoitus ja aallokon aiheuttamisen kielto. Rakennus- ja ympäristövaliokunta ei puolla esitystä.</p>
+</article><article class="rivi" data-kunta="askola" data-aiheet="liikenne">
+  <p class="meta"><span class="kunta">Askola</span> · Elinympäristölautakunta · 20.10.2026</p>
+  <h2><a href="askola/2026-10-20-makkelin-lohtisten-yksityistie-liikennemerkit.html">Makkelin–Lohtisten yksityistielle väistämis- ja nopeusrajoitusmerkit</a></h2>
+  <p>Elinympäristölautakunta antoi suostumuksen sille, että Makkelin–Lohtisten yksityistielle asetetaan väistämisvelvollisuutta ja nopeusrajoitusta osoittavat liikennemerkit.</p>
+</article><article class="rivi" data-kunta="tuusula" data-aiheet="liikenne talous">
+  <p class="meta"><span class="kunta">Tuusula</span> · Tekninen lautakunta · 20.10.2026</p>
+  <h2><a href="tuusula/2026-10-20-koskensillantien-pysakointilaitos-taksat.html">Hyrylän Koskensillantien pysäköintilaitoksessa pysäköinti maksaa euron tunnissa</a></h2>
+  <p>Tekninen lautakunta päätti Koskensillantien uuden pysäköintilaitoksen taksoista. Lyhytaikainen pysäköinti maksaa 1 euron tunnilta ja enintään 8 euroa vuorokaudessa, kuukausipaikka 70 euroa kuukaudessa.</p>
+</article><article class="rivi" data-kunta="mantsala" data-aiheet="koulut vapaa-aika ymparisto">
+  <p class="meta"><span class="kunta">Mäntsälä</span> · Kunnanvaltuusto · 27.4.2026</p>
+  <h2><a href="mantsala/2026-04-27-valtuustoaloitteet-2025.html">Näin vuoden 2025 valtuustoaloitteet etenivät: ampumaurheilukeskukselle työryhmä</a></h2>
+  <p>Kunnanhallitus kokosi valtuustolle tilanteen vuoden 2025 seitsemästä valtuustoaloitteesta. Ampumaurheilukeskusta koskevan aloitteen pohjalta perustettiin työryhmä, mutta Luontokunnat-verkostoon kunta ei liity.</p>
+</article><article class="rivi" data-kunta="mantsala" data-aiheet="ymparisto talous">
+  <p class="meta"><span class="kunta">Mäntsälä</span> · Kunnanhallitus · 22.9.2025</p>
+  <h2><a href="mantsala/2025-09-22-ymparistokeskuksen-maksut.html">Mäntsälä vaatii ympäristölupien käsittelyä nopeammaksi – maksu ympäristökeskukselle nousee</a></h2>
+  <p>Mäntsälä vaatii, että ympäristöluvan hakija saa tietää, milloin päätös on tulossa. Kunnan maksu ympäristökeskukselle nousee vuonna 2026.</p>
 </article></div>
+  <button class="nappi lisaa" hidden>Näytä lisää</button>
   <p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>
 </section>
 <section class="tulossa-linkit">

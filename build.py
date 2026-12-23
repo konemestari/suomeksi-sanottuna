@@ -212,7 +212,7 @@ SIVUKARTTA = []  # (url, lastmod)
 
 
 def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi="website", aktiivinen=None,
-         kuva="jako.png", jsonld=None, lastmod=None):
+         palkki=True, kuva="jako.png", jsonld=None, lastmod=None):
     SIVUKARTTA.append((url, lastmod))
     ld = f'\n<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     return f"""<!DOCTYPE html>
@@ -233,13 +233,17 @@ def sivu(otsikko, sisalto, juuri, kuvaus=TAGLINE, url=BASE_URL + "/", og_tyyppi=
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{esc(url)}">{ld}
+<script>try{{var k=localStorage.getItem("ss-koko");if(k)document.documentElement.dataset.koko=k}}catch(e){{}}</script>
 <link rel="stylesheet" href="{juuri}tyyli.css">
 </head>
 <body>
 <header class="ylapalkki">
   <a class="logo" href="{juuri}index.html">Suomeksi <span>sanottuna</span></a>
+  <details class="tekstikoko"><summary aria-label="Tekstin koko">Aa</summary>
+    <div class="tk-paneeli" role="group" aria-label="Tekstin koko"><button type="button" data-koko="pieni">Pieni</button><button type="button" data-koko="">Normaali</button><button type="button" data-koko="suuri">Suuri</button></div>
+  </details>
   <p class="tagline">{TAGLINE}</p>
-  {kuntapalkki(juuri, aktiivinen)}
+  {kuntapalkki(juuri, aktiivinen) if palkki else ""}
 </header>
 <main>
 {sisalto}
@@ -268,6 +272,15 @@ def rivi(n, kunnat, aiheet, juuri):
 
 def lyhyt_toimielin(t):
     return "Viranhaltija" if "viranhaltija" in t.lower() else t
+
+
+def lisaa_kunnasta(n, omat, k):
+    muut = [m for m in omat if m["id"] != n["id"]][:3]
+    if not muut:
+        return ""
+    lista = "".join(f'<li><a href="{m["id"]}.html">{esc(m["otsikko"])}</a> <span>{pvm_lyhyt(m["pvm"])}</span></li>' for m in muut)
+    return f'''<section class="lue-lisaa"><h2 class="osio">Lisää päätöksiä: {esc(k["nimi"])}</h2><ul>{lista}</ul>
+<p><a href="index.html">Kaikki jutut</a> · <a href="tulossa.html">Tulossa päätettäväksi</a></p></section>'''
 
 
 def aihenapit(aiheet_lista):
@@ -319,14 +332,16 @@ def main():
     rajaus = f"Mukana on {len(KUNNAT)} kuntaa" + (f" {mk_teksti}" if mk_teksti else "") + ". Uusia kuntia lisätään."
     etusivu = f"""<section class="alku">
   <h1>Mitä kunnassasi päätettiin?</h1>
-  <p>Kuntien päätökset ovat julkisia, mutta pöytäkirjoja on vaikea lukea. Täällä ne kerrotaan suomeksi sanottuna – ja aina myös se, mitä päätös tarkoittaa sinulle. <a href="paatoksenteko.html">Miten kunnassa päätetään?</a></p>
-  <p class="rajaus"><strong>{rajaus}</strong></p>
-  <p class="oma-kunta" hidden>Näytetään kuntasi <strong></strong> uutiset. <button class="linkkinappi" data-unohda>Näytä kaikki kunnat</button></p>
+  <div class="esittely"><p>Kuntien päätökset ovat julkisia, mutta pöytäkirjoja on vaikea lukea. Täällä kerrotaan selkeästi, mitä päätettiin ja mitä se tarkoittaa sinulle.</p></div>
+  {kuntapalkki("", "")}
+  <p class="rajaus">{rajaus}</p>
+  <a class="tulossa-laatikko oma-kunta" hidden href="#"><strong>Tulossa päätettäväksi</strong><span>Mistä <b></b> päättää seuraavaksi →</span></a>
 </section>
 <section>
   <h2 class="osio">Uusimmat</h2>
   {aihenapit(aiheet_lista)}
-  <div class="lista">{''.join(rivi(n, kunnat, aiheet, '') for n in nostot[:30])}</div>
+  <div class="lista">{''.join(rivi(n, kunnat, aiheet, '') for n in nostot)}</div>
+  <button class="nappi lisaa" hidden>Näytä lisää</button>
   <p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>
 </section>
 <section class="tulossa-linkit">
@@ -334,7 +349,7 @@ def main():
   <p>Mistä kunnassasi päätetään seuraavaksi? Tulevat asiat on koottu kunnittain.</p>
   <nav class="kuntalista">{''.join(f'<a class="kuntanappi" href="{k["slug"]}/tulossa.html">{esc(k["nimi"])}</a>' for k in KUNNAT)}</nav>
 </section>"""
-    (OUT / "index.html").write_text(sivu(f"{SITE_NAME} – {TAGLINE}", etusivu, "", aktiivinen="",
+    (OUT / "index.html").write_text(sivu(f"{SITE_NAME} – {TAGLINE}", etusivu, "", aktiivinen="", palkki=False,
          kuvaus=f"{luettelo([k['genetiivi'] for k in KUNNAT])} kuntien päätökset selkeästi: mitä päätettiin ja mitä se tarkoittaa asukkaalle.",
          jsonld={"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME,
                  "url": BASE_URL + "/", "inLanguage": "fi", "description": TAGLINE}), encoding="utf-8")
@@ -396,6 +411,7 @@ def main():
   <section class="lahteet"><h2>Lähteet</h2><ul>{lahteet}</ul></section>
   {palautelomake(url, n['otsikko'])}
 </article>
+{lisaa_kunnasta(n, omat, k)}
 {sanasto_data(kaytetyt)}"""
             (kansio / f"{n['id']}.html").write_text(
                 sivu(f"{k['nimi']}: {n['otsikko']}", juttu, "../", n["ingressi"], url, "article", aktiivinen=k["slug"],
