@@ -1,58 +1,14 @@
 [
   {
-    "pvm": "2026-12-09",
-    "toimielin": "Kaupunginvaltuusto",
-    "aiheet": [
-      "talous"
-    ],
-    "otsikko": "Loviisan talousarvio vuodelle 2027",
-    "kuvaus": "Kaupunginhallitus esittää valtuustolle, että se hyväksyy talousarvion ja taloussuunnitelman vuosille 2027–2029. Talousarvioon liitetään luettelo vuoden 2027 tuottavuusohjelman toimista sekä vanhusneuvoston ja vammaisneuvoston lausunnot.",
-    "url": "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-4",
-    "lahde_otsikko": "Talousarvio ja taloussuunnitelma 2027–2029"
-  },
-  {
-    "pvm": "2026-12-09",
-    "toimielin": "Kaupunginvaltuusto",
+    "pvm": "2026-12-16",
+    "toimielin": "Sivistyslautakunta",
     "aiheet": [
       "koulut",
       "talous"
     ],
-    "otsikko": "Rahaa päiväkotihankkeista koulujen korjauksiin",
-    "kuvaus": "Ehdotuksen mukaan Loviisan Helmen päiväkotihankkeen määrärahaa vähennetään 850 000 eurolla ja Määrlahden päiväkodin ikkunasaneerauksen määrärahaa 100 000 eurolla. Siirron jälkeen Generalshagens skolanin korjaukseen olisi vuonna 2026 käytettävissä 2 450 000 euroa ja Isnäsin koulukeskuksen korjaukseen 1 300 000 euroa.",
-    "url": "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-7",
-    "lahde_otsikko": "Määrärahasiirto Loviisan Helmen päiväkotihankkeelta ja Määrlahden ikkunasaneerauksesta Generalshagens skolan ja Isnäsin koulukeskuksen korjaushankkeille"
-  },
-  {
-    "pvm": "2026-12-09",
-    "toimielin": "Kaupunginvaltuusto",
-    "aiheet": [
-      "vapaa-aika"
-    ],
-    "otsikko": "Uuden ampumaradan paikka: vastaus valtuustoaloitteisiin",
-    "kuvaus": "Valtuutetut ovat ehdottaneet, että kaupunki nopeuttaa korvaavan ampumaradan paikan etsimistä yhdessä Loviisan Ampumaseuran kanssa. Ehdotuksen mukaan valtuusto merkitsee tiedoksi teknisen lautakunnan vastauksen ja toteaa, että aloite johtaa toimenpiteisiin. Valmistelussa vaihtoehtoina mainitaan Vanhakylän ja Lurensin alueet.",
-    "url": "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-8",
-    "lahde_otsikko": "Loviisan ampumarataa koskeva valtuustoaloite"
-  },
-  {
-    "pvm": "2026-12-16",
-    "toimielin": "Sivistyslautakunta",
-    "aiheet": [
-      "koulut"
-    ],
-    "otsikko": "Koskenkylän päiväkoti: peruskorjaus ja laajennus vai uusi rakennus?",
-    "kuvaus": "Ehdotuksen mukaan lautakunta hyväksyy Koskenkylän varhaiskasvatuksen tarveselvityksen jatkosuunnittelun pohjaksi. Seuraavaksi laaditaan hankesuunnitelma, jossa verrataan nykyisen päiväkodin peruskorjausta ja laajennusta sekä uuden päiväkodin rakentamista.",
-    "url": "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-5",
-    "lahde_otsikko": "Koskenkylän varhaiskasvatuksen tarveselvityksen hyväksyminen"
-  },
-  {
-    "pvm": "2026-12-16",
-    "toimielin": "Sivistyslautakunta",
-    "aiheet": [
-      "koulut"
-    ],
-    "otsikko": "Iltapäivätoimintaa kolmasluokkalaisille?",
-    "kuvaus": "Valtuustoaloitteessa on ehdotettu iltapäivätoimintaa myös kolmannen luokan oppilaille. Ehdotuksen mukaan lautakunta toteaa, että toiminnalle on kysyntää, mutta kaupungin nykyisessä taloustilanteessa sitä ei ole edellytyksiä laajentaa yleisesti kolmasluokkalaisille.",
-    "url": "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-10",
-    "lahde_otsikko": "Iltapäivähoitoa kolmosluokkalaisille, valtuustoaloite"
+    "otsikko": "Koulujen ja päiväkotien ruokatarvikkeiden hankinta 2028–2031",
+    "kuvaus": "Ehdotuksen mukaan Loviisa liittyy Hansel Oy:n yhteishankintaan, josta ostetaan elintarvikkeita koulujen ja varhaiskasvatuksen ruokapalveluihin. Hankinnan arvioitu kokonaisarvo on 2,6 miljoonaa euroa, ja mukaan pitää liittyä viimeistään 15.2.2027. Asia pantiin pöydälle 16.12.2026.",
+    "url": "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-11",
+    "lahde_otsikko": "Liittyminen Hansel Oy:n Kuntien elintarvikkeet 2027–2032 -yhteishankintaan"
   }
 ]

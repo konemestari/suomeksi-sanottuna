@@ -2064,6 +2064,69 @@
    "pvm": "2026-12-02",
    "toimielin": "Kulttuuri- ja hyvinvointilautakunta",
    "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "mantsala",
+   "id": "2026547",
+   "pvm": "2026-12-15",
+   "toimielin": "Hyvinvointilautakunta",
+   "kasitelty": "2026-12-23"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261190",
+   "pvm": "2026-12-14",
+   "toimielin": "Valtuusto",
+   "kasitelty": "2026-12-23"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261192",
+   "pvm": "2026-12-09",
+   "toimielin": "Vanhusneuvosto ⁄ Äldrerådet",
+   "kasitelty": "2026-12-23"
+  },
+  {
+   "kunta": "orimattila",
+   "id": "EECA0490XF8E7X40F1XBFA8X9B0B192907D3",
+   "pvm": "2026-12-14",
+   "toimielin": "Tarkastuslautakunta",
+   "kasitelty": "2026-12-23"
+  },
+  {
+   "kunta": "hyvinkaa",
+   "id": "14365",
+   "pvm": "2026-12-21",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-23"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunginhallitus/Kokous_21122026",
+   "pvm": "2026-12-21",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-23"
+  },
+  {
+   "kunta": "jarvenpaa",
+   "id": "Kaupunginvaltuusto/Kokous_7122026",
+   "pvm": "2026-12-07",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-23"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F",
+   "pvm": "2026-12-09",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-23"
+  },
+  {
+   "kunta": "loviisa",
+   "id": "CB033A61X9A45X414CXBBE0X9D09645A607A",
+   "pvm": "2026-12-16",
+   "toimielin": "Sivistyslautakunta",
+   "kasitelty": "2026-12-23"
   }
  ],
  "taydennys": {

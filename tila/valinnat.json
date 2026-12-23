@@ -2920,5 +2920,986 @@
   "kriteeri": null,
   "syy": "rutiini",
   "lajiteltu": "2026-12-22"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-1": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-2": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-3": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-4": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-5": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-6": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-7": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-8": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-9": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-10": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-11": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "odottaa",
+  "kriteeri": 7,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-12": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "odottaa",
+  "kriteeri": 7,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-13": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026547-14": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-1": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-2": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-3": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-4": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-5": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-6": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-7": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-8": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-9": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-10": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-11": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-12": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-13": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-14": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261190-15": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-14",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261192-1": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-09",
+  "toimielin": "Vanhusneuvosto ⁄ Äldrerådet",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=EECA0490XF8E7X40F1XBFA8X9B0B192907D3-1": {
+  "kunta": "orimattila",
+  "pvm": "2026-12-14",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=EECA0490XF8E7X40F1XBFA8X9B0B192907D3-2": {
+  "kunta": "orimattila",
+  "pvm": "2026-12-14",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=EECA0490XF8E7X40F1XBFA8X9B0B192907D3-3": {
+  "kunta": "orimattila",
+  "pvm": "2026-12-14",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=EECA0490XF8E7X40F1XBFA8X9B0B192907D3-4": {
+  "kunta": "orimattila",
+  "pvm": "2026-12-14",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=EECA0490XF8E7X40F1XBFA8X9B0B192907D3-5": {
+  "kunta": "orimattila",
+  "pvm": "2026-12-14",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=EECA0490XF8E7X40F1XBFA8X9B0B192907D3-6": {
+  "kunta": "orimattila",
+  "pvm": "2026-12-14",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=EECA0490XF8E7X40F1XBFA8X9B0B192907D3-7": {
+  "kunta": "orimattila",
+  "pvm": "2026-12-14",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=EECA0490XF8E7X40F1XBFA8X9B0B192907D3-8": {
+  "kunta": "orimattila",
+  "pvm": "2026-12-14",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=EECA0490XF8E7X40F1XBFA8X9B0B192907D3-9": {
+  "kunta": "orimattila",
+  "pvm": "2026-12-14",
+  "toimielin": "Tarkastuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108487": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108489": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108491": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108493": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108495": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108497": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108499": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108501": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108503": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108505": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108527": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108509": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108511": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108513": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108515": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108517": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108519": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108521": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108523": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108525": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108485": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47396/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47397/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47399/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47398/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 7,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47401/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47402/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47400/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47403/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47404/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47405/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47406/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47407/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47408/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47395/16694": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47388/16693": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-07",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47389/16693": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-07",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47386/16693": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-07",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47390/16693": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-07",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47387/16693": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-07",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47391/16693": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-07",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47392/16693": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-07",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47393/16693": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-07",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-1": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-2": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-3": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-4": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-5": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-6": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-7": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-8": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-9": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-10": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-11": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=62C0EEB5X1571X4AD2XA16BX3BD95AEA2B7F-12": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-1": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-2": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-3": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-4": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-5": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-6": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-7": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-8": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-9": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-10": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-11": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "poydalle",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-12": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-13": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-14": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-15": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-16",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-23"
  }
 }
