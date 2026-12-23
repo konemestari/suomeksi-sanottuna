@@ -290,5 +290,21 @@
     "url": "https://www.sipoo.fi/wp-content/uploads/2025/09/Sipoon-kunnan-hallintosaanto-kv-1.9.2025-§-123.pdf"
    }
   ]
+ },
+ {
+  "slug": "elinvoimakeskus",
+  "termi": "Elinvoimakeskus",
+  "selitys": "Valtion alueellinen viranomainen, joka hoitaa muun muassa liikenteeseen, elinkeinoihin ja maaseutuun liittyviä tehtäviä. Elinvoimakeskukset aloittivat 1.1.2026, ja niihin siirtyi suurin osa ELY-keskusten tehtävistä.",
+  "haku": "\\belinvoimakesku\\w*",
+  "lahteet": [
+   {
+    "nimi": "Laki elinvoimakeskuksista sekä Työllisyys-, kehittämis- ja hallintokeskuksesta (531/2025) 1, 2 ja 27 §",
+    "url": "https://www.finlex.fi/api/media/statute/680183/mainPdf/main.pdf"
+   },
+   {
+    "nimi": "ELY-keskusten tiedote 29.12.2025: Elinvoimakeskukset aloittavat toimintansa 1.1.2026",
+    "url": "https://www.sttinfo.fi/tiedote/71712565/elinvoimakeskukset-aloittavat-toimintansa-112026?publisherId=69817869"
+   }
+  ]
  }
 ]

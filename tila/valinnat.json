@@ -37,7 +37,8 @@
   "kriteeri": 3,
   "syy": null,
   "lajiteltu": "2026-12-20",
-  "takautuva": true
+  "takautuva": true,
+  "vaikutusaika": "avoin"
  },
  "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026498-6": {
   "kunta": "mantsala",
@@ -277,7 +278,8 @@
   "kriteeri": 3,
   "syy": null,
   "lajiteltu": "2026-12-20",
-  "takautuva": true
+  "takautuva": true,
+  "vaikutusaika": "avoin"
  },
  "https://jarvenpaa.cloudnc.fi/fi-FI/content/47332/16687": {
   "kunta": "jarvenpaa",
@@ -287,7 +289,8 @@
   "kriteeri": 3,
   "syy": null,
   "lajiteltu": "2026-12-20",
-  "takautuva": true
+  "takautuva": true,
+  "vaikutusaika": "avoin"
  },
  "https://askola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026450-5": {
   "kunta": "askola",
@@ -307,7 +310,8 @@
   "kriteeri": 3,
   "syy": null,
   "lajiteltu": "2026-12-20",
-  "takautuva": true
+  "takautuva": true,
+  "vaikutusaika": "2026-12-28"
  },
  "https://askola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026450-7": {
   "kunta": "askola",
@@ -377,7 +381,8 @@
   "kriteeri": 3,
   "syy": null,
   "lajiteltu": "2026-12-20",
-  "takautuva": true
+  "takautuva": true,
+  "vaikutusaika": "avoin"
  },
  "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261178-14": {
   "kunta": "sipoo",
@@ -497,7 +502,8 @@
   "kriteeri": 3,
   "syy": null,
   "lajiteltu": "2026-12-20",
-  "takautuva": true
+  "takautuva": true,
+  "vaikutusaika": "avoin"
  },
  "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=27F5B763X79DCX4CEBXAB8BXC51D8577A456-8": {
   "kunta": "tuusula",
@@ -1482,7 +1488,8 @@
   "syy": null,
   "lajiteltu": "2026-12-21",
   "takautuva": true,
-  "aloitus": true
+  "aloitus": true,
+  "vaikutusaika": "avoin"
  },
  "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=AB453C0AXA3D0X4BE3X93A2XC2CD694BB8E0-7": {
   "kunta": "loviisa",
@@ -2145,7 +2152,8 @@
   "tila": "odottaa",
   "kriteeri": 3,
   "syy": null,
-  "lajiteltu": "2026-12-22"
+  "lajiteltu": "2026-12-22",
+  "vaikutusaika": "avoin"
  },
  "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=418D7A0DXADBAX44FFXA994X219073F2E1C4-7": {
   "kunta": "tuusula",
@@ -2154,7 +2162,8 @@
   "tila": "odottaa",
   "kriteeri": 3,
   "syy": null,
-  "lajiteltu": "2026-12-22"
+  "lajiteltu": "2026-12-22",
+  "vaikutusaika": "avoin"
  },
  "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=418D7A0DXADBAX44FFXA994X219073F2E1C4-8": {
   "kunta": "tuusula",
@@ -3351,7 +3360,8 @@
   "tila": "odottaa",
   "kriteeri": 3,
   "syy": null,
-  "lajiteltu": "2026-12-23"
+  "lajiteltu": "2026-12-23",
+  "vaikutusaika": "avoin"
  },
  "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108505": {
   "kunta": "hyvinkaa",
