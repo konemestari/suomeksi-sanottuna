@@ -82,5 +82,7 @@ Virhe korjataan heti, kun se huomataan. Juttuun lisätään kenttä `"korjaus"`,
 
 - Esityslistan asukkaalle tärkeät asiat, 1–3 virkettä per asia, otsikko arkikielellä.
 - Puhutaan aina ehdotuksena (”Ehdotuksen mukaan…”, ”Lautakunta päättää…”).
-- Kun pöytäkirja julkaistaan, asia poistetaan listalta, ja jos se täyttää kohdan 2 kriteerit, siitä kirjoitetaan juttu.
+- Kun lopullisen päätöksen pöytäkirja julkaistaan, asia poistetaan listalta, ja jos se täyttää kohdan 2 kriteerit, siitä kirjoitetaan juttu.
 - Pöydälle pantu asia jää listalle, ja sen kuvaukseen lisätään, että asia pantiin pöydälle ja milloin.
+- **Keskeneräinen asia pysyy listalla.** Jos asukkaalle tärkeän asian käsittely jatkuu toisessa toimielimessä, asia palautettiin valmisteluun tai se pantiin pöydälle, se näkyy listalla myös silloin, kun seuraavan kokouksen päivä ei ole tiedossa. Sivulla lukee silloin ”Kokouspäivä ei vielä tiedossa” ja seuraavaksi päättävä toimielin. Kuvauksessa kerrotaan, kuka asiaa viimeksi käsitteli, milloin ja mitä se päätti tai esitti. Seuraava toimielin otetaan lähteestä; sitä ei päätellä. Kokouspäivää ei arvioida.
+- Pelkkä lausunto toiselle toimielimelle ja vähäinen asia eivät kuulu listalle.

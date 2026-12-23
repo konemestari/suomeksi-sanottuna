@@ -58,7 +58,7 @@ Juttuja tehdään vain pöytäkirjoista eli jo tehdyistä päätöksistä, ei es
 
 ## Tulossa päätettäväksi
 
-`content/<kunta>/tulossa.json` – esityslistojen asukkaalle tärkeät asiat. Sivu näyttää tilan päivämäärän mukaan ja piilottaa yli kolme viikkoa vanhat. Kun pöytäkirja julkaistaan, asia poistetaan listalta ja siitä kirjoitetaan juttu.
+`content/<kunta>/tulossa.json` – esityslistojen asukkaalle tärkeät asiat. Sivu näyttää tilan päivämäärän mukaan ja piilottaa yli kolme viikkoa vanhat. Keskeneräisellä asialla on kentän `pvm` sijasta `kasitelty`; se näkyy tekstillä ”Kokouspäivä ei vielä tiedossa”, eikä sitä piiloteta. Kun pöytäkirja julkaistaan, asia poistetaan listalta ja siitä kirjoitetaan juttu.
 
 ## Ennen julkista julkaisua
 

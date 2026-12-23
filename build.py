@@ -194,20 +194,34 @@ def lue_tulossa(slug):
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
 
 
-def tulossa_osio(asiat, kunnat, nayta_kunta):
+def tulossa_tyhja(k):
+    muoto = "kaupunki" if k.get("muoto") == "kaupunki" else "kunta"
+    return f"Uusia asioita ei ole nyt tiedossa. Ne lisätään tänne, kun {muoto} julkaisee seuraavien kokousten esityslistat."
+
+
+def tulossa_osio(asiat, kunnat, nayta_kunta, tyhja):
+    """Asialla on joko "pvm" (kokouspäivä tiedossa) tai "kasitelty" (keskeneräinen, seuraava kokouspäivä ei tiedossa)."""
     if not asiat:
         return ""
     rivit = []
-    for t in sorted(asiat, key=lambda t: t["pvm"]):
+    for t in asiat:
+        if bool(t.get("pvm")) == bool(t.get("kasitelty")):
+            raise SystemExit(f"Tulossa-asialla pitää olla joko pvm tai kasitelty: {t['kunta']}: {t['otsikko']}")
+    # Ensin asiat, joiden kokouspäivä tiedetään, sitten keskeneräiset viimeksi käsitellystä alkaen.
+    paivatyt = sorted((t for t in asiat if t.get("pvm")), key=lambda t: t["pvm"])
+    kesken = sorted((t for t in asiat if not t.get("pvm")), key=lambda t: t["kasitelty"], reverse=True)
+    for t in paivatyt + kesken:
+        tila = pvm_lyhyt(t["pvm"]) if t.get("pvm") else "Kokouspäivä ei vielä tiedossa"
+        seuraavaksi = "" if t.get("pvm") else "Seuraavaksi: "
         kunta = f'<span class="kunta">{esc(kunnat[t["kunta"]]["nimi"])}</span> · ' if nayta_kunta else ""
-        rivit.append(f"""<article class="rivi tulossa-rivi" data-kunta="{t['kunta']}" data-aiheet="{' '.join(t.get('aiheet', []))}" data-pvm="{t['pvm']}">
-  <p class="meta">{kunta}{esc(t['toimielin'])} · <span class="tila">{pvm_lyhyt(t['pvm'])}</span></p>
+        rivit.append(f"""<article class="rivi tulossa-rivi" data-kunta="{t['kunta']}" data-aiheet="{' '.join(t.get('aiheet', []))}" data-pvm="{t.get('pvm', '')}">
+  <p class="meta">{kunta}{seuraavaksi}{esc(t['toimielin'])} · <span class="tila">{tila}</span></p>
   <h3><a href="{esc(t['url'])}">{esc(t['otsikko'])}</a></h3>
   <p>{inline(t['kuvaus'])}</p>
 </article>""")
-    return f"""<p class="huomio">Nämä ovat kokousten esityslistoilta poimittuja ehdotuksia. Mikään niistä ei ole vielä päätös, ja kokous voi muuttaa niitä. Kun päätös on tehty, siitä kirjoitetaan juttu.</p>
+    return f"""<p class="huomio">Nämä ovat ehdotuksia kokousten esityslistoilta ja asioita, joiden käsittely on kesken. Lopullista päätöstä ei ole vielä tehty, ja ehdotukset voivat muuttua.</p>
 <div class="tulossa-lista">{''.join(rivit)}</div>
-<p class="tyhja-tulossa" hidden>Tällä hetkellä ei ole tiedossa tulevia asioita.</p>"""
+<p class="tyhja-tulossa" hidden>{esc(tyhja)}</p>"""
 
 
 SIVUKARTTA = []  # (url, lastmod)
@@ -381,7 +395,7 @@ def main():
         tsivu = f"""<div data-tallenna-kunta="{k['slug']}" data-kunta-nimi="{esc(k['nimi'])}"></div>
 <p class="meta"><a class="kunta" href="index.html">{esc(otsikko)}</a></p>
 <h1>Tulossa päätettäväksi: {esc(k['nimi'])}</h1>
-{tulossa_osio([t for t in kaikki_tulossa if t["kunta"] == k["slug"]], kunnat, False) or '<p>Tällä hetkellä ei ole tiedossa tulevia asioita.</p>'}"""
+{tulossa_osio([t for t in kaikki_tulossa if t["kunta"] == k["slug"]], kunnat, False, tulossa_tyhja(k)) or f"<p>{esc(tulossa_tyhja(k))}</p>"}"""
         (kansio / "tulossa.html").write_text(
             sivu(f"Tulossa päätettäväksi: {k['nimi']} – {SITE_NAME}", tsivu, "../",
                  f"Mistä {k['nimi']} päättää seuraavaksi", f"{BASE_URL}/{k['slug']}/tulossa.html",

@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "kasitelty": "2026-12-14",
+    "toimielin": "Valtuusto",
+    "aiheet": [
+      "vapaa-aika"
+    ],
+    "otsikko": "Valtuustoaloite: Anttilan tilakeskus väliaikaiseen käyttöön",
+    "kuvaus": "Valtuutettu Jussi Salonen ja Tuusulan puolesta -valtuustoryhmä esittävät, että Anttilan tilakeskuksessa voisi olla väliaikaista toimintaa kesästä 2027 alkaen. Kunnanhallitus ehdotti 14.12.2026, että valtuusto toteaa aloitteen loppuun käsitellyksi.",
+    "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=418D7A0DXADBAX44FFXA994X219073F2E1C4-16",
+    "lahde_otsikko": "Vastauksen antaminen valtuustoaloitteeseen Anttilan tilakeskuksen väliaikaiskäytöstä"
+  },
+  {
+    "kasitelty": "2026-12-14",
+    "toimielin": "Hyvinvoinnin ja terveyden edistämisen lautakunta",
+    "aiheet": [
+      "vapaa-aika"
+    ],
+    "otsikko": "Valtuustoaloite: maksuttomat liukuesteet 65 vuotta täyttäneille",
+    "kuvaus": "Aloitteessa esitetään, että kunta selvittää mahdollisuuden jakaa maksutta kenkiin kiinnitettäviä liukuesteitä kaikille 65 vuotta täyttäneille kuntalaisille. Kunnanhallitus lähetti aloitteen 14.12.2026 lautakunnan valmisteluun ja pyysi vastausta 6.6.2027 mennessä.",
+    "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=418D7A0DXADBAX44FFXA994X219073F2E1C4-17",
+    "lahde_otsikko": "Valtuustoaloitteen maksuttomien liukuesteiden jakamisesta yli 65-vuotiaille tuusulalaisille lähettäminen valmisteluun"
+  },
+  {
+    "kasitelty": "2026-12-14",
+    "toimielin": "Kuntakehityslautakunta",
+    "aiheet": [
+      "ymparisto",
+      "rakentaminen"
+    ],
+    "otsikko": "Valtuustoaloite: Rykmentinpuistoon laaja luonnonsuojelualue",
+    "kuvaus": "Lotta Vainiolan ja useiden muiden valtuutettujen aloitteessa esitetään, että Rykmentinpuiston metsä- ja luontoalueet rauhoitetaan yhtenäiseksi luonnonsuojelualueeksi. Kunnanhallitus lähetti aloitteen 14.12.2026 lautakunnan valmisteluun ja pyysi vastausta 6.6.2027 mennessä.",
+    "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=418D7A0DXADBAX44FFXA994X219073F2E1C4-18",
+    "lahde_otsikko": "Valtuustoaloitteen Rykmentinpuiston luonnonsuojelualueesta lähettäminen valmisteluun"
+  },
+  {
+    "kasitelty": "2026-12-14",
+    "toimielin": "Tekninen lautakunta",
+    "aiheet": [
+      "rakentaminen"
+    ],
+    "otsikko": "Valtuustoaloite: uusiin rakennuksiin harjakatot ja räystäät",
+    "kuvaus": "Valtuutettu Raimo Stenvallin aloitteessa esitetään, että uudet rakennukset tehdään harjakattoisina ja hyvillä räystäillä. Kunnanhallitus lähetti aloitteen 14.12.2026 lautakunnan valmisteluun ja pyysi vastausta 6.6.2027 mennessä.",
+    "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=418D7A0DXADBAX44FFXA994X219073F2E1C4-19",
+    "lahde_otsikko": "Valtuustoaloitteen parempaa rakentamista lähettäminen valmisteluun"
+  }
+]

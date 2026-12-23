@@ -88,6 +88,7 @@
   // Tulossa-osion tila päivämäärän mukaan. Yli 3 viikkoa vanhat piilotetaan.
   var tanaan = new Date(); tanaan.setHours(0, 0, 0, 0);
   document.querySelectorAll(".tulossa-rivi").forEach(function (r) {
+    if (!r.dataset.pvm) return; // keskeneräinen asia, kokouspäivä ei vielä tiedossa
     var p = r.dataset.pvm.split("-"), d = new Date(+p[0], +p[1] - 1, +p[2]);
     var pv = Math.round((d - tanaan) / 86400000), tila = r.querySelector(".tila");
     var teksti = d.getDate() + "." + (d.getMonth() + 1) + ".";

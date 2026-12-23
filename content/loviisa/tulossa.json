@@ -1,6 +1,6 @@
 [
   {
-    "pvm": "2026-12-16",
+    "kasitelty": "2026-12-16",
     "toimielin": "Sivistyslautakunta",
     "aiheet": [
       "koulut",
@@ -10,5 +10,16 @@
     "kuvaus": "Ehdotuksen mukaan Loviisa liittyy Hansel Oy:n yhteishankintaan, josta ostetaan elintarvikkeita koulujen ja varhaiskasvatuksen ruokapalveluihin. Hankinnan arvioitu kokonaisarvo on 2,6 miljoonaa euroa, ja mukaan pitää liittyä viimeistään 15.2.2027. Asia pantiin pöydälle 16.12.2026.",
     "url": "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-11",
     "lahde_otsikko": "Liittyminen Hansel Oy:n Kuntien elintarvikkeet 2027–2032 -yhteishankintaan"
+  },
+  {
+    "kasitelty": "2026-12-16",
+    "toimielin": "Kaupunginhallitus",
+    "aiheet": [
+      "koulut"
+    ],
+    "otsikko": "Valtuustoaloite: iltapäivätoimintaa myös kolmasluokkalaisille",
+    "kuvaus": "Aloitteessa pyydetään selvittämään, voisivatko myös kolmasluokkalaiset osallistua iltapäivätoimintaan. Sivistyslautakunta totesi 16.12.2026, ettei toimintaa voida laajentaa kaupungin nykyisessä taloustilanteessa, ja esitti aloitteen toteamista loppuun käsitellyksi. Kaupunginhallituksen jälkeen aloitteen käsittelee kaupunginvaltuusto.",
+    "url": "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=CB033A61X9A45X414CXBBE0X9D09645A607A-10",
+    "lahde_otsikko": "Iltapäivähoitoa kolmosluokkalaisille, valtuustoaloite"
   }
 ]

@@ -29,5 +29,27 @@
     "kuvaus": "Ehdotuksen mukaan sivistyslautakunta päättää ylä- ja yhtenäiskoulujen seitsemänsien luokkien enimmäisoppilasmäärät lukuvuodelle 2027–2028. Määrät olisivat sitova peruste, kun oppilaalle osoitetaan lähikoulu. Ne voitaisiin ylittää kuntaan tai kunnan sisällä muuttavien oppilaiden kohdalla.",
     "url": "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261031-2",
     "lahde_otsikko": "Seitsemänsien vuosiluokkien yleisopetuksen enimmäisoppilasmäärät lukuvuonna 2027–2028"
+  },
+  {
+    "kasitelty": "2026-12-14",
+    "toimielin": "Valtuusto",
+    "aiheet": [
+      "rakentaminen"
+    ],
+    "otsikko": "Nurmijärven uusi rakennusjärjestys",
+    "kuvaus": "Kunnanhallitus esitti 14.12.2026 valtuustolle, että se hyväksyy uuden rakennusjärjestyksen. Kunnanhallitus muutti ennen esitystä kohtia, joissa määrätään muun muassa rakennuspaikkojen vähimmäiskoosta.",
+    "url": "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261036-6",
+    "lahde_otsikko": "Rakennusjärjestys, hyväksyminen"
+  },
+  {
+    "kasitelty": "2026-12-14",
+    "toimielin": "Valtuusto",
+    "aiheet": [
+      "ymparisto"
+    ],
+    "otsikko": "Valtuustoaloite: voisiko jätevesilietteen polttaa lämmöksi?",
+    "kuvaus": "Aloitteessa pyydetään tutkimaan, voitaisiinko jäteveden puhdistuksessa syntyvää lietettä polttaa lämmön tuottamiseksi. Kunnanhallitus esitti 14.12.2026, että valtuusto hyväksyy aloitteeseen annetun vastauksen ja toteaa aloitteen loppuun käsitellyksi. Vastauksessa ei esitetä oman lietteenpolttolaitoksen rakentamista Klaukkalaan.",
+    "url": "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261036-8",
+    "lahde_otsikko": "Vastaus valtuustoaloitteeseen sen seikan tutkimiseksi, voitaisiinko yhdyskuntajätettä, tässä tapauksessa jäteveden puhdistuksessa kertyvää jätelietettä hyödyntää polttamalla termisesti polttolaitoksessa lämmön tuottamiseksi"
   }
 ]
