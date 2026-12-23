@@ -15,9 +15,9 @@ Asukas on keskiössä. Palvelu tehdään asukkaalle, ei kunnalle, puolueille tai
 **Päätös on tärkeä, jos se täyttää yhdenkin kriteerin:**
 
 1. **Asukkaan rahat:** veroprosentit, maksut ja taksat (esim. päivähoito, vesi, jätehuolto, liikuntapaikat) sekä avustusten jakoperusteet.
-2. **Palvelut:** koulu, päiväkoti, kirjasto, liikuntapaikka tai muu palvelu perustetaan, lakkautetaan tai siirretään, tai sen laajuus tai aukiolo muuttuu olennaisesti.
+2. **Palvelut:** koulu, päiväkoti, kirjasto, liikuntapaikka tai muu palvelu perustetaan, lakkautetaan tai siirretään, tai sen laajuus tai aukiolo muuttuu olennaisesti. Vaalien äänestyspaikoista ja ennakkoäänestyksen ajoista kirjoitetaan aina, kun kunta päättää niistä.
 3. **Maankäyttö:** yleiskaava, asemakaava tai sen muutos (myös käynnistäminen ja nähtäville asettaminen), rakennusjärjestys, iso rakennus- tai tiehanke.
-4. **Kunnan suunta ja talous:** talousarvio ja sen muutos, tilinpäätös, strategia, investointiohjelma, lainanotto, suuri hankinta tai kiinteistökauppa. Hankinta, investointi tai kauppa on aina tärkeä, jos sen arvo on vähintään 0,5 % kunnan talousarvion toimintamenoista (raja `kunnat.json`-tiedoston kentässä `isoraha`, kun se on laskettu). Pienemmät arvioidaan muiden kriteerien kautta.
+4. **Kunnan suunta ja talous:** talousarvio ja sen muutos, tilinpäätös, strategia, investointiohjelma, lainanotto, suuri hankinta tai kiinteistökauppa. Hankinta, investointi tai kauppa on aina tärkeä, jos sen arvo on vähintään 0,5 % kunnan talousarvion toimintamenoista (raja euroina on `kunnat.json`-tiedoston kentässä `isoraha` ja sen laskuperuste kentässä `isoraha_peruste`; rajat päivitetään, kun uuden vuoden talousarviot on hyväksytty). Pienemmät arvioidaan muiden kriteerien kautta.
 5. **Asukkaan vaikutusmahdollisuus:** päätös avaa määräajan tai kuulemisen, esimerkiksi muistutuksen, mielipiteen, haun tai valituksen.
 6. **Aloitteet:** valtuustoaloitteet ja kuntalaisaloitteet sekä niihin annetut vastaukset.
 7. **Erimielisyys:** asiasta äänestettiin, se palautettiin valmisteluun, siitä jätettiin eriävä mielipide tai päätös poikkeaa esityksestä.

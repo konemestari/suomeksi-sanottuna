@@ -7,7 +7,9 @@
     "tila": "mukana",
     "jarjestelma": "dynasty",
     "muoto": "kunta",
-    "maakunta": "Uusimaa"
+    "maakunta": "Uusimaa",
+    "isoraha": 370000,
+    "isoraha_peruste": "0,5 % vuoden 2027 talousarvion toimintamenoista (73,9 milj. euroa, ulkoiset erät)"
   },
   {
     "slug": "nurmijarvi",
@@ -17,7 +19,9 @@
     "tila": "mukana",
     "jarjestelma": "dynasty",
     "muoto": "kunta",
-    "maakunta": "Uusimaa"
+    "maakunta": "Uusimaa",
+    "isoraha": 970000,
+    "isoraha_peruste": "0,5 % vuoden 2027 talousarvion toimintamenoista (194,1 milj. euroa, ulkoiset erät)"
   },
   {
     "slug": "sipoo",
@@ -27,7 +31,9 @@
     "tila": "mukana",
     "jarjestelma": "dynasty",
     "muoto": "kunta",
-    "maakunta": "Uusimaa"
+    "maakunta": "Uusimaa",
+    "isoraha": 580000,
+    "isoraha_peruste": "0,5 % vuoden 2027 talousarvion toimintamenoista (115,4 milj. euroa, ulkoiset erät)"
   },
   {
     "slug": "askola",
@@ -37,7 +43,9 @@
     "tila": "mukana",
     "jarjestelma": "dynasty",
     "muoto": "kunta",
-    "maakunta": "Uusimaa"
+    "maakunta": "Uusimaa",
+    "isoraha": 100000,
+    "isoraha_peruste": "0,5 % vuoden 2027 talousarvion toimintamenoista (19,5 milj. euroa, ulkoiset erät)"
   },
   {
     "slug": "orimattila",
@@ -47,7 +55,9 @@
     "tila": "mukana",
     "jarjestelma": "dynasty",
     "muoto": "kaupunki",
-    "maakunta": "Päijät-Häme"
+    "maakunta": "Päijät-Häme",
+    "isoraha": 260000,
+    "isoraha_peruste": "0,5 % vuoden 2027 talousarvion toimintamenoista (53,0 milj. euroa, ulkoiset erät)"
   },
   {
     "slug": "tuusula",
@@ -57,7 +67,9 @@
     "tila": "mukana",
     "jarjestelma": "dynasty",
     "muoto": "kunta",
-    "maakunta": "Uusimaa"
+    "maakunta": "Uusimaa",
+    "isoraha": 850000,
+    "isoraha_peruste": "0,5 % vuoden 2027 talousarvion toimintamenoista (169,2 milj. euroa, ulkoiset erät)"
   },
   {
     "slug": "porvoo",
@@ -67,7 +79,9 @@
     "tila": "mukana",
     "jarjestelma": "dynasty",
     "muoto": "kaupunki",
-    "maakunta": "Uusimaa"
+    "maakunta": "Uusimaa",
+    "isoraha": 1360000,
+    "isoraha_peruste": "0,5 % vuoden 2027 talousarvion toimintamenoista (272,3 milj. euroa, ulkoisia eriä ei eritelty)"
   },
   {
     "slug": "karkola",
@@ -77,7 +91,9 @@
     "tila": "mukana",
     "jarjestelma": "dynasty",
     "muoto": "kunta",
-    "maakunta": "Päijät-Häme"
+    "maakunta": "Päijät-Häme",
+    "isoraha": 90000,
+    "isoraha_peruste": "0,5 % vuoden 2027 talousarvion toimintamenoista (17,8 milj. euroa, ulkoisia eriä ei eritelty)"
   },
   {
     "slug": "riihimaki",
@@ -87,7 +103,9 @@
     "tila": "mukana",
     "jarjestelma": "ktweb",
     "muoto": "kaupunki",
-    "maakunta": "Kanta-Häme"
+    "maakunta": "Kanta-Häme",
+    "isoraha": 550000,
+    "isoraha_peruste": "0,5 % vuoden 2027 talousarvion toimintamenoista (109,0 milj. euroa, ulkoiset erät)"
   },
   {
     "slug": "hyvinkaa",
@@ -97,7 +115,9 @@
     "tila": "mukana",
     "jarjestelma": "ktweb",
     "muoto": "kaupunki",
-    "maakunta": "Uusimaa"
+    "maakunta": "Uusimaa",
+    "isoraha": 810000,
+    "isoraha_peruste": "0,5 % vuoden 2027 talousarvion toimintamenoista (162,8 milj. euroa, ulkoiset erät)"
   },
   {
     "slug": "jarvenpaa",
@@ -107,7 +127,9 @@
     "tila": "mukana",
     "jarjestelma": "cloudnc",
     "muoto": "kaupunki",
-    "maakunta": "Uusimaa"
+    "maakunta": "Uusimaa",
+    "isoraha": 960000,
+    "isoraha_peruste": "0,5 % vuoden 2027 talousarvion toimintamenoista (191,5 milj. euroa, ulkoisia eriä ei eritelty)"
   },
   {
     "slug": "loviisa",
@@ -117,7 +139,9 @@
     "tila": "mukana",
     "jarjestelma": "dynasty",
     "muoto": "kaupunki",
-    "maakunta": "Uusimaa"
+    "maakunta": "Uusimaa",
+    "isoraha": 330000,
+    "isoraha_peruste": "0,5 % vuoden 2027 talousarvion toimintamenoista (65,7 milj. euroa, ulkoiset erät)"
   },
   {
     "slug": "pukkila",
@@ -127,6 +151,8 @@
     "tila": "mukana",
     "jarjestelma": "docuware",
     "muoto": "kunta",
-    "maakunta": "Uusimaa"
+    "maakunta": "Uusimaa",
+    "isoraha": 30000,
+    "isoraha_peruste": "0,5 % vuoden 2027 talousarvion toimintamenoista (6,4 milj. euroa, ulkoisia eriä ei eritelty)"
   }
 ]

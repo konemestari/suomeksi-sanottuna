@@ -1,0 +1,35 @@
+{
+  "kunta": "hyvinkaa",
+  "pvm": "2026-11-24",
+  "toimielin": "Opetuslautakunta",
+  "pykala": "§ 116",
+  "aiheet": [
+    "koulut"
+  ],
+  "otsikko": "Muuhun kuin lähikouluun hakeville uudet oppilasmäärien rajat Hyvinkäällä",
+  "ingressi": "Opetuslautakunta päätti, miten Hyvinkäällä lasketaan, montako oppilasta vuosiluokalle voidaan ottaa, kun paikkaa haetaan muusta kuin omasta lähikoulusta. Samalla päätettiin painotettujen luokkien oppilasmääristä.",
+  "merkitys": "Jos haet lapsellesi paikkaa muusta kuin kunnan osoittamasta lähikoulusta, hän voi saada sen vain, jos koulussa on vapaita oppilaspaikkoja ja siellä voidaan järjestää hänen tarvitsemansa tuki. Uudet rajat eivät vaikuta paikkaan omassa lähikoulussa.",
+  "teksti": [
+    "Kunta osoittaa jokaiselle oppilaalle lähikoulun tai muun soveltuvan koulun, jossa hänellä on oikeus saada opetusta. Paikkaa voi hakea myös muusta koulusta, ja sitä kutsutaan toissijaiseksi koulupaikaksi. Uudet rajat koskevat yleisopetuksessa vain näitä hakemuksia.",
+    "Vuosiluokan enimmäisoppilasmäärä lasketaan yleisopetusryhmien määrästä:",
+    "- 1.–2. vuosiluokilla 18 oppilasta ryhmää kohden\n- 3.–9. vuosiluokilla 20 oppilasta ryhmää kohden\n- yhdysluokassa 18 oppilasta, jos siinä on sekä 1.–2. että 3.–9. vuosiluokkien oppilaita",
+    "Vapaita paikkoja tarkastellaan koko vuosiluokan eikä yksittäisen ryhmän mukaan. Jos esimerkiksi kolmannella vuosiluokalla on kolme yleisopetusryhmää, enimmäismäärä on 60 oppilasta. Pienluokkien ja painotettujen luokkien oppilaita ei lasketa mukaan.",
+    "Kaupungin sisällä muuttavia koskee poikkeus. Sen säännöt ovat oppilaaksi ottamisen perusteissa, eikä pöytäkirja kerro niiden sisältöä.",
+    "Aiemmin enimmäismäärät päätettiin lukuvuosittain ensimmäisille ja seitsemänsille vuosiluokille koulun kokonaisoppilasmääränä. Jatkossa ne määräytyvät laskentatavan mukaan, eikä niitä vahvisteta erikseen joka lukuvuodeksi. Muutoksen tavoitteena on tasata ryhmäkokoja koulujen välillä ja yhtenäistää käytäntöjä.",
+    "Kouluun ei perusteta uusia ryhmiä eikä sille anneta lisää resursseja toissijaisen koulupaikan vuoksi. Muutos ei vaikuta voimassa oleviin päätöksiin toissijaisista koulupaikoista.",
+    "Painotetun opetuksen luokille otetaan valintakriteerit täyttäviä hakijoita seuraavasti:",
+    "- 3. vuosiluokalle enintään 22 (musiikkiluokka Aseman koulussa)\n- 7. vuosiluokalle enintään 24 (kuvataide- ja käsityöluokka Pohjoispuiston koulussa, matematiikkaluokka ja musiikkiluokka Tapainlinnan koulussa sekä urheiluluokka Vehkojan koulussa)",
+    "Painotettua luokkaa ei perusteta, jos valintakriteerit täyttäviä oppilaita on alle 20."
+  ],
+  "lahteet": [
+    {
+      "nimi": "Opetuslautakunta 24.11.2026 § 116 (verkkosivu)",
+      "url": "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1102260"
+    },
+    {
+      "nimi": "Opetuslautakunta 24.11.2026 § 116 (PDF)",
+      "url": "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=3&docid=1102260"
+    }
+  ],
+  "julkaistu": "2026-12-23"
+}

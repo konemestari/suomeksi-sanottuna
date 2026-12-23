@@ -14,11 +14,12 @@
   "teksti": [
     "Kulttuuri- ja hyvinvointilautakunta hyväksyi Seurahuoneen uudet vuokraussäännöt, tilavuokrat ja palvelumaksut. Uudet hinnat tulevat voimaan **1.1.2027**.",
     "Seurahuone on kaupungin omistama historiallinen juhlasali Loviisan keskustassa. Saliin mahtuu 200 henkeä, ja sitä vuokrataan esimerkiksi perhejuhliin, kulttuuritapahtumiin, kokouksiin ja seminaareihin.",
-    "Uudet hinnat ovat:\n- kulttuuri- ja taidetilaisuudet ja muut tapahtumat: 65 euroa tunnilta, enintään 260 euroa päivässä\n- harjoitukset, kokoukset ja rakentamiskäyttö: 25 euroa tunnilta, enintään 100 euroa päivässä\n- flyygelin vuokra: 190 euroa käyttökerralta, viritys sisältyy hintaan",
+    "Uudet hinnat ovat:",
+    "- kulttuuri- ja taidetilaisuudet ja muut tapahtumat: 65 euroa tunnilta, enintään 260 euroa päivässä\n- harjoitukset, kokoukset ja rakentamiskäyttö: 25 euroa tunnilta, enintään 100 euroa päivässä\n- flyygelin vuokra: 190 euroa käyttökerralta, viritys sisältyy hintaan",
     "Hintoihin lisätään arvonlisävero. Päiväkohtainen enimmäisveloitus lasketaan neljältä tunnilta.",
     "Vuonna 2025 hyväksytyssä hinnastossa tapahtumien tuntivuokra oli 60 euroa, harjoitusten ja kokousten 20 euroa ja flyygelin vuokra 180 euroa.",
     "Valmistelun mukaan kaupungin tavoitteena on lisätä tulojaan vuonna 2027. Kaupunginhallituksen talousarvioehdotuksessa kulttuuri- ja hyvinvointipalvelujen tuloja on nostettu 30 000 eurolla.",
-    "Salin voi varata sähköisen varausjärjestelmän kautta. Varauksen voi tehdä 18 vuotta täyttänyt. Vähintään 48 tuntia ennen alkamista peruttua varausta ei laskuteta."
+    "Salin voi varata sähköisen varausjärjestelmän kautta. Varaushakemuksen voi täyttää 18 vuotta täyttänyt. Vähintään 48 tuntia ennen alkamista peruttua varausta ei laskuteta."
   ],
   "paivamaarat": [
     {
@@ -43,5 +44,7 @@
       "nimi": "Liite: Seurahuoneen vuokrauksen säännöt, tilavuokra ja palvelumaksut, KUHY 5.11.2025 (PDF)",
       "url": "https://loviisa.oncloudos.com/fi/kokous/06C20935X982CX46C2XA2B4XA50D6F2001B5-6-65446.PDF"
     }
-  ]
+  ],
+  "muokattu": "2026-12-23",
+  "korjaus": "23.12.2026: Tarkennettiin, että 18 vuoden ikäraja koskee varaushakemuksen täyttämistä. Aiemmin jutussa puhuttiin varauksen tekemisestä."
 }
