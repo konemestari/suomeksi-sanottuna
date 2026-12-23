@@ -8,6 +8,7 @@ julkaisee sen.
 Käyttö:  python3 build.py
 Ei ulkoisia riippuvuuksia.
 """
+from itertools import groupby
 import html
 import json
 import re
@@ -124,14 +125,15 @@ def paivamaarat_osio(lista):
 
 
 def kappaleet(lohkot):
-    """Muuntaa tekstilohkot HTML:ksi. Lohko, jonka rivit alkavat '- ', on lista."""
+    """Muuntaa tekstilohkot HTML:ksi. Peräkkäiset '- '-alkuiset rivit ovat lista, myös johdantorivin perässä."""
     out = []
     for lohko in lohkot:
-        rivit = lohko.split("\n")
-        if all(r.startswith("- ") for r in rivit):
-            out.append("<ul>" + "".join(f"<li>{inline(r[2:])}</li>" for r in rivit) + "</ul>")
-        else:
-            out.append(f"<p>{inline(lohko)}</p>")
+        for on_lista, ryhma in groupby(lohko.split("\n"), key=lambda r: r.startswith("- ")):
+            rivit = list(ryhma)
+            if on_lista:
+                out.append("<ul>" + "".join(f"<li>{inline(r[2:])}</li>" for r in rivit) + "</ul>")
+            elif any(r.strip() for r in rivit):
+                out.append(f"<p>{inline(chr(10).join(rivit))}</p>")
     return "\n".join(out)
 
 
