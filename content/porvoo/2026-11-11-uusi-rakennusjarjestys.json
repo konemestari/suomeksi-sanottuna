@@ -12,10 +12,11 @@
   "teksti": [
     "Porvoon voimassa oleva rakennusjärjestys on hyväksytty 12.12.2007. Uudistaminen aloitettiin, koska 1.1.2025 voimaan tullut rakentamislaki edellyttää, että rakennusjärjestys uusitaan lain mukaiseksi. Valmistelun mukaan uuden lain myötä muuttuvat muun muassa luvanvaraisuuden raja ja rakennuksen määritelmä.",
     "Rakennusjärjestysehdotus oli nähtävillä 2.10.–10.11.2025. Siitä saatiin lausuntoja muun muassa vammaisneuvostolta, ELY-keskukselta ja Askolan kunnalta. Lisäksi 18 palautteen antajalta saatiin yhteensä 123 huomautusta ja kommenttia.",
-    "Valtuusto äänesti kokouksessa useista muutosesityksistä. Hyväksytty muutos koskee asuinrakennuspaikkoja: jos rakennuspaikka liitetään vesi- ja viemäriverkostoon, sen pinta-ala voi olla 2 000 neliömetriä. Muutos hyväksyttiin äänin 32–18.",
+    "Valtuusto äänesti kokouksessa useista muutosesityksistä. Hyväksytty muutos koskee asuinrakennuspaikkoja: jos rakennuspaikka liitetään vesi- ja viemäriverkostoon, sen pinta-ala voi olla 2 000 neliömetriä, kun vähimmäiskoko on muuten 3 000 neliömetriä. Muutos hyväksyttiin äänin 32–18.",
     "Muut valtuustossa tehdyt muutosesitykset hävisivät äänestyksissä:",
     "- alle kahden hehtaarin rakentamattomat saaret olisi jätettävä rakentamattomiksi: hävisi 39–11\n- ranta-alueilla asuinrakennuspaikan vähimmäiskoko olisi 5 000 m² ja rantaviivaa vähintään 50 metriä: hävisi 40–10\n- sama vaatimus vapaa-ajan asuinrakennuspaikoille: hävisi 40–10\n- katolle katon suuntaisesti asennettavien aurinkoenergiajärjestelmien tehoraja nostettaisiin 10 kilowatista 15 kilowattiin: hävisi 26–24\n- alle 30 m²:n saunan saisi rakentaa vähintään 15 metrin päähän rantaviivasta: hävisi 37–13",
-    "Rakennusjärjestyksen mukaan rakentaminen alle kahden hehtaarin saarille edellyttää erityistä maisema- ja luontoarvojen tarkastelua.",
+    "Hyväksytyn rakennusjärjestyksen mukaan uuden asuin- tai vapaa-ajan rakennuspaikan vähimmäiskoko ranta-alueilla on 3 000 m², ja rantaviivaa on oltava vähintään 50 metriä. Määräys koskee asemakaava-alueiden ulkopuolisia alueita ja yleiskaava-alueita, joilla rakennuspaikan koosta ei ole määräystä.",
+    "Äänestyksessä hyväksytyn esityksen mukaan rakentaminen alle kahden hehtaarin saarille edellyttää erityistä maisema- ja luontoarvojen tarkastelua. Pöytäkirjan liitteenä olevassa rakennusjärjestyksessä lukee kuitenkin, että alle kahden hehtaarin rakentamattomat saaret on jätettävä rakentamattomiksi.",
     "Kaupunginhallitus ja lupa- ja valvontalautakunta edellyttävät, että rakennusjärjestyksen toimivuutta ja käytännön vaikutuksia arvioidaan seuraavan valtuustokauden alkupuolella."
   ],
   "paivamaarat": [
@@ -32,7 +33,13 @@
     {
       "nimi": "Kaupunginvaltuusto 11.11.2026 § 76 (PDF)",
       "url": "https://porvoofi.oncloudos.com/kokous/20261907-6.PDF"
+    },
+    {
+      "nimi": "Liite: rakennusjärjestys (PDF)",
+      "url": "https://porvoofi.oncloudos.com/kokous/20261907-6-122929.PDF"
     }
   ],
-  "julkaistu": "2026-12-18"
+  "julkaistu": "2026-12-18",
+  "korjaus": "25.12.2026: Lisättiin rantatonttien ja muiden rakennuspaikkojen vähimmäiskoot. Aiemmin jutusta sai käsityksen, ettei rantaviivan pituudelle ole vaatimusta. Lisäksi kerrottiin, että saaria koskeva kohta on pöytäkirjassa ja sen liitteessä erilainen.",
+  "muokattu": "2026-12-25"
 }

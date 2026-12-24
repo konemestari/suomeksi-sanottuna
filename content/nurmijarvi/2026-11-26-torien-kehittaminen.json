@@ -12,12 +12,13 @@
   "teksti": [
     "Tekninen lautakunta hyväksyi 26.11.2026 Nurmijärven torien kehittämissuunnitelman. Suunnitelma tehtiin torien elävöittämistä koskevan valtuustoaloitteen pohjalta. Lautakunta käsitteli suunnitelmaa ensimmäisen kerran 22.10.2026, ja sitä päivitettiin silloin käydyn keskustelun pohjalta.",
     "Vuonna 2027 toreilla on:",
-    "- **ilmaiset toripäivät torimyyjille joka lauantai** keväästä syksyyn\n- **ilmainen kirpputoripäivä kuntalaisille joka torstai-ilta** keväästä syksyyn",
+    "- **ilmaiset toripäivät torimyyjille lauantaisin** 22.5.–25.9.2027 Kirkonkylän ja Klaukkalan toreilla\n- **ilmainen kirpputori kuntalaisille torstaisin** 20.5.–23.9.2027 kello 17–20",
+    "Juhannusviikolla näitä päiviä ei ole. Kyse on kokeilusta, joka kestää vuodet 2027–2028.",
     "Suunnitelmassa on myös ohje kirpputoreille osallistuville. Lisäksi kunta kehittää yhteistyötä paikallisten yritysten ja yhteisöjen kanssa ja tiedottaa toreista aiempaa enemmän.",
     "Lautakunta merkitsi samalla tiedoksi luonnokset uudesta torisäännöstä ja toritaksoista. Nykyinen torisääntö on vuodelta 2008, kuten myös toritaksat. Luonnoksen mukaan toripaikan hakeminen selkeytyy ja myyntiajat pitenevät.",
-    "Taksaluonnoksessa kaikkiin torivuokriin tulee maltillinen korotus, ja sähkön päivähinta nousee yhdellä eurolla. Taksoja verrattiin lähikuntien hintoihin. Tekninen johtaja hyväksyy uuden torisäännön ja taksat, ja niiden on tarkoitus tulla voimaan 1.1.2027."
+    "Taksaluonnoksessa kaikki torivuokrat nousevat: päiväpaikka maksaa 12 euroa ruudulta eli 2 euroa nykyistä enemmän ja vuosipaikka 275 euroa eli 25 euroa enemmän. Sähkö maksaa 4 euroa päivältä, euron nykyistä enemmän. Taksoja verrattiin lähikuntien hintoihin. Tekninen johtaja hyväksyy uuden torisäännön ja taksat, ja niiden on tarkoitus tulla voimaan 1.1.2027."
   ],
-  "merkitys": "Jos haluat myydä omia tavaroitasi, voit ensi vuonna osallistua ilmaiseen kirpputoriin torstai-iltaisin. Torimyyjät voivat myydä lauantaisin maksutta. Muuten torivuokrien on tarkoitus nousta hieman vuoden 2027 alusta, kun tekninen johtaja hyväksyy uudet taksat.",
+  "merkitys": "Jos haluat myydä omia tavaroitasi, voit ensi vuonna osallistua ilmaiseen kirpputoriin torstai-iltaisin. Torimyyjät voivat myydä lauantaisin maksutta. Muuten torivuokrien on tarkoitus nousta vuoden 2027 alusta, kun tekninen johtaja hyväksyy uudet taksat.",
   "lahteet": [
     {
       "nimi": "Tekninen lautakunta 26.11.2026 § 54 (verkkosivu)",
@@ -26,6 +27,16 @@
     {
       "nimi": "Tekninen lautakunta 26.11.2026 § 54 (PDF)",
       "url": "https://nurmijarvi10.oncloudos.com/kokous/2026972-1.PDF"
+    },
+    {
+      "nimi": "Liite 1: torien kehittämissuunnitelma (PDF)",
+      "url": "https://nurmijarvi10.oncloudos.com/kokous/2026972-1-76807.PDF"
+    },
+    {
+      "nimi": "Liite 3: toritaksat, luonnos (PDF)",
+      "url": "https://nurmijarvi10.oncloudos.com/kokous/2026972-1-76809.PDF"
     }
-  ]
+  ],
+  "korjaus": "25.12.2026: Lisättiin toripäivien ajat ja paikat sekä torivuokrien hinnat. Aiemmin jutussa kerrottiin, että päiviä on joka viikko keväästä syksyyn ja että vuokrat nousevat vain hieman.",
+  "muokattu": "2026-12-25"
 }

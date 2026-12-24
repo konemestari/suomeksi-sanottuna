@@ -9,11 +9,11 @@
   ],
   "otsikko": "Vanhan lukion ja entisen ammattikoulun alueelle sallitaan liiketiloja ja asuntoja",
   "ingressi": "Valtuusto hyväksyi asemakaavan muutoksen, jolla Askolan vanhan lukion ja entisen ammattikoulun kortteleita voidaan käyttää muuhunkin kuin opetukseen. Alueelle saa jatkossa sijoittaa liiketiloja, asuntoja ja palveluasumista.",
-  "merkitys": "Tyhjillään olevaa vanhaa lukiota ja entisen ammattikoulun rakennusta voidaan jatkossa käyttää liiketiloina ja osin asuntoina. Vanhan lukion entiselle pysäköintialueelle voi tulla asuinrakentamista. Rakennusten suojelumerkintä säilyy, mutta tonttien ympäristön säilyttämistä koskeva merkintä poistuu.",
+  "merkitys": "Entisen ammattikoulun rakennusta ja tyhjillään olevaa vanhaa lukiota voidaan jatkossa käyttää liiketiloina ja osin asuntoina. Vanhan lukion entiselle pysäköintialueelle voi tulla asuinrakentamista. Rakennusten suojelumerkintä säilyy, mutta tonttien ympäristön säilyttämistä koskeva merkintä poistuu.",
   "teksti": [
     "Askolan kunnanvaltuusto hyväksyi 11.11.2026 asemakaavan muutoksen, joka koskee asemakaava-alueen numero 57 kortteleita 14 ja 128. Alueella ovat Askolan vanha lukio, sen entinen pysäköintialue ja entinen ammattikoulu.",
     "Asemakaava on suunnitelma, joka määrää, mihin alueen maata ja rakennuksia saa käyttää. Tähän asti alue oli kaavassa varattu opetustoimintaa palveleville rakennuksille.",
-    "Opetus päättyi ammattikoulussa vuonna 2024. Vanhassa lukiossa opetus päättyi keväällä 2025, ja lukio siirtyi elokuussa 2025 uusiin tiloihin koulukeskuksen yhteyteen. Valmistelun mukaan käyttämätön lukiorakennus aiheuttaa kunnalle tarpeettomia ylläpitokustannuksia, ja kaavamuutos helpottaa kiinteistön kehittämistä tai myyntiä.",
+    "Opetus päättyi ammattikoulussa vuonna 2024. Rakennuksessa toimii ravintola, ja sen yhteen osaan on rakenteilla sisäampumarata, josta osa on jo valmis. Vanhassa lukiossa opetus päättyi keväällä 2025, ja lukio siirtyi elokuussa 2025 uusiin tiloihin koulukeskuksen yhteyteen. Valmistelun mukaan käyttämätön lukiorakennus aiheuttaa kunnalle tarpeettomia ylläpitokustannuksia, ja kaavamuutos helpottaa kiinteistön kehittämistä tai myyntiä.",
     "Uuden kaavan mukaan:",
     "- vanhan lukion ja entisen ammattikoulun tontit ovat liike- ja asuinaluetta (AL), ja asuntoja saa olla enintään **30 prosenttia** rakennusoikeudesta\n- vanhan lukion entinen pysäköintialue on asuinaluetta (AP), jolle saa sijoittaa liike- ja yritystiloja enintään **20 prosenttia** rakennusoikeudesta\n- molemmille alueille saa sijoittaa myös palveluasuntoja ja palveluasumisen yksiköitä\n- vanhan lukion ja entisen ammattikoulun rakennusten suojelumerkintä (sr) säilyy\n- tonttien ympäristön säilyttämistä koskeva s-merkintä poistuu, jotta pihoja voidaan muuttaa esimerkiksi pysäköintiä varten",
     "Kaavaluonnoksesta eikä kaavaehdotuksesta annettu nähtävilläoloaikoina huomautuksia. Elinympäristölautakunta ja kunnanhallitus esittivät kaavamuutoksen hyväksymistä, ja valtuusto hyväksyi sen päätösehdotuksen mukaisesti."
@@ -26,6 +26,12 @@
     {
       "nimi": "Kunnanvaltuusto 11.11.2026 § 42 (PDF)",
       "url": "https://askola.oncloudos.com/kokous/2026444-11.PDF"
+    },
+    {
+      "nimi": "Liite: kaavaselostus (PDF)",
+      "url": "https://askola.oncloudos.com/kokous/2026444-11-20971.PDF"
     }
-  ]
+  ],
+  "korjaus": "25.12.2026: Täsmennettiin, että maininta tyhjillään olosta koskee vanhaa lukiota, ja lisättiin tieto ammattikoulun rakennuksen nykyisestä käytöstä.",
+  "muokattu": "2026-12-25"
 }

@@ -13,7 +13,7 @@
     "Rakennusvalvonnan nykyinen taksa on ollut käytössä vuoden 2025 alusta. Valmistelun mukaan noin 3,2 prosentin indeksikorotuksella on tarkoitus kattaa yleisen kustannustason nousu. Kuntaliitto suosittelee, että rakennusvalvonnan toimintamenot katetaan kokonaan rakentajilta perittävillä maksuilla.",
     "Valmistelun mukaan korotuksen lisäksi taksaan tehtiin muun muassa seuraavat muutokset:",
     "- väliaikaisten rakennusten lupamaksua pienennettiin\n- suunnittelutarvealueille sijoittuvien hankkeiden maksua suurennettiin\n- suojeltujen sekä historiallisesti merkittävien tai rakennustaiteellisesti arvokkaiden rakennusten tai niiden osien purkamislupamaksuun lisättiin neliökohtainen maksu\n- naapurin sähköiselle kuulemiselle lisättiin oma kohta",
-    "Kaupunkitekniikan maksuihin lisättiin uusi maksu katulupaehtojen laiminlyönnistä, 1 000 euroa laiminlyöntiä kohden.",
+    "Kaupunkitekniikan maksuihin lisättiin uusi maksu katulupaehtojen laiminlyönnistä, 1 000 euroa laiminlyöntiä kohden ilman arvonlisäveroa.",
     "Lautakunta päätti, että maksut ja taksat tulevat voimaan 1.1.2027 mahdollisesta muutoksenhausta huolimatta."
   ],
   "paivamaarat": [
@@ -26,7 +26,13 @@
     {
       "nimi": "Kaupunkikehityslautakunta 15.12.2026 § 103",
       "url": "https://jarvenpaa.cloudnc.fi/fi-FI/content/47328/16687"
+    },
+    {
+      "nimi": "Liite: kaupunkitekniikan maksut ja taksat 1.1.2027 (PDF)",
+      "url": "https://jarvenpaa.cloudnc.fi/download/noname/{47a49f0d-9460-4bb2-b8a0-3d87fdd52830}/81292"
     }
   ],
-  "julkaistu": "2026-12-18"
+  "julkaistu": "2026-12-18",
+  "korjaus": "25.12.2026: Tarkennettiin, että uuden maksun hinta on ilman arvonlisäveroa.",
+  "muokattu": "2026-12-25"
 }
