@@ -1,0 +1,35 @@
+{
+ "kunta": "tuusula",
+ "pvm": "2026-12-14",
+ "julkaistu": "2026-12-24",
+ "toimielin": "Kunnanhallitus",
+ "pykala": "§ 481",
+ "aiheet": [
+  "koulut",
+  "talous"
+ ],
+ "otsikko": "Yläkoulun maksullisen välipalan hinta nousee Tuusulassa 1,90 euroon vuonna 2027",
+ "ingressi": "Tuusulan yläkouluissa myytävän välipalan hinta nousee 1,85 eurosta 1,90 euroon 1.1.2027. Samalla nousevat työpaikka-aterioiden hinnat.",
+ "merkitys": "Muutos koskee yläkoululaisia, jotka ostavat koulussa maksullisen välipalan, sekä kunnan työpaikoilla ruokailevia.",
+ "teksti": [
+  "Uudet hinnat 1.1.2027 alkaen:",
+  "- maksullinen välipala yläkouluissa: 1,90 euroa (nyt 1,85)\n- koulun ja päiväkodin työpaikka-ateria: 6,75 euroa (nyt 6,60)\n- muu työpaikka-ateria: 9,00 euroa (nyt 8,80)\n- jälkiruoka henkilöstöravintolassa: 1,65 euroa (ei muutu)",
+  "Aterioiden hintojen laskennassa on käytetty Verohallinnon vahvistamia ravintoedun arvoja. Kunnanhallitus teki päätöksen yksimielisesti."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kunnanhallitus 14.12.2026 § 481 (verkkosivu)",
+   "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=418D7A0DXADBAX44FFXA994X219073F2E1C4-11"
+  },
+  {
+   "nimi": "Kunnanhallitus 14.12.2026 § 481 (PDF)",
+   "url": "https://tuusula.oncloudos.com/kokous/418D7A0DXADBAX44FFXA994X219073F2E1C4-11.PDF"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-01",
+   "mita": "Yläkoulujen maksullisen välipalan ja työpaikka-aterioiden uudet hinnat tulevat voimaan."
+  }
+ ]
+}
