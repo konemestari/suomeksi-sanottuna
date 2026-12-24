@@ -1,0 +1,51 @@
+{
+ "kunta": "loviisa",
+ "pvm": "2026-11-25",
+ "julkaistu": "2026-12-24",
+ "toimielin": "Sivistyslautakunta",
+ "pykala": "§ 145",
+ "aiheet": [
+  "koulut"
+ ],
+ "otsikko": "Loviisan koulujen lomat ja työpäivät lukuvuonna 2027–2028",
+ "ingressi": "Loviisan koulut alkavat 11.8.2027 ja päättyvät 3.6.2028. Syysloma on 18.–22.10.2027 ja talviloma 21.–25.2.2028.",
+ "merkitys": "Ajat koskevat esiopetusta, peruskouluja ja lukioita Loviisassa.",
+ "teksti": [
+  "Lukuvuoden aikataulu:",
+  "- syyslukukausi: 11.8.–22.12.2027\n- syysloma: 18.–22.10.2027\n- joululoma: 23.12.2027–7.1.2028\n- kevätlukukausi: 10.1.–3.6.2028\n- talviloma: 21.–25.2.2028",
+  "Koulusta on vapaata myös itsenäisyyspäivänä 6.12.2027, pitkäperjantaina 14.4.2028, toisena pääsiäispäivänä 17.4.2028, vapunpäivänä 1.5.2028 ja helatorstaina 25.5.2028.",
+  "Työpäiviä on 187: syksyllä 90 ja keväällä 97. Lautakunta päätti viiden päivän syyslomasta marraskuussa 2025, ja päätös on voimassa toistaiseksi. Elokuussa 2025 tehdyssä kyselyssä selkeä enemmistö huoltajista ja oppilaista kannatti sitä."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Sivistyslautakunta 25.11.2026 § 145 (verkkosivu)",
+   "url": "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=DC9C4AE5X013AX429DX8199XEE5C14DAF39B-5"
+  },
+  {
+   "nimi": "Sivistyslautakunta 25.11.2026 § 145 (PDF)",
+   "url": "https://loviisa.oncloudos.com/fi/kokous/DC9C4AE5X013AX429DX8199XEE5C14DAF39B-5.PDF"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-08-11",
+   "mita": "Koulut alkavat."
+  },
+  {
+   "pvm": "2027-10-18",
+   "mita": "Syysloma alkaa. Se päättyy 22.10.2027."
+  },
+  {
+   "pvm": "2027-12-23",
+   "mita": "Joululoma alkaa. Se päättyy 7.1.2028."
+  },
+  {
+   "pvm": "2028-02-21",
+   "mita": "Talviloma alkaa. Se päättyy 25.2.2028."
+  },
+  {
+   "pvm": "2028-06-03",
+   "mita": "Lukuvuosi päättyy."
+  }
+ ]
+}
