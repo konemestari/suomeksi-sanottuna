@@ -1,0 +1,44 @@
+{
+ "kunta": "tuusula",
+ "pvm": "2026-12-14",
+ "julkaistu": "2026-12-24",
+ "toimielin": "Kunnanhallitus",
+ "pykala": "§ 482",
+ "aiheet": [
+  "vapaa-aika"
+ ],
+ "otsikko": "Näissä paikoissa Tuusulassa voi äänestää eduskuntavaaleissa keväällä 2027",
+ "ingressi": "Tuusulassa voi äänestää ennakkoon 7.–13.4.2027 kolmessa paikassa: Hyrylän Särmässä, Kellokoskella ja Jokelassa. Vaalipäivä on 18.4.2027, ja silloin äänestetään oman äänestysalueen paikassa kello 9–20.",
+ "merkitys": "Hyrylässä ennakkoäänestys keskittyy nyt liike- ja palvelukeskus Särmään. Kellokoskella ja Jokelassa ennakkoäänestyspaikka pysyy ennallaan.",
+ "teksti": [
+  "**Ennakkoäänestys 7.–13.4.2027:**",
+  "- Särmä, Autoasemankatu 4, Hyrylä: arkisin kello 9–20, lauantaina ja sunnuntaina 9–18\n- Kustaa Aadolf -kodin sali, Koulutie 12, Kellokoski: arkisin 12–20, lauantaina ja sunnuntaina 12–16\n- Jokela-talo, Keskustie 20, Jokela: arkisin 12–20, lauantaina ja sunnuntaina 12–16",
+  "**Vaalipäivän äänestyspaikat 18.4.2027:**",
+  "- Kirkonkylä: Tuusulanjärven koulu, Tuusulantie 131\n- Rusutjärvi: Rusutjärven koulu, Rusutjärventie 258\n- Paijala: Paijalan koulu, Paijalantie 44\n- Tuomala: Tuomalan koulu, Kansanopistontie 41\n- Ruotsinkylä: Ruotsinkylän koulu, Rävbäckinkuja 29\n- Jokela: Jokela-talo, Keskustie 20\n- Vanhakylä: Vanhankylän koulu, Vanhankylän koulutie 109\n- Kellokoski: Kellokosken koulu, Koulutie 7\n- Hyrylä: Mikkolan koulu, Pähkinämäentie 215\n- Vaunukangas: Vaunukankaan koulu, Vaunukankaantie 3\n- Riihikallio: Riihikallion koulu, Pellavamäentie 15\n- Lepola: Lepolan koulu, Visantie 1\n- Hyökkälä: Rykmentinpuiston koulu, Rykmentin puistotie 19",
+  "Ennakkoäänestys järjestetään myös hoitokodeissa ja muissa laitoksissa. Kunnanhallitus teki päätöksen yksimielisesti."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kunnanhallitus 14.12.2026 § 482 (verkkosivu)",
+   "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=418D7A0DXADBAX44FFXA994X219073F2E1C4-12"
+  },
+  {
+   "nimi": "Kunnanhallitus 14.12.2026 § 482 (PDF)",
+   "url": "https://tuusula.oncloudos.com/kokous/418D7A0DXADBAX44FFXA994X219073F2E1C4-12.PDF"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-04-07",
+   "mita": "Ennakkoäänestys alkaa."
+  },
+  {
+   "pvm": "2027-04-13",
+   "mita": "Ennakkoäänestys päättyy."
+  },
+  {
+   "pvm": "2027-04-18",
+   "mita": "Eduskuntavaalien vaalipäivä. Äänestyspaikat ovat auki kello 9–20."
+  }
+ ]
+}
