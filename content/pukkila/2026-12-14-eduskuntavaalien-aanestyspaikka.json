@@ -1,0 +1,36 @@
+{
+ "kunta": "pukkila",
+ "pvm": "2026-12-14",
+ "julkaistu": "2026-12-24",
+ "toimielin": "Kunnanhallitus",
+ "pykala": "§ 157",
+ "aiheet": [],
+ "otsikko": "Pukkilassa voi äänestää eduskuntavaaleissa Hyvinvointikeskus Onnissa",
+ "ingressi": "Pukkilan äänestyspaikka on Hyvinvointikeskus Onni, Onnintie 3, sekä ennakkoäänestyksessä että vaalipäivänä. Ennakkoäänestys on 7.–13.4.2027 ja vaalipäivä 18.4.2027.",
+ "merkitys": "Ennakkoon voi äänestää kaikkina seitsemänä päivänä. Torstaina äänestyspaikka on auki iltapäivällä ja illalla.",
+ "teksti": [
+  "Ennakkoäänestyspaikan aukioloajat:",
+  "- maanantaina, tiistaina ja keskiviikkona kello 9–14\n- torstaina kello 14–19\n- perjantaina kello 9–14\n- lauantaina ja sunnuntaina kello 10–14",
+  "Yleisen ennakkoäänestyspaikan lisäksi Onninkodeissa järjestetään laitosäänestys. Kunnanhallitus teki päätöksen ehdotuksen mukaisesti."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Pukkilan kunnanhallitus 14.12.2026 § 157 (pöytäkirja, PDF)",
+   "url": "https://rcipservices.dwres.es/documentviewer_v1/api/DWDocumentDownload/pukkila.docuware.cloud/single/auto/inline/TFlrT0tiaFBVUUYwMlp4TkU5aTVuUnIrMDJFbTgyQkMrc1V6bzZBOEpxNWMzMk1ubWROQXpEcE9mUEp5Mkk5SWkwS1l3SnNYOHNBK21wZkVteTNLLzlZQjZNd1JLZy92U3lVbWkrSEt5Y3RlbFBraE0vZzZPdjZIb2djcVNiNy9kTkw4Z3E5RVZmelIxRlN5UWZReFU5NkN1dVNhRzJyRmJveFphSlNnTHNjPQ#pykala-157"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-04-07",
+   "mita": "Ennakkoäänestys alkaa."
+  },
+  {
+   "pvm": "2027-04-13",
+   "mita": "Ennakkoäänestys päättyy."
+  },
+  {
+   "pvm": "2027-04-18",
+   "mita": "Eduskuntavaalien vaalipäivä."
+  }
+ ]
+}
