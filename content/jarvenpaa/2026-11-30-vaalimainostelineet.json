@@ -1,0 +1,35 @@
+{
+ "kunta": "jarvenpaa",
+ "pvm": "2026-11-30",
+ "julkaistu": "2026-12-24",
+ "toimielin": "Kaupunginhallitus",
+ "pykala": "§ 322",
+ "aiheet": [
+  "talous"
+ ],
+ "otsikko": "Vaalimainokset tulevat kuuteen paikkaan Järvenpäässä maaliskuun lopussa",
+ "ingressi": "Järvenpään kaupunki pystyttää eduskuntavaalien mainostelineet kuuteen paikkaan viimeistään 30.3.2027. Mainoksia saa laittaa telineisiin aikaisintaan 31.3.2027.",
+ "merkitys": "Kaupungin alueilla vaalimainoksia saa olla vain näissä telineissä, paitsi mainoslaitteissa ja -pinnoissa, joiden käyttöoikeuden kaupunki on sopimuksella luovuttanut muille. Telineet poistetaan aikaisintaan 20.4.2027 vaalien jälkeen.",
+ "teksti": [
+  "Telineiden paikat:",
+  "- Järnefeltinkadun varsi kävelykadulla, torialueen länsireunalla\n- Haarajoenkatu Haarajoen koulun kohdalla\n- Oksapolku Wärtsilänkadun alikulun ja entisen Jampan ostoskeskuksen välillä\n- Helsingintie Lääkärinkujan lähellä\n- Kyröläntie lähellä Horsmatien risteystä, Puistotien suuntaan\n- Vanhankyläntie Rasipolun kohdalla",
+  "Jokainen vaaleihin osallistuva puolue, valitsijayhdistys ja yhteislista saa yhden paikan jokaisesta telineestä. Mainosten asettamisesta ja kunnosta vastaa paikan saanut itse. Mainokset pitää poistaa viimeistään 19.4.2027.",
+  "Kaupunki voi poistaa mainokset, jotka on laitettu sen alueille luvatta. Vaalipäivä on 18.4.2027. Kaupunginhallitus teki päätöksen ehdotuksen mukaisesti."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kaupunginhallitus 30.11.2026 § 322",
+   "url": "https://jarvenpaa.cloudnc.fi/fi-FI/content/47092/16661"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-03-31",
+   "mita": "Ensimmäinen päivä, jolloin vaalimainoksia saa laittaa telineisiin."
+  },
+  {
+   "pvm": "2027-04-19",
+   "mita": "Viimeinen päivä poistaa vaalimainokset telineistä."
+  }
+ ]
+}
