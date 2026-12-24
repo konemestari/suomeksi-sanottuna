@@ -1,0 +1,29 @@
+{
+ "kunta": "riihimaki",
+ "pvm": "2026-12-21",
+ "julkaistu": "2026-12-25",
+ "toimielin": "Kirjastonjohtaja",
+ "pykala": "",
+ "aiheet": [
+  "vapaa-aika"
+ ],
+ "otsikko": "Alle 18-vuotias saa Riihimäellä uuden kirjastokortin maksutta kadonneen tilalle",
+ "ingressi": "Riihimäen kirjastonjohtaja päätti, että kadonneen kirjastokortin tilalle saa uuden ilmaiseksi, jos on alle 18-vuotias. Tähän asti ikäraja on ollut 15 vuotta.",
+ "merkitys": "Muutos tulee voimaan 1.1.2027. Aikuisille uusi kortti kadonneen tilalle maksaa 2 euroa.",
+ "teksti": [
+  "Ensimmäinen kirjastokortti on kaikille ilmainen.",
+  "Ratamo-kirjastojen johtoryhmä päätti muutoksesta lokakuussa 2026."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kirjastonjohtaja 21.12.2026 (viranhaltijapäätös)",
+   "url": "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=609777"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-01",
+   "mita": "Uusi ikäraja tulee voimaan."
+  }
+ ]
+}
