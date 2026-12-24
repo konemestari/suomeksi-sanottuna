@@ -1,0 +1,33 @@
+{
+ "kunta": "hyvinkaa",
+ "pvm": "2026-12-15",
+ "julkaistu": "2026-12-25",
+ "toimielin": "Tekninen johtaja",
+ "pykala": "",
+ "aiheet": [
+  "vapaa-aika"
+ ],
+ "otsikko": "Hyvinkään Suurmarkkinat ovat 27.3.2027 ja Joulumarkkinat 27.11.2027",
+ "ingressi": "Hyvinkään tekninen johtaja hyväksyi sopimuksen kaksista markkinoista vuonna 2027. Ne järjestää Tori- ja markkinakaupan palvelukeskus Oy.",
+ "merkitys": "Markkinat ovat lauantaisin keskustassa kirjastonaukiolla, kauppatorilla ja Willantorilla. Alueeseen kuuluu myös osa Torikannen pysäköintialueesta.",
+ "teksti": [
+  "Suurmarkkinat ovat pääsiäismarkkinat. Tapahtumien rakenteita voidaan pystyttää jo edeltävänä päivänä.",
+  "Torin vuosipaikkalaiset saavat paikan markkina-alueelta ilman eri maksua. Järjestäjä maksaa kaupungille yhteensä 500 euroa ja arvonlisäveron sekä erikseen lisäpalveluista, kuten sähköstä."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Tekninen johtaja 15.12.2026 (viranhaltijapäätös)",
+   "url": "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106842"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-03-27",
+   "mita": "Hyvinkään Suurmarkkinat."
+  },
+  {
+   "pvm": "2027-11-27",
+   "mita": "Hyvinkään Joulumarkkinat."
+  }
+ ]
+}
