@@ -1,0 +1,35 @@
+{
+ "kunta": "hyvinkaa",
+ "pvm": "2026-12-21",
+ "julkaistu": "2026-12-24",
+ "toimielin": "Kaupunginhallitus",
+ "pykala": "§ 358",
+ "aiheet": [
+  "rakentaminen",
+  "talous"
+ ],
+ "otsikko": "Karttojen, tonttijakojen ja kiinteistötoimitusten hinnat nousevat Hyvinkäällä",
+ "ingressi": "Hyvinkään kaupunginhallitus hyväksyi tonttipalvelujen ja kaavoituksen uudet hinnat vuodelle 2027. Hinnat nousevat keskimäärin vähintään noin 3,4 prosenttia.",
+ "merkitys": "Muutos koskee niitä, jotka varaavat kaupungilta tontin, tilaavat karttoja tai tarvitsevat kiinteistötoimituksen tai tonttijaon. Uudet hinnat tulevat voimaan 1.1.2027.",
+ "teksti": [
+  "Edellinen hinnasto tuli voimaan 1.1.2025. Korotuksia perustellaan henkilöstö- ja aineistokulujen nousulla.",
+  "Hinnastoa on myös yksinkertaistettu. Erilaisten otteiden ja asiakirjojen hintoja on yhtenäistetty, ja tonttien varausmaksut määritellään tarkemmin yritystonteille sekä kerros- ja rivitalotonteille. Karttaotteet ja muut asiakirjat toimitetaan lähtökohtaisesti sähköisesti.",
+  "Kaupunginhallitus teki päätöksen esityksen mukaan. Hinnat tulevat voimaan, vaikka päätökseen haettaisiin muutosta."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kaupunginhallitus 21.12.2026 § 358 (verkkosivu)",
+   "url": "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108513"
+  },
+  {
+   "nimi": "Kaupunginhallitus 21.12.2026 § 358 (PDF)",
+   "url": "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=3&docid=1108513"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-01",
+   "mita": "Uudet hinnat tulevat voimaan."
+  }
+ ]
+}
