@@ -1,0 +1,44 @@
+{
+ "kunta": "porvoo",
+ "pvm": "2026-11-24",
+ "julkaistu": "2026-12-25",
+ "toimielin": "Kaupunkikehityslautakunta",
+ "pykala": "§ 192",
+ "aiheet": [
+  "liikenne",
+  "talous"
+ ],
+ "otsikko": "Asukaspysäköinnin vuosihinta nousee Porvoossa 200 eurosta 360 euroon",
+ "ingressi": "Porvoon kaupunkikehityslautakunta hyväksyi kaupunki-infran hinnaston vuodelle 2027. Pysäköintitunnusten hinnat nousevat, mutta maksullisten pysäköintipaikkojen tuntihinnat eivät muutu.",
+ "merkitys": "Uudet hinnat ovat voimassa 1.1.2027 alkaen. Pysäköintitunnusten korotus koskee niitä, joilla on asukas- tai yrityspysäköinnin tunnus. Myös joitakin muita maksuja korotetaan, esimerkiksi ajoneuvojen siirtomaksuja.",
+ "teksti": [
+  "Pysäköintitunnusten hinnat vuonna 2027 (nykyinen hinta suluissa):",
+  "- asukaspysäköinti: 360 euroa vuodessa (200)\n- yrityspysäköinti: 2 000 euroa vuodessa (1 395)\n- yrityspysäköinti: 315 euroa kuukaudessa (220)",
+  "Maksullisilla pysäköintipaikoilla tuntihinta on edelleen 2,20 euroa vyöhykkeellä 1 ja 1,00 euroa vyöhykkeellä 2.",
+  "Hinnastossa on myös muun muassa toripaikkojen, venepaikkojen ja aluevuokrien hinnat. Valmistelun mukaan hinnoittelun perusteita ja hintoja on yhtenäistetty ja päivitetty."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kaupunkikehityslautakunta 24.11.2026 § 192 (verkkosivu)",
+   "url": "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261819-14"
+  },
+  {
+   "nimi": "Kaupunkikehityslautakunta 24.11.2026 § 192 (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261819-14.PDF"
+  },
+  {
+   "nimi": "Liite: hinnasto 2027 luettelona (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261819-14-122809.PDF"
+  },
+  {
+   "nimi": "Liite: hinnasto 2027 taulukkona, jossa muutokset (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261819-14-122721.PDF"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-01",
+   "mita": "Uudet hinnat tulevat voimaan."
+  }
+ ]
+}
