@@ -376,12 +376,11 @@
   "kunta": "sipoo",
   "pvm": "2026-11-23",
   "toimielin": "Kunnanhallitus",
-  "tila": "odottaa",
+  "tila": "julkaistu",
   "kriteeri": 3,
   "syy": null,
   "lajiteltu": "2026-12-20",
-  "takautuva": true,
-  "vaikutusaika": "avoin"
+  "takautuva": true
  },
  "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261178-14": {
   "kunta": "sipoo",
