@@ -1,0 +1,36 @@
+{
+ "kunta": "riihimaki",
+ "pvm": "2026-12-14",
+ "julkaistu": "2026-12-25",
+ "toimielin": "Kaupunginhallitus",
+ "pykala": "327 §",
+ "aiheet": [],
+ "otsikko": "Näissä paikoissa Riihimäellä äänestetään vaalipäivänä 18.4.2027",
+ "ingressi": "Riihimäen kaupunginhallitus päätti eduskuntavaalien vaalipäivän äänestyspaikat. Äänestysalueita on kahdeksan.",
+ "merkitys": "Vaalipäivänä voi äänestää vain oman äänestysalueensa paikassa. Tieto siitä on äänioikeusrekisterissä. Ennakkoäänestys on kotimaassa 7.–13.4.2027.",
+ "teksti": [
+  "Vaalipäivän äänestyspaikat:",
+  "- alue 1: Kalevantalo, Kalevankatu 5–11\n- alue 2: Hyria Riihimäki, liikuntahalli, Arjavirrankatu 4\n- alue 3: Uramon koulu, Uramontie 63\n- alue 4: Peltosaaren nuorisotila, Jupiterinkatu 5\n- alue 5: Herajoen koulu, Rintapellontie 14\n- alue 6: Lasitehtaan koulu, Tehtaankatu 27\n- alue 7: Istuinkiven liikuntahalli, Pohjoinen Rautatienkatu 40\n- alue 8: Patastenmäen koulu, Patastenmäentie 42",
+  "Tässä päätöksessä ei ole mukana ennakkoäänestyspaikkoja."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kaupunginhallitus 14.12.2026 327 § (verkkosivu)",
+   "url": "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=607876"
+  },
+  {
+   "nimi": "Kaupunginhallitus 14.12.2026 327 § (PDF)",
+   "url": "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=3&docid=607876"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-04-07",
+   "mita": "Ennakkoäänestys alkaa (päättyy 13.4.2027)."
+  },
+  {
+   "pvm": "2027-04-18",
+   "mita": "Eduskuntavaalien vaalipäivä."
+  }
+ ]
+}
