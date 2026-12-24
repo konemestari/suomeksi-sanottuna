@@ -1,0 +1,26 @@
+{
+ "kunta": "karkola",
+ "pvm": "2026-12-14",
+ "julkaistu": "2026-12-25",
+ "toimielin": "Kunnanhallitus",
+ "pykala": "§ 234",
+ "aiheet": [],
+ "otsikko": "Kärkölän kirjaamon kuittausviestit sähköposteihin eivät ole tulleet kaikille",
+ "ingressi": "Kärkölän kunnanhallitus vastasi kuntalaisaloitteeseen kirjaamon automaattivastauksista ja verkkosivujen palautteista. Osa sähköpostin lähettäjistä on jäänyt ilman kuittausta, ja kunta selvittää korjausta.",
+ "merkitys": "Jos haluat vastauksen verkkosivuilla annettuun palautteeseen, valitse lomakkeesta sitä koskeva kohta ja anna sähköpostiosoitteesi. Ulkoalueita koskevat ilmoitukset ja palautteet kannattaa lähettää osoitteessa karkola.spotilla.fi/tiketti.",
+ "teksti": [
+  "Kirjaamolla on käytössä automaattinen vastaus, mutta järjestelmä lähettää sen samalle lähettäjälle vain kerran sinä aikana, kun vastaus on yhtäjaksoisesti päällä. Vastaukset käynnistettiin uudelleen 8.12.2026, jolloin ne alkoivat taas toimia. Kunta selvittää ICT-palveluja tuottavan Tiera Oy:n kanssa, miten kuittaus saataisiin jokaiseen viestiin.",
+  "Aloitteessa ehdotettiin automaattista kuittausta kaikkiin kirjaamon sähköposteihin. Lisäksi siinä esitettiin, että palautteen antajalle kerrotaan, kenelle palaute on lähetetty, tai että lomakkeesta poistetaan vastauksen pyytäminen.",
+  "Kunnanhallitus totesi yksimielisesti, että asiasta on tehty selvitys eikä se anna aihetta muihin toimiin. Aloitteen käsittely päättyi."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kunnanhallitus 14.12.2026 § 234 (verkkosivu)",
+   "url": "https://karkola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026701-8"
+  },
+  {
+   "nimi": "Kunnanhallitus 14.12.2026 § 234 (PDF)",
+   "url": "https://karkola.oncloudos.com/kokous/2026701-8.PDF"
+  }
+ ]
+}
