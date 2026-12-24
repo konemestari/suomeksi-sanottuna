@@ -60,6 +60,19 @@ Juttuun lisätään kenttä `"paivamaarat"`, kun lähteessä on asukkaalle tärk
 - Ei suhteutettuja lukuja (€/asukas), ellei lähteessä ole sekä luku että asukasmäärä.
 - Puolueiden nimet kirjoitetaan isolla, kun kyse on puolueesta (Keskustan valtuustoryhmä, Vihreiden valtuustoryhmä), jotta niitä ei sekoiteta yleissanoihin.
 
+## 4b. Tavallisimmat virheet
+
+Faktantarkistuksissa ja jälkitarkastuksessa toistuneet virheet (kooste 25.12.2026). Käy lista läpi ennen kuin juttu lähetetään tarkistukseen.
+
+- **Aloitteen vastaus:** valtuusto yleensä *merkitsee vastauksen tiedoksi* ja *toteaa aloitteen loppuun käsitellyksi*. Ei kirjoiteta ”hyväksyi vastauksen”, ellei päätöksessä sanota niin. Käsittelyn päättyminen kerrotaan.
+- **”Ei kerrota” -virke:** väite, että aikataulua, hintaa tai muuta tietoa ei ole, tarkistetaan myös pykälän liitteistä (sopimus, selostus, tarjouspyyntö, taksa). Jos liitettä ei saa auki, kirjoitetaan ”päätöstekstissä ei kerrota”.
+- **Perustelu ei ole tosiasia:** valmistelun arvio, perustelu ja aikataulu merkitään sanoilla ”valmistelun mukaan” tai ”kunnan mukaan”. Tavoitetta ei kirjoiteta lopputuloksena.
+- **Koko päätös:** jos päätöksessä on monta kohtaa, juttu ei anna kuvaa, että niitä on vain yksi. Myös poistetut ja lisätyt kohdat, palautukset ja se, kuka päättää lopusta, mainitaan.
+- **Rajaus ”koskee vain”:** ”Mitä tämä tarkoittaa sinulle?” -osiossa ei rajata vaikutusta suppeammaksi kuin lähde. Jos muutoksia on muitakin, sanotaan ”muun muassa”.
+- **Suunta ja syy:** summan muutokselle annetaan vain lähteen syyt, ja usean vuoden kehitys tarkistetaan vuosi kerrallaan taulukosta (esim. laina pienenee ensin ja kasvaa sitten).
+- **Rooli ja nimi:** henkilöä ei nimetä jäseneksi tai valtuutetuksi, ellei lähde sano niin. Toimielimen ja paikan nimi kopioidaan lähteestä.
+- **Vero ja yksikkö:** maksusta kerrotaan, sisältyykö siihen arvonlisävero, jos lähde kertoo sen.
+
 ## 5. Puolueet ja äänestykset
 
 - **Aloitteet:** kerrotaan aloitteen jättänyt valtuustoryhmä tai nimetyt valtuutetut sellaisina kuin asiakirja ne kertoo. Allekirjoittajia ei arvata käsialasta, eikä ”ym.”-lyhennettä käytetä.
