@@ -1,0 +1,34 @@
+{
+ "kunta": "pukkila",
+ "pvm": "2026-12-14",
+ "julkaistu": "2026-12-24",
+ "toimielin": "Kunnanhallitus",
+ "pykala": "§ 159",
+ "aiheet": [
+  "rakentaminen"
+ ],
+ "otsikko": "Hyvinvointialue vuokraa osan Onnin terveyssiivestä Pukkilassa helmikuusta 2027",
+ "ingressi": "Pukkilan kunnanhallitus päätti vuokrata Itä-Uudenmaan hyvinvointialueelle tiloja Hyvinvointikeskus Onnin terveyssiivestä 1.2.2027 alkaen. Nykyinen vuokrasopimus päättyy 31.1.2027.",
+ "merkitys": "Kunta haluaa, että terveyspalveluja voi jatkossakin saada Pukkilasta. Pöytäkirjassa ei kerrota, mitä palveluja tiloissa järjestetään helmikuusta alkaen.",
+ "teksti": [
+  "Hyvinvointialue irtisanoi terveyssiiven nykyisen sopimuksen, mutta tarvitsee osan tiloista. Se vuokraa kolme huonetta, varaston ja siivouskomeron sekä osuuden yhteisistä tiloista, yhteensä 84,80 neliömetriä. Vuokra on 1 431,33 euroa kuukaudessa, ja sopimukseen kirjataan kolmen kuukauden irtisanomisaika.",
+  "Kunta voi neuvotella hyvinvointialueen kanssa myös tilojen käytöstä HUSin laboratoriota tai sote-auton tukipalveluja varten. Kunnanhallitus valtuutti kunnanjohtajan tai hyvinvointijohtajan päättämään siitä.",
+  "Kunnanhallitus teki päätöksen ehdotuksen mukaisesti."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Pukkilan kunnanhallitus 14.12.2026 § 159 (pöytäkirja, PDF)",
+   "url": "https://rcipservices.dwres.es/documentviewer_v1/api/DWDocumentDownload/pukkila.docuware.cloud/single/auto/inline/TFlrT0tiaFBVUUYwMlp4TkU5aTVuUnIrMDJFbTgyQkMrc1V6bzZBOEpxNWMzMk1ubWROQXpEcE9mUEp5Mkk5SWkwS1l3SnNYOHNBK21wZkVteTNLLzlZQjZNd1JLZy92U3lVbWkrSEt5Y3RlbFBraE0vZzZPdjZIb2djcVNiNy9kTkw4Z3E5RVZmelIxRlN5UWZReFU5NkN1dVNhRzJyRmJveFphSlNnTHNjPQ#pykala-159"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-31",
+   "mita": "Hyvinvointialueen nykyinen vuokrasopimus päättyy."
+  },
+  {
+   "pvm": "2027-02-01",
+   "mita": "Uusi vuokrasopimus alkaa."
+  }
+ ]
+}
