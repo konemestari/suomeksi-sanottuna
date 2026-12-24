@@ -4024,5 +4024,122 @@
   "kriteeri": null,
   "syy": "rutiini",
   "lajiteltu": "2026-12-24"
+ },
+ "https://mantsalad10.oncloudos.com/vhp/202633256.PDF": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-16",
+  "toimielin": "Viranhaltija",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25"
+ },
+ "https://nurmijarvi10.oncloudos.com/vhp/202677421.PDF": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-09",
+  "toimielin": "Viranhaltija",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25"
+ },
+ "https://nurmijarvi10.oncloudos.com/vhp/202677417.PDF": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-09",
+  "toimielin": "Viranhaltija",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25"
+ },
+ "https://sipoofi.oncloudos.com/vhp/202670677.PDF": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-07",
+  "toimielin": "Viranhaltija",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25"
+ },
+ "https://tuusula.oncloudos.com/vhp/E34AA68EX0F23X4A87XB611XB9D4D5F747D3.PDF": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-15",
+  "toimielin": "Viranhaltija",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25"
+ },
+ "https://tuusula.oncloudos.com/vhp/DBD5D27AXBC2FX4ABEXB035X88716958EB30.PDF": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-08",
+  "toimielin": "Viranhaltija",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25"
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=609777": {
+  "kunta": "riihimaki",
+  "pvm": "2026-12-21",
+  "toimielin": "Viranhaltija",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25"
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=606856": {
+  "kunta": "riihimaki",
+  "pvm": "2026-12-09",
+  "toimielin": "Viranhaltija",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25"
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=606145": {
+  "kunta": "riihimaki",
+  "pvm": "2026-12-08",
+  "toimielin": "Viranhaltija",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1108375": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-18",
+  "toimielin": "Viranhaltija",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25"
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106842": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-15",
+  "toimielin": "Viranhaltija",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47384/23": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-21",
+  "toimielin": "Viranhaltija",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25"
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47352/23": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-18",
+  "toimielin": "Viranhaltija",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25"
  }
 }
