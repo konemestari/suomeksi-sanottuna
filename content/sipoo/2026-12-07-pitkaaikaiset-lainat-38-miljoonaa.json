@@ -1,0 +1,38 @@
+{
+ "kunta": "sipoo",
+ "pvm": "2026-12-07",
+ "julkaistu": "2026-12-25",
+ "toimielin": "Kunnanjohtaja",
+ "pykala": "§ 34",
+ "aiheet": [
+  "talous"
+ ],
+ "otsikko": "Sipoo ottaa 38 miljoonaa euroa pitkäaikaista lainaa",
+ "ingressi": "Sipoon kunnanjohtaja päätti ottaa kaksi lainaa Kuntarahoitus Oyj:ltä. Toinen on 20 ja toinen 18 miljoonaa euroa.",
+ "merkitys": "Lainat perustuvat vuoden 2026 talousarvioon. Päätöksessä ei kerrota vaikutuksista kunnan palveluihin.",
+ "teksti": [
+  "Kunta on vuoden 2026 aikana kattanut rahoitustarvettaan lyhytaikaisella lainalla. Sillä on rahoitettu investointeja ja pidetty yllä maksukykyä.",
+  "Tarjouksen jättivät Danske Bank, Kuntarahoitus, Nordea ja Uudenmaan Osuuspankki. Kuntarahoituksen tarjoukset olivat hinnaltaan halvimmat.",
+  "Lainojen korko on sidottu euriboriin, joten se vaihtelee markkinakoron mukaan. 20 miljoonan euron lainan korko on 12 kuukauden euribor ja 0,1 prosenttiyksikön marginaali. 18 miljoonan euron lainan korko on 6 kuukauden euribor ja 0,17 prosenttiyksikön marginaali.",
+  "Kunnanhallitus päätti elokuussa 2026 pyytää tarjouksia lainoista. Se valtuutti kunnanjohtajan valitsemaan lainanantajat ja nostamaan lainat."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kunnanjohtaja 7.12.2026 § 34 (viranhaltijapäätös)",
+   "url": "https://sipoofi.oncloudos.com/vhp/202670677.PDF"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2026-12-28",
+   "mita": "Viimeinen päivä tehdä oikaisuvaatimus päätöksestä.",
+   "peruste": "Päätös julkaistiin verkossa 7.12.2026. Kunnan jäsenen katsotaan saaneen siitä tiedon 7 päivän kuluttua, ja aikaa on siitä 14 päivää.",
+   "laskenta": {
+    "alku": "2026-12-07",
+    "tiedoksi": 7,
+    "paivia": 14,
+    "siirto": false
+   }
+  }
+ ]
+}
