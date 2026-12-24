@@ -1,0 +1,41 @@
+{
+ "kunta": "porvoo",
+ "pvm": "2026-11-24",
+ "julkaistu": "2026-12-24",
+ "toimielin": "Kaupunkikehityslautakunta",
+ "pykala": "§ 193",
+ "aiheet": [
+  "liikenne",
+  "talous"
+ ],
+ "otsikko": "Porvoo tarkensi, millä ehdoilla kaupunki avustaa tai hoitaa yksityisteitä",
+ "ingressi": "Porvoon kaupunkikehityslautakunta hyväksyi yksityisteiden avustusperiaatteet, jotka tulevat voimaan 1.1.2027. Mukana ovat nyt myös ehdot, joilla kaupunki voi ottaa tien kunnossapidon hoidettavakseen.",
+ "merkitys": "Periaatteet koskevat yksityisteiden tiekuntia ja tien varrella asuvia. Kaupunki arvioi kaikki jo hoitamansa yksityistiet uusien sääntöjen mukaan ja tekee niistä uudet sopimukset.",
+ "teksti": [
+  "Kunnossapitoavustuksen ehtoja ovat muun muassa:",
+  "- tiellä on tiekunta ja vähintään kolme osakasta, joista ainakin yksi asuu tien varrella vakituisesti\n- tie pidetään henkilöautolla ajettavassa kunnossa koko vuoden, mutta lyhyt katko kelirikon aikana sallitaan\n- liikennettä ei kielletä liikennemerkeillä, paitsi kelirikon aikana\n- tiekunta on kerännyt osakkailta maksuja edellisenä vuonna.",
+  "Avustusta ei saa tie, jonka varrella on vain vapaa-ajan asuntoja, metsää tai peltoja.",
+  "Kaupunki voi ottaa tien hoidettavakseen enintään neljäksi vuodeksi kerrallaan, jos tiekunta hakee sitä. Ehtona on muun muassa, että tie palvelee vähintään kolmea ympärivuotista osakasta. Lisäksi sen pitää olla liikenteellisesti merkittävä läpikulkutie, tai sillä pitää olla paljon ulkopuolista liikennettä, joka johtuu asemakaava-alueiden välisestä maankäytöstä.",
+  "Emma Antell-Neem ehdotti, että kaupunki voisi perustellusta syystä poiketa periaatteista. Ehdotus raukesi, koska kukaan ei kannattanut sitä."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kaupunkikehityslautakunta 24.11.2026 § 193 (verkkosivu)",
+   "url": "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261819-15"
+  },
+  {
+   "nimi": "Kaupunkikehityslautakunta 24.11.2026 § 193 (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261819-15.PDF"
+  },
+  {
+   "nimi": "Liite: Yksityisteiden avustusperiaatteet 1.1.2027 (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261819-15-122707.PDF"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-01",
+   "mita": "Uudet avustusperiaatteet tulevat voimaan."
+  }
+ ]
+}
