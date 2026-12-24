@@ -2127,6 +2127,20 @@
    "pvm": "2026-12-16",
    "toimielin": "Sivistyslautakunta",
    "kasitelty": "2026-12-23"
+  },
+  {
+   "kunta": "nurmijarvi",
+   "id": "20261030",
+   "pvm": "2026-12-15",
+   "toimielin": "Hyvinvointilautakunta",
+   "kasitelty": "2026-12-24"
+  },
+  {
+   "kunta": "sipoo",
+   "id": "20261189",
+   "pvm": "2026-12-15",
+   "toimielin": "Koulutusvaliokunta ⁄ Utskottet för utbildning",
+   "kasitelty": "2026-12-24"
   }
  ],
  "taydennys": {

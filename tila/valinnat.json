@@ -306,12 +306,11 @@
   "kunta": "askola",
   "pvm": "2026-12-03",
   "toimielin": "Rakennus- ja ympäristöjaosto",
-  "tila": "odottaa",
-  "kriteeri": 3,
-  "syy": null,
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
   "lajiteltu": "2026-12-20",
-  "takautuva": true,
-  "vaikutusaika": "2026-12-28"
+  "takautuva": true
  },
  "https://askola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026450-7": {
   "kunta": "askola",
@@ -1605,7 +1604,7 @@
   "kunta": "pukkila",
   "pvm": "2026-11-23",
   "toimielin": "Kunnanhallitus",
-  "tila": "odottaa",
+  "tila": "julkaistu",
   "kriteeri": 3,
   "syy": null,
   "lajiteltu": "2026-12-21",
@@ -3911,5 +3910,122 @@
   "kriteeri": null,
   "syy": "rutiini",
   "lajiteltu": "2026-12-23"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261030-1": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-24"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261030-2": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-24"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261030-3": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-24"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261030-4": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-24"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261030-5": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-15",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-24"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261189-1": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-15",
+  "toimielin": "Koulutusvaliokunta ⁄ Utskottet för utbildning",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-24"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261189-2": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-15",
+  "toimielin": "Koulutusvaliokunta ⁄ Utskottet för utbildning",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-24"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261189-3": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-15",
+  "toimielin": "Koulutusvaliokunta ⁄ Utskottet för utbildning",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-24"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261189-4": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-15",
+  "toimielin": "Koulutusvaliokunta ⁄ Utskottet för utbildning",
+  "tila": "odottaa",
+  "kriteeri": 7,
+  "syy": null,
+  "lajiteltu": "2026-12-24"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261189-5": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-15",
+  "toimielin": "Koulutusvaliokunta ⁄ Utskottet för utbildning",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-24"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261189-6": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-15",
+  "toimielin": "Koulutusvaliokunta ⁄ Utskottet för utbildning",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-24"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261189-7": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-15",
+  "toimielin": "Koulutusvaliokunta ⁄ Utskottet för utbildning",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-24"
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261189-8": {
+  "kunta": "sipoo",
+  "pvm": "2026-12-15",
+  "toimielin": "Koulutusvaliokunta ⁄ Utskottet för utbildning",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-24"
  }
 }
