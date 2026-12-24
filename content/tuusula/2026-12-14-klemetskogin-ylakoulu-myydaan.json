@@ -1,0 +1,36 @@
+{
+ "kunta": "tuusula",
+ "pvm": "2026-12-14",
+ "julkaistu": "2026-12-24",
+ "toimielin": "Kunnanhallitus",
+ "pykala": "§ 494",
+ "aiheet": [
+  "koulut",
+  "talous"
+ ],
+ "otsikko": "Klemetskogin yläkoulu myydään 110 000 eurolla",
+ "ingressi": "Tuusulan kunnanhallitus hyväksyi 110 000 euron tarjouksen Klemetskogin yläkoulun kiinteistöstä. Hinta on alle 392 000 euron, jonka kunta oli asettanut alarajaksi huutokaupassa.",
+ "merkitys": "Kauppa ei ole vielä varma: se peruuntuu, jos ostaja ei saa lainaa 15.1.2027 mennessä. Päätöksessä ei kerrota, mihin rakennusta aiotaan käyttää.",
+ "teksti": [
+  "Kiinteistö oli huutokaupassa 19.10.–15.11.2026. Tarjouksia teki 14 huutajaa, ja korkein tarjous oli 43 000 euroa. Kunta neuvotteli korkeimman tarjouksen tehneen kanssa, ja lopullinen tarjous nousi 110 000 euroon.",
+  "Alaraja eli hintavaraus perustui puolueettoman kiinteistöarvioijan arvioon. Valmistelun mukaan ei ole syytä olettaa, että uusi huutokauppa toisi kunnalle paremman tuloksen.",
+  "Klemetskogin koulun ylläpito on maksanut keskimäärin 68 300 euroa vuodessa vuosina 2023–2025. Summassa on mukana myös alakoulu.",
+  "Kunnanhallitus teki päätöksen yksimielisesti."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kunnanhallitus 14.12.2026 § 494 (verkkosivu)",
+   "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=418D7A0DXADBAX44FFXA994X219073F2E1C4-24"
+  },
+  {
+   "nimi": "Kunnanhallitus 14.12.2026 § 494 (PDF)",
+   "url": "https://tuusula.oncloudos.com/kokous/418D7A0DXADBAX44FFXA994X219073F2E1C4-24.PDF"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-15",
+   "mita": "Kauppa peruuntuu, jos ostaja ei ole saanut lainaa tähän mennessä."
+  }
+ ]
+}
