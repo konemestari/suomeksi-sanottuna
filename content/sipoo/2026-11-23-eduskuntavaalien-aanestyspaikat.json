@@ -1,0 +1,43 @@
+{
+ "kunta": "sipoo",
+ "pvm": "2026-11-23",
+ "julkaistu": "2026-12-24",
+ "toimielin": "Kunnanhallitus",
+ "pykala": "§ 324",
+ "aiheet": [],
+ "otsikko": "Näissä paikoissa Sipoossa voi äänestää eduskuntavaaleissa keväällä 2027",
+ "ingressi": "Sipoossa voi äänestää ennakkoon 7.–13.4.2027 Nikkilän pääkirjastossa ja Söderkullan kirjastossa. Vaalipäivänä 18.4.2027 äänestetään oman äänestysalueen paikassa kello 9–20.",
+ "merkitys": "Kiertäviä ennakkoäänestyspaikkoja ei enää järjestetä, koska useimmat niistä eivät ole esteettömiä. Västerskogin alueen vaalipäivän äänestyspaikka vaihtuu Hedåsenista Gumbontaloon.",
+ "teksti": [
+  "**Ennakkoäänestys 7.–13.4.2027:**",
+  "- Sipoon pääkirjasto, Pohjoinen Koulutie 2, Nikkilä\n- Söderkullan kirjasto, Amiraalintie 2, Söderkulla",
+  "Molemmat ovat auki keskiviikosta perjantaihin kello 9–18, lauantaina ja sunnuntaina kello 10–18 sekä maanantaina ja tiistaina kello 9–20.",
+  "**Vaalipäivän äänestyspaikat 18.4.2027:**",
+  "- Paippinen: Norra Paipis skola, Paippistentie 1098\n- Talma: Talman koulu, uudempi paviljonki, Satotalmantie 17\n- Kirkonkylä: Sipoon Enter, Iso Kylätie 14\n- Nikkilä: Nikkilän Sydän, Iso Kylätie 12\n- Västerskog: Gumbontalo, Gumbontie 222\n- Söderkulla: Miili (Sipoonlahden koulu), Söderkullan koulutie 7\n- Box: Boxby skola, Spjutsundintie 71",
+  "Hedåsen ei ole käytettävissä vaalipäivänä. Hoivakodeissa ja muissa laitoksissa järjestetään ennakkoäänestys niissä hoidettaville. Kunnanhallitus teki päätöksen yksimielisesti."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kunnanhallitus 23.11.2026 § 324 (verkkosivu)",
+   "url": "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261178-14"
+  },
+  {
+   "nimi": "Kunnanhallitus 23.11.2026 § 324 (PDF)",
+   "url": "https://sipoofi.oncloudos.com/kokous/20261178-14.PDF"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-04-07",
+   "mita": "Ennakkoäänestys alkaa."
+  },
+  {
+   "pvm": "2027-04-13",
+   "mita": "Ennakkoäänestys päättyy."
+  },
+  {
+   "pvm": "2027-04-18",
+   "mita": "Eduskuntavaalien vaalipäivä. Äänestyspaikat ovat auki kello 9–20."
+  }
+ ]
+}
