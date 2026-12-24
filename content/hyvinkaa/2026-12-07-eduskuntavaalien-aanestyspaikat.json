@@ -1,0 +1,38 @@
+{
+ "kunta": "hyvinkaa",
+ "pvm": "2026-12-07",
+ "julkaistu": "2026-12-25",
+ "toimielin": "Kaupunginhallitus",
+ "pykala": "§ 343",
+ "aiheet": [],
+ "otsikko": "Näissä paikoissa Hyvinkäällä äänestetään kevään 2027 eduskuntavaaleissa",
+ "ingressi": "Hyvinkään kaupunginhallitus päätti eduskuntavaalien äänestyspaikat. Ennakkoon voi äänestää kolmessa paikassa 7.–13.4.2027, ja vaalipäivä on sunnuntai 18.4.2027.",
+ "merkitys": "Vieremä-Paavolan alueella vaalipäivän äänestyspaikka vaihtuu Paavolan koulusta viereiseen Paavolataloon. Parantolan äänestysalue on poistettu. Muiden alueiden äänestyspaikat ovat samat kuin vuoden 2025 alue- ja kuntavaaleissa.",
+ "teksti": [
+  "Ennakkoäänestyspaikat ja aukioloajat:",
+  "- Kauppakeskus Willa, Torikatu 7: arkisin kello 9–20, viikonloppuna kello 11–16\n- Puolimatkan koulu, Uudenmaankatu 73: arkisin kello 14–20, viikonloppuna kello 11–16\n- Kipinä-talo, Kenkätehtaankatu 1: arkisin kello 14–20, viikonloppuna kello 11–16",
+  "Vaalipäivän äänestyspaikat:",
+  "- Vieremä-Paavola: Paavolatalo, Oraskatu 7\n- Sahanmäki: Pohjoispuiston koulu, Runeberginkatu 12\n- Mustamännistö: Hämeenkadun koulu, Hämeenkatu 36\n- Martti: Martintalo, Martintorinkuja 2\n- Viertola: Kipinä-talo, Kenkätehtaankatu 1\n- Kirjavatolppa-Sveitsi: Puolimatkan koulu, Uudenmaankatu 73\n- Hakala: Hakalantalo, nuorisotilat, Kuusamanpolku 4\n- Kruununpuisto: Tapainlinnan koulu, Torikatu 30\n- Hyvinkäänkylä: Hyvinkäänkylän koulu, Uudenmaankatu 169\n- Vehkoja: Vehkojan koulu, Männikkötie 6\n- Kytäjä: Kytäjän koulu, Kenkiäntie 71\n- Kaukas: Kaukasten juhlatalo, Jokipadontie 6",
+  "Valtuusto päätti Parantolan äänestysalueen poistamisesta maaliskuussa 2026. Sairaaloissa ja hoivayksiköissä järjestetään lisäksi laitosäänestys."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kaupunginhallitus 7.12.2026 § 343 (verkkosivu)",
+   "url": "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1105356"
+  },
+  {
+   "nimi": "Kaupunginhallitus 7.12.2026 § 343 (PDF)",
+   "url": "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=3&docid=1105356"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-04-07",
+   "mita": "Ennakkoäänestys alkaa (päättyy 13.4.2027)."
+  },
+  {
+   "pvm": "2027-04-18",
+   "mita": "Eduskuntavaalien vaalipäivä."
+  }
+ ]
+}
