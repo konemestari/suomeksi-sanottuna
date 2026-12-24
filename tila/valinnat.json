@@ -495,12 +495,11 @@
   "kunta": "tuusula",
   "pvm": "2026-12-09",
   "toimielin": "Kuntakehityslautakunta",
-  "tila": "odottaa",
+  "tila": "julkaistu",
   "kriteeri": 3,
   "syy": null,
   "lajiteltu": "2026-12-20",
-  "takautuva": true,
-  "vaikutusaika": "avoin"
+  "takautuva": true
  },
  "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=27F5B763X79DCX4CEBXAB8BXC51D8577A456-8": {
   "kunta": "tuusula",
