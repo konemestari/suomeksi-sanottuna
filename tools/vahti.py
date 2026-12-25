@@ -29,6 +29,7 @@ import hae_ktweb, hae_cloudnc, hae_docuware
 
 JUURI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TANAAN = datetime.date.today()
+KIRJAUS_ALKAA = "2026-11-20"  # tätä vanhemmista kokouksista on kirjattu vain tärkeät asiat
 
 RUTIINI = re.compile(
     r"laillisuu|päätösvaltaisuu|pöytäkirjan tarkast|tarkastajien valinta|pöytäkirjantarkast|"
@@ -263,7 +264,8 @@ def kirjaamatta(kunta, kasitellyt, valinnat, kaikki):
     raja = (TANAAN - datetime.timedelta(days=paivia)).isoformat()
     docu, tulos = None, []
     for k in kasitellyt.get("kokoukset", []):
-        if k["kunta"] != kunta["slug"] or (k.get("kasitelty") or "") < raja:
+        if k["kunta"] != kunta["slug"] or (k.get("kasitelty") or "") < raja \
+                or (k.get("pvm") or "") < KIRJAUS_ALKAA:
             continue
         if jar == "dynasty":
             p = dynasty_pykalat(host, k["id"])
