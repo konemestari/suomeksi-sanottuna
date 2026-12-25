@@ -1659,9 +1659,9 @@
   "kunta": "mantsala",
   "pvm": "2026-12-15",
   "toimielin": "Sivistyslautakunta",
-  "tila": "ohitettu",
-  "kriteeri": null,
-  "syy": "ei_vaikutusta",
+  "tila": "julkaistu",
+  "kriteeri": 4,
+  "syy": null,
   "lajiteltu": "2026-12-22"
  },
  "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026617-6": {
@@ -4141,5 +4141,275 @@
   "kriteeri": 3,
   "syy": null,
   "lajiteltu": "2026-12-25"
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026585-5": {
+  "kunta": "mantsala",
+  "pvm": "2026-12-07",
+  "toimielin": "Kunnanvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=E2614E18X7FADX47A5X93B0X1AA3E88BE885-3": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-07",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=E2614E18X7FADX47A5X93B0X1AA3E88BE885-4": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-07",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=E2614E18X7FADX47A5X93B0X1AA3E88BE885-5": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-07",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=E2614E18X7FADX47A5X93B0X1AA3E88BE885-6": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-07",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=E2614E18X7FADX47A5X93B0X1AA3E88BE885-7": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-07",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=E2614E18X7FADX47A5X93B0X1AA3E88BE885-8": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-07",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=E2614E18X7FADX47A5X93B0X1AA3E88BE885-9": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-07",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=E2614E18X7FADX47A5X93B0X1AA3E88BE885-10": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-07",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=E2614E18X7FADX47A5X93B0X1AA3E88BE885-12": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-07",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=E2614E18X7FADX47A5X93B0X1AA3E88BE885-18": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-07",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=E2614E18X7FADX47A5X93B0X1AA3E88BE885-19": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-07",
+  "toimielin": "Valtuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=E2614E18X7FADX47A5X93B0X1AA3E88BE885-20": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-07",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=606079": {
+  "kunta": "riihimaki",
+  "pvm": "2026-12-07",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=606083": {
+  "kunta": "riihimaki",
+  "pvm": "2026-12-07",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=606085": {
+  "kunta": "riihimaki",
+  "pvm": "2026-12-07",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=606087": {
+  "kunta": "riihimaki",
+  "pvm": "2026-12-07",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=606089": {
+  "kunta": "riihimaki",
+  "pvm": "2026-12-07",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106693": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-14",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106695": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-14",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106697": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-14",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106705": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-14",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://karkola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026687-5": {
+  "kunta": "karkola",
+  "pvm": "2026-12-07",
+  "toimielin": "Kunnanvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://karkola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026687-6": {
+  "kunta": "karkola",
+  "pvm": "2026-12-07",
+  "toimielin": "Kunnanvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://rcipservices.dwres.es/documentviewer_v1/api/DWDocumentDownload/pukkila.docuware.cloud/single/auto/inline/TFlrT0tiaFBVUUh4Nnp2VTc1RkVkQnIrMDJFbTgyQkMrc1V6bzZBOEpxNWMzMk1ubWROQXpEcE9mUEp5Mkk5SWkwS1l3SnNYOHNBK21wZkVteTNLLzlZQjZNd1JLZy92U3lVbWkrSEt5Y3RlbFBraE0vZzZPdjZIb2djcVNiNy9kTkw4Z3E5RVZmelIxRlN5UWZReFU5NkN1dVNhRzJyRmJveFphSlNnTHNjPQ#pykala-22": {
+  "kunta": "pukkila",
+  "pvm": "2026-12-07",
+  "toimielin": "Kunnanvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://rcipservices.dwres.es/documentviewer_v1/api/DWDocumentDownload/pukkila.docuware.cloud/single/auto/inline/TFlrT0tiaFBVUUh4Nnp2VTc1RkVkQnIrMDJFbTgyQkMrc1V6bzZBOEpxNWMzMk1ubWROQXpEcE9mUEp5Mkk5SWkwS1l3SnNYOHNBK21wZkVteTNLLzlZQjZNd1JLZy92U3lVbWkrSEt5Y3RlbFBraE0vZzZPdjZIb2djcVNiNy9kTkw4Z3E5RVZmelIxRlN5UWZReFU5NkN1dVNhRzJyRmJveFphSlNnTHNjPQ#pykala-26": {
+  "kunta": "pukkila",
+  "pvm": "2026-12-07",
+  "toimielin": "Kunnanvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://rcipservices.dwres.es/documentviewer_v1/api/DWDocumentDownload/pukkila.docuware.cloud/single/auto/inline/TFlrT0tiaFBVUUh4Nnp2VTc1RkVkQnIrMDJFbTgyQkMrc1V6bzZBOEpxNWMzMk1ubWROQXpEcE9mUEp5Mkk5SWkwS1l3SnNYOHNBK21wZkVteTNLLzlZQjZNd1JLZy92U3lVbWkrSEt5Y3RlbFBraE0vZzZPdjZIb2djcVNiNy9kTkw4Z3E5RVZmelIxRlN5UWZReFU5NkN1dVNhRzJyRmJveFphSlNnTHNjPQ#pykala-27": {
+  "kunta": "pukkila",
+  "pvm": "2026-12-07",
+  "toimielin": "Kunnanvaltuusto",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "henkilo",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
  }
 }

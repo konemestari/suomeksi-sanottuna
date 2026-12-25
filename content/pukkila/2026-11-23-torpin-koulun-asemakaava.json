@@ -18,9 +18,9 @@
   "teksti": [
     "Torpin koulu lakkautettiin vuonna 2019. Nykyisessä asemakaavassa koulun tontti on varattu julkisille lähipalveluille. Kunta on kaavaselostuksen mukaan myynyt koulukiinteistön esisopimuksella, joka astuu voimaan, kun kaava on lainvoimainen.",
     "Kaavaluonnoksessa pääosa entisen koulun alueesta on merkitty asuin-, liike- ja toimistorakennuksille. Alueelle saisi sijoittaa myös hoivapalveluja ja -asuntoja sekä teollisuus- ja varastorakennuksia, jotka eivät aiheuta ympäristöhäiriöitä. Asumista haittaava toiminta ja ulkovarastointi olisi kielletty. Rakennuksissa saisi olla enintään kaksi kerrosta.",
-    "Osa koulun pihan palloilualueesta on tarkoitus säilyttää nykyisen kaltaisena virkistys- ja palloilualueena. Kaavaan otetaan mukaan myös viereinen omakotitalon tontti.",
-    "Kunnanhallitus päätti 23.11.2026 asettaa kaavaluonnoksen sekä osallistumis- ja arviointisuunnitelman nähtäville 30 päivän ajaksi. Osallistumis- ja arviointisuunnitelma kertoo, miten kaava valmistellaan ja miten siihen voi vaikuttaa. Aineisto on nähtävillä 26.11.–28.12.2026.",
-    "Askolan rakennus- ja ympäristöjaosto käsitteli kaavaa 3.12.2026. Sillä ei ollut huomautettavaa kaavan vireilletulosta, mutta se piti hyvänä selventää, kuinka paljon alueelle tavoitellaan asumista ja kuinka paljon yritystoimintaa.",
+    "Osa koulun pihan palloilualueesta on tarkoitus säilyttää nykyisen kaltaisena virkistys- ja palloilualueena. Noin 1 840 neliömetriä kylän yhteistä piha- ja palloilualuetta on kuitenkin merkitty samaan asuin-, liike- ja toimistorakennusten alueeseen koulukiinteistön kanssa. Selostuksen mukaan se on tarkoitettu koulukiinteistön lisäalueeksi mahdollista myöhempää tarvetta varten, ja sen myynnistä päättää yhteisen alueen osakaskunta. Kaavaan otetaan mukaan myös viereinen omakotitalon tontti.",
+    "Kunnanhallitus hyväksyi 23.11.2026 kaavaluonnoksen sekä osallistumis- ja arviointisuunnitelman ja päätti asettaa ne nähtäville 30 päivän ajaksi. Osallistumis- ja arviointisuunnitelma kertoo, miten kaava valmistellaan ja miten siihen voi vaikuttaa. Aineisto on nähtävillä kunnan verkkosivuilla 26.11.–28.12.2026. Kunta pyytää luonnoksesta myös tarvittavat lausunnot, ja kaavaehdotus valmistellaan saadun palautteen perusteella.",
+    "Askolan rakennus- ja ympäristöjaosto käsitteli kaavaa 3.12.2026. Sillä ei ollut huomautettavaa kaavan vireilletulosta, mutta se esitti useita huomioita. Jaoston mukaan olisi muun muassa hyvä selventää, kuinka paljon alueelle tavoitellaan asumista ja kuinka paljon yritystoimintaa. Se pyysi myös arvioimaan, sopisiko pallokentän alueelle paremmin lähivirkistysalueen merkintä.",
     "Alustavan aikataulun mukaan varsinainen kaavaehdotus on nähtävillä tammi–helmikuussa 2027 ja valtuusto käsittelee kaavaa maaliskuussa 2027."
   ],
   "lahteet": [
@@ -39,7 +39,13 @@
     {
       "nimi": "Kaavaselostus, luonnos 4.11.2026 (PDF)",
       "url": "https://askola.oncloudos.com/kokous/2026450-6-21443.PDF"
+    },
+    {
+      "nimi": "Pukkilan kunnan kuulutus 26.11.2026 (PDF)",
+      "url": "https://www.pukkila.fi/client/pukkila/userfiles/kuulutus-torppi-oas-luonnos.pdf"
     }
   ],
-  "julkaistu": "2026-12-24"
+  "julkaistu": "2026-12-24",
+  "korjaus": "25.12.2026: Juttuun lisättiin tieto siitä, että osa palloilualueesta on merkitty samaan asuin-, liike- ja toimistorakennusten alueeseen koulukiinteistön kanssa. Lisäksi täydennettiin kunnanhallituksen päätöstä, kaavan jatkovalmistelua, Askolan jaoston huomioita ja sitä, missä aineisto on nähtävillä.",
+  "muokattu": "2026-12-25"
 }
