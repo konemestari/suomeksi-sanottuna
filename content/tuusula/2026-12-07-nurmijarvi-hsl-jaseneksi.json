@@ -1,0 +1,39 @@
+{
+  "kunta": "tuusula",
+  "pvm": "2026-12-07",
+  "julkaistu": "2026-12-25",
+  "toimielin": "Valtuusto",
+  "pykala": "§ 101",
+  "aiheet": [
+    "liikenne"
+  ],
+  "otsikko": "Tuusula hyväksyi muutoksen, jonka myötä Nurmijärvi voi liittyä HSL:ään vuonna 2029",
+  "ingressi": "Tuusulan valtuusto hyväksyi Helsingin seudun liikenteen (HSL) uuden perussopimuksen. Se tulee voimaan 1.1.2029, jos HSL:n yhtymäkokous hyväksyy Nurmijärven jäseneksi.",
+  "merkitys": "Päätös koskee HSL:n jäsenyyttä. Pykälän tekstissä ei mainita muutoksia Tuusulan joukkoliikenteeseen. Alustavien arvioiden mukaan Nurmijärven liittyminen ei vaikuta merkittävästi nykyisten jäsenkuntien maksuosuuksiin.",
+  "teksti": [
+    "HSL on kuntayhtymä, jonka jäsenkunnat luetellaan perussopimuksessa. Siksi uuden kunnan liittyminen vaatii sopimuksen muuttamista, ja muutos on käsiteltävä kaikkien jäsenkuntien valtuustoissa.",
+    "HSL:n hallitus päätti 27.10.2026 ehdottaa, että jäsenkuntien ja Nurmijärven valtuustot hyväksyvät muutetun sopimuksen 31.1.2027 mennessä. Nurmijärven jäsenyys alkaisi 1.1.2029.",
+    "Nurmijärvi maksaa liittyessään HSL:lle peruspääomaosuuden, joka lasketaan asukasluvun perusteella.",
+    "Tuusulan valtuuston päätös oli yksimielinen ja kunnanhallituksen ehdotuksen mukainen."
+  ],
+  "lahteet": [
+    {
+      "nimi": "Valtuusto 7.12.2026 § 101 (verkkosivu)",
+      "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=E2614E18X7FADX47A5X93B0X1AA3E88BE885-4"
+    },
+    {
+      "nimi": "Valtuusto 7.12.2026 § 101 (PDF)",
+      "url": "https://tuusula.oncloudos.com/kokous/E2614E18X7FADX47A5X93B0X1AA3E88BE885-4.PDF"
+    },
+    {
+      "nimi": "Valtuusto 7.12.2026 § 101, liite: perussopimus (PDF)",
+      "url": "https://tuusula.oncloudos.com/kokous/E2614E18X7FADX47A5X93B0X1AA3E88BE885-4-254288.PDF"
+    }
+  ],
+  "paivamaarat": [
+    {
+      "pvm": "2029-01-01",
+      "mita": "Uusi perussopimus tulee voimaan ja Nurmijärven jäsenyys alkaa, jos HSL:n yhtymäkokous hyväksyy jäsenyyden."
+    }
+  ]
+}
