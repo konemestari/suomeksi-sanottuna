@@ -18,6 +18,9 @@ Jokaiselle pöytäkirjan pykälälle vahti merkitsee:
 - liput: päätösosassa "äänest", "palautet", "pöydälle" tai "eriävä" (merkki erimielisyydestä)
 - seurattu: asia on kunnan Tulossa päätettäväksi -listalla (seuranta, TOIMITUS.md)
 Jos kunnan haku epäonnistuu, se kerrotaan virheenä. Tyhjää tulosta ei tulkita "ei uusia".
+EI SAATAVILLA: kunta ei julkaise viranhaltijapäätösten luetteloa (ei hakuvirhe, mutta ei myöskään "ei uusia").
+KIRJAAMATTA: käsitellyksi merkityssä kokouksessa on pykäliä, joita ei ole tila/valinnat.json-tiedostossa.
+Päivittäin tarkistetaan 3 viime päivän aikana käsitellyt kokoukset, --vhp-ajossa 8 viime päivän aikana käsitellyt.
 """
 import sys, os, re, json, html, datetime, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -123,8 +126,14 @@ def dynasty_teksti(url):
     return html_tekstiksi(pura(t, ty)) if t else None
 
 
+class EiSaatavilla(Exception):
+    """Kunta ei julkaise tietoa järjestelmässään."""
+
+
 def dynasty_vhp(host):
     t = _dyn(host, "page=official_frames")
+    if re.match(r"\s*\d{3} /var/www/", t):  # palvelimen virheteksti: luettelotiedostoa ei ole
+        raise EiSaatavilla("viranhaltijapäätösten luetteloa ei ole julkaistu")
     tulos = []
     for vh in dict.fromkeys(re.findall(r"page=official_decisions&id=(\w+)", t)):
         s = _dyn(host, f"page=official_decisions&id={vh}")
@@ -223,14 +232,17 @@ def hae_kunta(kunta, kasitellyt, vhp_mukaan):
                 t = hae_cloudnc.teksti(p["url"])
             p["liput"] = liput(paatososa(t, jar)) if t else ["LUKEMATTA"]
 
-    vhp = []
+    vhp, huom = [], None
     if vhp_mukaan:
         nahty = set(kasitellyt.get("vhp", {}).get(slug, []))
         raja = (TANAAN - datetime.timedelta(days=21)).isoformat()
         if jar == "docuware":
-            lista = []  # Pukkila ei julkaise viranhaltijapäätöksiä listana DocuWaressa
+            lista, huom = [], "viranhaltijapäätöksiä ei julkaista luettelona"  # Pukkila, DocuWare
         elif jar == "dynasty":
-            lista = dynasty_vhp(host)
+            try:
+                lista = dynasty_vhp(host)
+            except EiSaatavilla as e:
+                lista, huom = [], str(e)
         elif jar == "ktweb":
             lista = [{"id": re.search(r"docid=(\d+)", r["url"]).group(1), "pvm": pvm_iso(r["pvm"]), "otsikko": r["otsikko"],
                       "viranhaltija": r["viranhaltija"], "url": r["url"]}
@@ -239,7 +251,33 @@ def hae_kunta(kunta, kasitellyt, vhp_mukaan):
             lista = [{"id": r["url"].split("/content/", 1)[1], "pvm": pvm_iso(r["pvm"]), "otsikko": r["otsikko"],
                       "viranhaltija": r["viranhaltija"], "url": r["url"]} for r in hae_cloudnc.viranhaltijapaatokset(host)]
         vhp = [v for v in lista if v["id"] not in nahty and (not v["pvm"] or v["pvm"] >= raja)]
-    return kokoukset, vhp
+    return kokoukset, vhp, huom
+
+
+def kirjaamatta(kunta, kasitellyt, valinnat, kaikki):
+    """Käsitellyksi merkityt kokoukset, joiden pykäliä puuttuu valinnat.json-tiedostosta."""
+    jar, host = kunta["jarjestelma"], host_of(kunta["lahde"])
+    if jar == "dynasty":
+        host = re.sub(r"^https?://", "", kunta["lahde"]).rstrip("/")
+    paivia = 8 if kaikki else 3
+    raja = (TANAAN - datetime.timedelta(days=paivia)).isoformat()
+    docu, tulos = None, []
+    for k in kasitellyt.get("kokoukset", []):
+        if k["kunta"] != kunta["slug"] or (k.get("kasitelty") or "") < raja:
+            continue
+        if jar == "dynasty":
+            p = dynasty_pykalat(host, k["id"])
+        elif jar == "ktweb":
+            p = hae_ktweb.pykalat(host, k["id"], "pk")["pykalat"]
+        elif jar == "cloudnc":
+            p = hae_cloudnc.pykalat(f"https://{host}/fi-FI/Toimielimet/{k['id']}")["pykalat"]
+        else:
+            docu = docu or {d["id"]: d["url"] for d in hae_docuware.kokoukset(kunta["lahde"])}
+            p = hae_docuware.pykalat(docu[k["id"]])["pykalat"] if k["id"] in docu else []
+        puuttuu = [r["url"] for r in p if r["url"] not in valinnat]
+        if puuttuu:
+            tulos.append({"id": k["id"], "pvm": k["pvm"], "toimielin": k["toimielin"], "pykalat": puuttuu})
+    return tulos
 
 
 def merkitse_seuranta(slug, kokoukset):
@@ -260,14 +298,24 @@ def main():
     vain = a[a.index("--kunta") + 1] if "--kunta" in a else None
     kunnat = [k for k in lue("kunnat.json", []) if k.get("tila") == "mukana" and (not vain or k["slug"] == vain)]
     kasitellyt = lue("tila/kasitellyt.json", {})
-    jono = {"haettu": datetime.datetime.now().isoformat(timespec="minutes"), "kunnat": {}, "virheet": []}
+    jono = {"haettu": datetime.datetime.now().isoformat(timespec="minutes"), "kunnat": {}, "virheet": [],
+            "ei_saatavilla": [], "kirjaamatta": {}}
+    valinnat = lue("tila/valinnat.json", {})
     for k in kunnat:
         try:
-            kok, vhp = hae_kunta(k, kasitellyt, vhp_mukaan)
+            kok, vhp, huom = hae_kunta(k, kasitellyt, vhp_mukaan)
+            if huom:
+                jono["ei_saatavilla"].append(f"{k['slug']}: {huom}")
             merkitse_seuranta(k["slug"], kok)
             jono["kunnat"][k["slug"]] = {"kokoukset": kok, "vhp": vhp}
         except Exception as e:
             jono["virheet"].append(f"{k['slug']}: {e}")
+        try:
+            puuttuvat = kirjaamatta(k, kasitellyt, valinnat, vhp_mukaan)
+            if puuttuvat:
+                jono["kirjaamatta"][k["slug"]] = puuttuvat
+        except Exception as e:
+            jono["virheet"].append(f"{k['slug']}: kirjausten tarkistus: {e}")
     os.makedirs(os.path.join(JUURI, "tila"), exist_ok=True)
     json.dump(jono, open(os.path.join(JUURI, "tila/jono.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
@@ -289,7 +337,12 @@ def main():
           f"{yht['epj']} esityslistaa; {yht['vhp']} viranhaltijapäätöstä")
     for v in jono["virheet"]:
         print("VIRHE:", v)
-    if not jono["virheet"] and yht["pk"] == yht["epj"] == yht["vhp"] == 0:
+    for h in jono["ei_saatavilla"]:
+        print("EI SAATAVILLA:", h)
+    for slug, lista in jono["kirjaamatta"].items():
+        for m in lista:
+            print(f"KIRJAAMATTA: {slug} {m['pvm']} {m['toimielin']}: {len(m['pykalat'])} pykälää")
+    if not jono["virheet"] and not jono["kirjaamatta"] and yht["pk"] == yht["epj"] == yht["vhp"] == 0:
         print("JONO TYHJÄ")
 
 

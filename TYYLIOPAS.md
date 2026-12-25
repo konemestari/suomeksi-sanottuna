@@ -1,6 +1,6 @@
 # Suomeksi sanottuna – tyyliopas
 
-Tämä on sivuston sisällön ainoa ohje. Kirjoittaja ja faktantarkistaja noudattavat sitä. Jutut julkaistaan automaattisesti ilman ihmisen hyväksyntää, joten säännöt ovat tiukat. **Epävarmassa tilanteessa juttu jätetään julkaisematta.**
+Tämä on sivuston sisällön ainoa ohje. Kirjoittaja ja faktantarkistaja noudattavat sitä. Jutut julkaistaan automaattisesti ilman ihmisen hyväksyntää, joten säännöt ovat tiukat. **Epävarmassa tilanteessa juttu jätetään julkaisematta.** (Ristiriitaiset asiakirjat: ks. kohta 4a.)
 
 ## 1. Periaate
 
@@ -59,6 +59,17 @@ Juttuun lisätään kenttä `"paivamaarat"`, kun lähteessä on asukkaalle tärk
 - Asia, jonka käsittely jatkuu (esim. menee valtuustoon), kerrotaan sellaisena: ”Kunnanhallitus esittää valtuustolle…”, ei ”Kunta päätti…”.
 - Ei suhteutettuja lukuja (€/asukas), ellei lähteessä ole sekä luku että asukasmäärä.
 - Puolueiden nimet kirjoitetaan isolla, kun kyse on puolueesta (Keskustan valtuustoryhmä, Vihreiden valtuustoryhmä), jotta niitä ei sekoiteta yleissanoihin.
+
+## 4a. Ristiriitaiset asiakirjat
+
+Kunnan asiakirjoissa voi olla keskenään ristiriitaisia tietoja, esimerkiksi eri luku päätöstekstissä ja liitteessä. Toimitus ei selvitä, kumpi on oikea, vaan kertoo ristiriidan lukijalle.
+
+- **Kerrotaan molemmat tiedot ja mistä ne ovat**, esimerkiksi: ”Päätöstekstissä määrä on 251,37 henkilötyövuotta, liitteessä 243,35. Asiakirjoista ei selviä, kumpi on oikea.” Molemmat asiakirjat lisätään lähteisiin.
+- **Ei arvata** syytä eikä sitä, kumpi tieto pitää paikkansa. Ristiriitaa ei nosteta otsikkoon eikä sitä kommentoida.
+- **Ensin varmistetaan, että ristiriita on todellinen:** tiedot koskevat samaa asiaa, samaa ajankohtaa ja samaa rajausta. Faktantarkistaja tarkistaa tämän erikseen. Jos siitä ei voi olla varma, ristiriitaa ei väitetä.
+- **Sivuseikka jätetään pois**, jos juttu on ymmärrettävä ilman sitä.
+- **Jos epäselvää on se, mitä päätettiin, juttua ei julkaista.**
+- Jos kunta korjaa asiakirjan, juttu päivitetään ja siihen lisätään korjausmerkintä.
 
 ## 4b. Tavallisimmat virheet
 
