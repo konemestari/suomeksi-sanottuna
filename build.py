@@ -194,6 +194,15 @@ def lue_tulossa(slug):
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
 
 
+def aineisto_rivi(k):
+    """Mihin kunnan jutut perustuvat. Kentta vhp: false = viranhaltijapaatosten luetteloa ei loydy verkosta."""
+    if k.get("vhp") is False:
+        paikka = "kaupungin" if k.get("muoto") == "kaupunki" else "kunnan"
+        return (f"{k['genetiivi']} jutut perustuvat toimielinten pöytäkirjoihin. "
+                f"Viranhaltijapäätöksiä emme ole löytäneet {paikka} verkkopalvelusta.")
+    return f"{k['genetiivi']} jutut perustuvat toimielinten pöytäkirjoihin ja viranhaltijapäätöksiin."
+
+
 def tulossa_tyhja(k):
     muoto = "kaupunki" if k.get("muoto") == "kaupunki" else "kunta"
     return f"Uusia asioita ei ole nyt tiedossa. Ne lisätään tänne, kun {muoto} julkaisee seuraavien kokousten esityslistat."
@@ -385,7 +394,8 @@ def main():
 <h2 class="osio">Päätetyt</h2>
 {aihenapit(aiheet_lista)}
 <div class="lista">{''.join(rivi(n, kunnat, aiheet, '../') for n in omat)}</div>
-<p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>"""
+<p class="tyhja" hidden>Tästä aiheesta ei ole vielä juttuja.</p>
+<p class="pieni">{esc(aineisto_rivi(k))}</p>"""
         (kansio / "index.html").write_text(
             sivu(f"{k['genetiivi']} {'kaupungin' if k.get('muoto') == 'kaupunki' else 'kunnan'} päätökset selkeästi – {SITE_NAME}", kuntasivu, "../",
                  f"Mitä {k['genetiivi']} kunnassa päätettiin? {k['genetiivi']} valtuuston, hallituksen ja lautakuntien päätökset selkeästi.",
@@ -447,9 +457,10 @@ def main():
     tietoa = """<h1>Tietoa sivustosta</h1>
 <p>Suomeksi sanottuna kertoo kuntien päätöksistä tavallisella kielellä. Sivu on tehty asukkaalle: jutuiksi valitaan päätökset, jotka vaikuttavat asukkaiden arkeen, ja jokainen juttu kertoo ensin, mitä päätös tarkoittaa sinulle.</p>
 <h2>Mistä tieto tulee?</h2>
-<p>Kaikki perustuu kuntien omiin, julkisiin pöytäkirjoihin ja viranhaltijapäätöksiin. Jokaisessa jutussa on linkki alkuperäiseen asiakirjaan.</p>
+<p>Kaikki perustuu kuntien omiin, julkisiin päätösasiakirjoihin. Jokaisessa jutussa on linkki alkuperäiseen asiakirjaan.</p>
+<p>Aineisto vaihtelee kunnittain. Kaikista kunnista käytämme toimielinten pöytäkirjoja. Viranhaltijapäätöksiä käytämme niistä kunnista, jotka julkaisevat niistä luettelon verkossa. Kunnan sivun alareunassa kerrotaan, mihin sen jutut perustuvat.</p>
 <h2>Miten tekstit tehdään?</h2>
-<p>Tekoäly kirjoittaa tekstit, ja erillinen tekoälytarkistaja vertaa jokaisen luvun, päivämäärän, nimen ja väitteen alkuperäiseen asiakirjaan ennen julkaisua. Juttua ei julkaista, jos tarkistuksessa jää epäselvyyksiä. Tekoäly voi silti erehtyä, ja myös pöytäkirjoissa on joskus virheitä. Virallinen tieto on aina alkuperäisessä asiakirjassa.</p>
+<p>Tekoäly kirjoittaa tekstit, ja erillinen tekoälytarkistaja vertaa jokaisen luvun, päivämäärän, nimen ja väitteen alkuperäiseen asiakirjaan ennen julkaisua. Juttua ei julkaista, jos tarkistuksessa jää epäselvyyksiä. Jos kunnan asiakirjat ovat keskenään ristiriidassa, kerromme sen jutussa. Tekoäly voi silti erehtyä, ja myös pöytäkirjoissa on joskus virheitä. Virallinen tieto on aina alkuperäisessä asiakirjassa.</p>
 <h2>Korjaukset ja oikaisut</h2>
 <p>Virheet korjataan heti, kun ne huomataan, ja korjaus merkitään näkyvästi juttuun. Jos huomaat virheen, käytä jutun alla olevaa lomaketta tai alla olevaa palautelomaketta. Kerro, mikä kohta on väärin. Oikaisupyynnöt käsitellään sananvapauslain mukaisesti.</p>
 <h2>Puolueettomuus</h2>

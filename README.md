@@ -4,7 +4,7 @@
 
 ## Rakenne
 
-- `kunnat.json` – mukana olevat kunnat ja niiden päätösjulkaisut
+- `kunnat.json` – mukana olevat kunnat ja niiden päätösjulkaisut. Kenttä `"vhp": false` merkitään kunnalle, joka ei julkaise viranhaltijapäätösten luetteloa verkossa; kunnan sivun alareunan aineistorivi muodostetaan siitä.
 - `aiheet.json` – aiheet asukkaan arjen mukaan
 - `sanasto.json` – termien selitykset. Termin ensimmäinen esiintymä jutussa merkitään napautettavaksi (kenttä `haku` on säännöllinen lauseke), ja koko sanasto näkyy Miten kunnassa päätetään? -sivulla. Selitykset ovat yleispäteviä, eivät kuntakohtaisia. Jokaisella termillä on lähde, ja muutokset tarkistetaan TOIMITUS.md:n Sanasto-kohdan mukaan.
 - `content/<kunta>/<pvm>-<nimi>.json` – yksi juttu per tiedosto

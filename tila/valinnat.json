@@ -1686,9 +1686,9 @@
   "kunta": "mantsala",
   "pvm": "2026-12-15",
   "toimielin": "Sivistyslautakunta",
-  "tila": "ohitettu",
-  "kriteeri": null,
-  "syy": "henkilo",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
   "lajiteltu": "2026-12-22"
  },
  "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026617-9": {
