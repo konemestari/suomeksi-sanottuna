@@ -4411,5 +4411,235 @@
   "syy": "henkilo",
   "lajiteltu": "2026-12-25",
   "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=F0A7F02AX04CBX4E78XADF1X889B7A674B1A-8": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-30",
+  "toimielin": "Kunnanhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=D19DC6C9XE29DX42B8XA2F1XC80FDA95C0EE-6": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-09",
+  "toimielin": "Kulttuuri- ja vapaa-aikalautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=27F5B763X79DCX4CEBXAB8BXC51D8577A456-6": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-09",
+  "toimielin": "Kuntakehityslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47342/16688": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-17",
+  "toimielin": "Opetus- ja kasvatuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47343/16688": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-17",
+  "toimielin": "Opetus- ja kasvatuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/47346/16688": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-12-17",
+  "toimielin": "Opetus- ja kasvatuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106952": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-15",
+  "toimielin": "Opetuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1106954": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-12-15",
+  "toimielin": "Opetuslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=1ED20A62X6A89X4890XA5B7XAD72DCA113CD-15": {
+  "kunta": "loviisa",
+  "pvm": "2026-11-30",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://karkola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026701-7": {
+  "kunta": "karkola",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=607878": {
+  "kunta": "riihimaki",
+  "pvm": "2026-12-14",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=603701": {
+  "kunta": "riihimaki",
+  "pvm": "2026-11-26",
+  "toimielin": "Elinvoimalautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=607870": {
+  "kunta": "riihimaki",
+  "pvm": "2026-12-14",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=607872": {
+  "kunta": "riihimaki",
+  "pvm": "2026-12-14",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=D09431EAX3652X4FF7X9B60X005F53CFC33A-7": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-23",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=F0A7F02AX04CBX4E78XADF1X889B7A674B1A-7": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-30",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261178-13": {
+  "kunta": "sipoo",
+  "pvm": "2026-11-23",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=A4599DA6X8E61X4F70XBB78X63C3CC294A9E-6": {
+  "kunta": "loviisa",
+  "pvm": "2026-12-01",
+  "toimielin": "Loviisan kansalaisopiston johtokunta",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://loviisa.oncloudos.com/fi/cgi/DREQUEST.PHP?page=meetingitem&id=E0FEE663X2036X4FCDXA08EX3DEF7B7B73AD-8": {
+  "kunta": "loviisa",
+  "pvm": "2026-11-26",
+  "toimielin": "Tekninen lautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1103794": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-11-30",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 7,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://askola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026453-4": {
+  "kunta": "askola",
+  "pvm": "2026-11-25",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://karkola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026701-6": {
+  "kunta": "karkola",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://karkola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026701-5": {
+  "kunta": "karkola",
+  "pvm": "2026-12-14",
+  "toimielin": "Kunnanhallitus",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ei_vaikutusta",
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
  }
 }
