@@ -4641,5 +4641,885 @@
   "syy": "ei_vaikutusta",
   "lajiteltu": "2026-12-25",
   "takautuva": true
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026584-4": {
+  "kunta": "mantsala",
+  "pvm": "2026-11-16",
+  "toimielin": "Kunnanvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026584-5": {
+  "kunta": "mantsala",
+  "pvm": "2026-11-16",
+  "toimielin": "Kunnanvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026584-7": {
+  "kunta": "mantsala",
+  "pvm": "2026-11-16",
+  "toimielin": "Kunnanvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026497-4": {
+  "kunta": "mantsala",
+  "pvm": "2026-11-11",
+  "toimielin": "Kuntakehityslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026611-7": {
+  "kunta": "mantsala",
+  "pvm": "2026-11-10",
+  "toimielin": "Tekninen ja elinvoimalautakunta",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026615-8": {
+  "kunta": "mantsala",
+  "pvm": "2026-10-27",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026610-7": {
+  "kunta": "mantsala",
+  "pvm": "2026-10-27",
+  "toimielin": "Tekninen ja elinvoimalautakunta",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026610-9": {
+  "kunta": "mantsala",
+  "pvm": "2026-10-27",
+  "toimielin": "Tekninen ja elinvoimalautakunta",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026545-4": {
+  "kunta": "mantsala",
+  "pvm": "2026-10-20",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026545-8": {
+  "kunta": "mantsala",
+  "pvm": "2026-10-20",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261026-3": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-11-16",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261024-1": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-11-17",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261023-4": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-11-11",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261023-6": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-11-11",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261023-8": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-11-11",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261022-1": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-11-02",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261022-6": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-11-02",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261014-3": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-10-27",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026988-3": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-10-22",
+  "toimielin": "Tekninen lautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-7": {
+  "kunta": "sipoo",
+  "pvm": "2026-11-16",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-8": {
+  "kunta": "sipoo",
+  "pvm": "2026-11-16",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-9": {
+  "kunta": "sipoo",
+  "pvm": "2026-11-16",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-10": {
+  "kunta": "sipoo",
+  "pvm": "2026-11-16",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-11": {
+  "kunta": "sipoo",
+  "pvm": "2026-11-16",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-15": {
+  "kunta": "sipoo",
+  "pvm": "2026-11-16",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-18": {
+  "kunta": "sipoo",
+  "pvm": "2026-11-16",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261174-5": {
+  "kunta": "sipoo",
+  "pvm": "2026-11-18",
+  "toimielin": "Koulutusvaliokunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261169-9": {
+  "kunta": "sipoo",
+  "pvm": "2026-11-09",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261164-9": {
+  "kunta": "sipoo",
+  "pvm": "2026-11-05",
+  "toimielin": "Maankäyttö- ja elinkeinojaosto",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261158-7": {
+  "kunta": "sipoo",
+  "pvm": "2026-11-04",
+  "toimielin": "Suomenkielinen koulutusjaosto",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261151-9": {
+  "kunta": "sipoo",
+  "pvm": "2026-10-28",
+  "toimielin": "Koulutusvaliokunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261160-6": {
+  "kunta": "sipoo",
+  "pvm": "2026-10-26",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=B1F334EBX809BX47BBX91A2X5FA43FF7C413-16": {
+  "kunta": "orimattila",
+  "pvm": "2026-10-26",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=609DB0F2X86C5X4A86X9FECXC4B5F469DBFE-6": {
+  "kunta": "orimattila",
+  "pvm": "2026-10-26",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=075C3F2EX4373X49BBX9B99X7E247D01A618-6": {
+  "kunta": "orimattila",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=075C3F2EX4373X49BBX9B99X7E247D01A618-11": {
+  "kunta": "orimattila",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=075C3F2EX4373X49BBX9B99X7E247D01A618-12": {
+  "kunta": "orimattila",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=075C3F2EX4373X49BBX9B99X7E247D01A618-13": {
+  "kunta": "orimattila",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=075C3F2EX4373X49BBX9B99X7E247D01A618-14": {
+  "kunta": "orimattila",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=075C3F2EX4373X49BBX9B99X7E247D01A618-15": {
+  "kunta": "orimattila",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=075C3F2EX4373X49BBX9B99X7E247D01A618-16": {
+  "kunta": "orimattila",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=075C3F2EX4373X49BBX9B99X7E247D01A618-17": {
+  "kunta": "orimattila",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=075C3F2EX4373X49BBX9B99X7E247D01A618-18": {
+  "kunta": "orimattila",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=075C3F2EX4373X49BBX9B99X7E247D01A618-19": {
+  "kunta": "orimattila",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=075C3F2EX4373X49BBX9B99X7E247D01A618-20": {
+  "kunta": "orimattila",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://orimattilad10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=075C3F2EX4373X49BBX9B99X7E247D01A618-21": {
+  "kunta": "orimattila",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=9F96E733XC387X4E93X806EX1C02CB77C6D7-8": {
+  "kunta": "tuusula",
+  "pvm": "2026-10-20",
+  "toimielin": "Kasvatus- ja sivistyslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=7A6477F9X6035X4F4DXB47AX9B01B664A8EE-5": {
+  "kunta": "tuusula",
+  "pvm": "2026-10-21",
+  "toimielin": "Kulttuuri- ja vapaa-aikalautakunta",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=440E926EX35BBX4AC2XA451X34ABBB10292C-6": {
+  "kunta": "tuusula",
+  "pvm": "2026-10-21",
+  "toimielin": "Kuntakehityslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=FFDCE3C1X37F4X48D8XBF02XD4DCBCCE8BC3-3": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-17",
+  "toimielin": "Tekninen lautakunta",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=08A94E2FX1EB9X44DEXAB42X2DFE22F7C1DC-7": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-02",
+  "toimielin": "Kunnanhallitus",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=3D023FCFX8759X4337XA993XD6ECBEDA6781-5": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-09",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=3D023FCFX8759X4337XA993XD6ECBEDA6781-7": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-09",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=3D023FCFX8759X4337XA993XD6ECBEDA6781-8": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-09",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=3D023FCFX8759X4337XA993XD6ECBEDA6781-13": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-09",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=3D023FCFX8759X4337XA993XD6ECBEDA6781-14": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-09",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=3D023FCFX8759X4337XA993XD6ECBEDA6781-16": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-09",
+  "toimielin": "Valtuusto",
+  "tila": "odottaa",
+  "kriteeri": 6,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=C4990B04XE2BDX4CF6X861BXEC15659D2B56-7": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-10",
+  "toimielin": "Keski-Uudenmaan ympäristölautakunta",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=C4990B04XE2BDX4CF6X861BXEC15659D2B56-9": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-10",
+  "toimielin": "Keski-Uudenmaan ympäristölautakunta",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=C4990B04XE2BDX4CF6X861BXEC15659D2B56-13": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-10",
+  "toimielin": "Keski-Uudenmaan ympäristölautakunta",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=A48150DBX43AEX4F04X87A7X2DB23D904BC9-3": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-11",
+  "toimielin": "Kuntakehityslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=A48150DBX43AEX4F04X87A7X2DB23D904BC9-4": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-11",
+  "toimielin": "Kuntakehityslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 5,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=A48150DBX43AEX4F04X87A7X2DB23D904BC9-6": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-11",
+  "toimielin": "Kuntakehityslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=EB1CF4F3X0D61X47FFX95A7X91ACAD8F80DB-3": {
+  "kunta": "tuusula",
+  "pvm": "2026-11-18",
+  "toimielin": "Vesihuoltoliikelaitoksen johtokunta",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261759-8": {
+  "kunta": "porvoo",
+  "pvm": "2026-10-20",
+  "toimielin": "Kasvun ja oppimisen lautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261907-8": {
+  "kunta": "porvoo",
+  "pvm": "2026-11-11",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261907-10": {
+  "kunta": "porvoo",
+  "pvm": "2026-11-11",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261836-4": {
+  "kunta": "porvoo",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261836-6": {
+  "kunta": "porvoo",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginhallitus",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261761-3": {
+  "kunta": "porvoo",
+  "pvm": "2026-11-19",
+  "toimielin": "Kasvun ja oppimisen lautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261761-4": {
+  "kunta": "porvoo",
+  "pvm": "2026-11-19",
+  "toimielin": "Kasvun ja oppimisen lautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://karkola.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=2026686-6": {
+  "kunta": "karkola",
+  "pvm": "2026-11-09",
+  "toimielin": "Kunnanvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=600548": {
+  "kunta": "riihimaki",
+  "pvm": "2026-11-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=598637": {
+  "kunta": "riihimaki",
+  "pvm": "2026-10-29",
+  "toimielin": "Elinvoimalautakunta",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1099728": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-11-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1099732": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-11-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1099736": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-11-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1099738": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-11-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 8,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1099742": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-11-09",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1096956": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-10-27",
+  "toimielin": "Opetuslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://asianhallintavhp.hyvinkaa.fi/ktwebscr/fileshow?doctype=7&docid=1096958": {
+  "kunta": "hyvinkaa",
+  "pvm": "2026-10-27",
+  "toimielin": "Opetuslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/46492/16601": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-10-20",
+  "toimielin": "Kaupunkikehityslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/46496/16601": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-10-20",
+  "toimielin": "Kaupunkikehityslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 3,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/46489/16600": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-10-22",
+  "toimielin": "Opetus- ja kasvatuslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/46974/16652": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/46975/16652": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/46976/16652": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-11-16",
+  "toimielin": "Kaupunginvaltuusto",
+  "tila": "odottaa",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
+ },
+ "https://jarvenpaa.cloudnc.fi/fi-FI/content/46827/16637": {
+  "kunta": "jarvenpaa",
+  "pvm": "2026-11-18",
+  "toimielin": "Hyvinvointilautakunta",
+  "tila": "odottaa",
+  "kriteeri": 1,
+  "syy": null,
+  "lajiteltu": "2026-12-25",
+  "takautuva": true
  }
 }
