@@ -1686,7 +1686,7 @@
   "kunta": "mantsala",
   "pvm": "2026-12-15",
   "toimielin": "Sivistyslautakunta",
-  "tila": "odottaa",
+  "tila": "julkaistu",
   "kriteeri": 2,
   "syy": null,
   "lajiteltu": "2026-12-22"
@@ -4726,9 +4726,9 @@
   "kunta": "mantsala",
   "pvm": "2026-10-20",
   "toimielin": "Hyvinvointilautakunta",
-  "tila": "odottaa",
-  "kriteeri": 6,
-  "syy": null,
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "ketju",
   "lajiteltu": "2026-12-25",
   "takautuva": true
  },
