@@ -1,0 +1,40 @@
+{
+ "kunta": "tuusula",
+ "pvm": "2026-10-20",
+ "julkaistu": "2026-12-26",
+ "toimielin": "Kasvatus- ja sivistyslautakunta",
+ "pykala": "§ 83",
+ "aiheet": [
+  "koulut"
+ ],
+ "otsikko": "Näin eskaripaikat jaetaan Tuusulassa vuoden 2027 alusta",
+ "ingressi": "Tuusulan kasvatus- ja sivistyslautakunta hyväksyi uudet periaatteet, joilla lapselle osoitetaan esiopetuspaikka. Paikka osoitetaan kotiosoitteen perusteella, ja huoltaja voi esittää toiveen ilmoittautumisen yhteydessä.",
+ "merkitys": "Jos lapsesi aloittaa eskarin Tuusulassa, tee ilmoitus ajoissa: jos hakijoita on enemmän kuin paikkoja, ajoissa tulleet ilmoitukset ovat etusijalla. Toive tietystä paikasta pyritään toteuttamaan, mutta se ei anna oikeutta paikkaan.",
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-01",
+   "mita": "Uudet esiopetuksen järjestämisen periaatteet tulevat voimaan."
+  }
+ ],
+ "teksti": [
+  "Paikkoja osoitetaan niin, että matka eskariin on mahdollisimman lyhyt ja turvallinen, kun otetaan huomioon ryhmien koko ja paikkojen rajallinen määrä. Matkan turvallisuutta arvioidaan siitä lähtökohdasta, että huoltajat vastaavat lapsen kulkemisesta. Huomioon otetaan myös vuorohoidon tarve ja ruotsinkielisyys. Kunnallisissa päiväkodeissa ryhmässä on pääsääntöisesti oltava vähintään seitsemän lasta.",
+  "Jos johonkin paikkaan on enemmän hakijoita kuin vapaita paikkoja, järjestys on tämä:\n- ajoissa tullut esiopetusilmoitus\n- äidinkieleltään ruotsinkielinen hakija\n- kotiosoite\n- sisarus samassa yksikössä aloitusajankohtana\n- arvonta",
+  "Kun kunta on osoittanut lapselle eskaripaikan, huoltaja voi hakea paikkaa muualta. Hakuaika on kaksi viikkoa, ja se alkaa paikkapäätösten tiedoksiantopäivästä. Lapsi voidaan ottaa vain, jos ryhmässä on vapaita paikkoja, eikä uusia ryhmiä perusteta tätä varten. Jos lapsi menee muuhun kuin kunnan osoittamaan paikkaan, huoltaja vastaa kuljettamisesta tai saattamisesta aiheutuvista kustannuksista. Muuten kunta järjestää pelkässä esiopetuksessa oleville tietyissä tapauksissa maksuttoman kuljetuksen tai avustaa kuljettamista tai saattamista.",
+  "Eskaripaikka ei määrää, mihin kouluun lapsi menee ensimmäiselle luokalle. Esiopetusta annetaan sekä kunnallisissa että yksityisissä päiväkodeissa, ja järjestämispaikat päätetään lukuvuosittain.",
+  "Edelliset periaatteet olivat vuodelta 2019."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kasvatus- ja sivistyslautakunta 20.10.2026 § 83 (verkkosivu)",
+   "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=9F96E733XC387X4E93X806EX1C02CB77C6D7-8"
+  },
+  {
+   "nimi": "Kasvatus- ja sivistyslautakunta 20.10.2026 § 83 (PDF)",
+   "url": "https://tuusula.oncloudos.com/kokous/9F96E733XC387X4E93X806EX1C02CB77C6D7-8.PDF"
+  },
+  {
+   "nimi": "Kasvatus- ja sivistyslautakunta 20.10.2026 § 83, liite: esiopetuksen järjestämisen periaatteet (PDF)",
+   "url": "https://tuusula.oncloudos.com/kokous/9F96E733XC387X4E93X806EX1C02CB77C6D7-8-249171.PDF"
+  }
+ ]
+}
