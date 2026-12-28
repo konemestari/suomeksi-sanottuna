@@ -1,0 +1,40 @@
+{
+ "kunta": "tuusula",
+ "pvm": "2026-11-10",
+ "julkaistu": "2026-12-29",
+ "toimielin": "Keski-Uudenmaan ympäristölautakunta",
+ "pykala": "§ 135",
+ "aiheet": [
+  "talous"
+ ],
+ "otsikko": "Kunnaneläinlääkärin klinikkamaksut nousevat vuonna 2027",
+ "ingressi": "Keski-Uudenmaan ympäristölautakunta korotti kunnaneläinlääkärin vastaanoton maksuja. Klinikkamaksu on vuonna 2027 toimenpiteen mukaan 16, 26 tai 42 euroa.",
+ "merkitys": "Maksu koskee sinua, jos eläintäsi hoidetaan Keski-Uudenmaan ympäristökeskuksen eläinlääkärivastaanotolla. Klinikkamaksun lisäksi eläinlääkäri perii oman palkkionsa ja kulukorvaukset.",
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-01",
+   "mita": "Uudet maksut tulevat voimaan."
+  }
+ ],
+ "teksti": [
+  "Klinikkamaksu peritään jokaisesta eläimestä ja jokaisesta käynnistä. Hinnat sisältävät arvonlisäveron:\n- 16 euroa: esimerkiksi rokotus, sirutus ja kissan kastraatio\n- 26 euroa: 1–3 pennun tarkastus ja kaikki muut toimenpiteet, jotka eivät kuulu kahteen muuhun maksuluokkaan\n- 42 euroa: toimenpiteet, joissa eläin rauhoitetaan tai nukutetaan, esimerkiksi hammaskiven poisto ja koiran kastraatio, sekä vähintään neljän pennun tarkastus",
+  "Maksu peritään myös, jos varatulle ajalle jätetään tulematta ilman hyväksyttävää syytä.",
+  "Myös niin sanottujen täydentävien palvelujen hinta nousee. Ne ovat palveluja, jotka eivät kuulu kunnan järjestämisvastuuseen. Niistä peritään 20 euroa jokaiselta alkavalta 15 minuutilta. Osalle perustoimenpiteistä hinta lasketaan arvioidun keskimääräisen ajan mukaan, vaikka käynti kestäisi pidempään tai lyhyemmin.",
+  "Sama hinta koskee jatkossa asiakkaita, jotka tulevat kiireettömälle käynnille ympäristökeskuksen toimialueen ulkopuolelta, paitsi jos kyse on viranomaisen vaatimasta vientitodistuksesta.",
+  "Korotuksen syynä on valmistelun mukaan henkilöstökulujen ja muiden kustannusten nousu."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Keski-Uudenmaan ympäristölautakunta 10.11.2026 § 135 (verkkosivu)",
+   "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=C4990B04XE2BDX4CF6X861BXEC15659D2B56-9"
+  },
+  {
+   "nimi": "Keski-Uudenmaan ympäristölautakunta 10.11.2026 § 135 (PDF)",
+   "url": "https://tuusula.oncloudos.com/kokous/C4990B04XE2BDX4CF6X861BXEC15659D2B56-9.PDF"
+  },
+  {
+   "nimi": "Liite: eläinlääkintähuollon maksutaksa (PDF)",
+   "url": "https://tuusula.oncloudos.com/kokous/C4990B04XE2BDX4CF6X861BXEC15659D2B56-9-250582.PDF"
+  }
+ ]
+}
