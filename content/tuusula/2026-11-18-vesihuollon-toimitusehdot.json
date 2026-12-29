@@ -1,0 +1,43 @@
+{
+ "kunta": "tuusula",
+ "pvm": "2026-11-18",
+ "julkaistu": "2026-12-29",
+ "toimielin": "Vesihuoltoliikelaitoksen johtokunta",
+ "pykala": "§ 41",
+ "aiheet": [
+  "ymparisto"
+ ],
+ "otsikko": "Tuusulan Vedelle uudet toimitusehdot: muutoksia laskutukseen ja tonttijohtojen kuluihin",
+ "ingressi": "Tuusulan vesihuoltoliikelaitoksen johtokunta hyväksyi uudet sopimus- ja toimitusehdot. Ne tulevat voimaan 1.4.2027 ja korvaavat vuoden 2003 ehdot.",
+ "merkitys": "Ehdot koskevat Tuusulan Veden asiakkaita. Uudet ehdot toimitetaan asiakkaille vähintään kolme kuukautta ennen kuin ne tulevat voimaan.",
+ "paivamaarat": [
+  {
+   "pvm": "2027-04-01",
+   "mita": "Uudet sopimus- ja toimitusehdot tulevat voimaan."
+  }
+ ],
+ "teksti": [
+  "Johtokunnalle esitetyn vertailun mukaan laskutukseen ja maksujen perintään tulee muun muassa nämä muutokset:\n- Laskun maksuaika on vähintään kaksi viikkoa. Nyt se on vähintään kolme viikkoa.\n- Maksumuistutuksia lähetetään vähintään yksi, nyt vähintään kaksi.\n- Maksamattomien laskujen raja, jonka jälkeen veden tulo voidaan keskeyttää, nousee pienkiinteistöillä 170 eurosta 300 euroon. Veden tulo voidaan keskeyttää myös, jos vanhimman maksamattoman laskun eräpäivästä on vähintään kolme kuukautta.",
+  "Jos vedentulo tai viemäröinti on yhtäjaksoisesti poikki yli 12 tuntia, kotitalous tai muu asumiseen rinnastuva asiakas voi saada hyvityksen. Se on vähintään kaksi prosenttia vuoden perus- ja käyttömaksusta.",
+  "Asiakas vastaa yleensä itse tonttijohtojensa rakentamisesta ja kunnossapidosta. Kustannusten jako muuttuu silloin, kun tonttijohtoja uusitaan tai korjataan laitoksen omien verkostotöiden yhteydessä. Laitos maksaa silloin kulut kokonaan, jos johto on enintään 20 vuotta vanha. Sen jälkeen laitoksen osuus pienenee, ja yli 40 vuotta vanhoissa johdoissa asiakas maksaa kaiken. Vertailun mukaan laitoksen osuus pienenee nykyisissä ehdoissa jo viiden vuoden jälkeen.",
+  "Uusien ehtojen mukaan hulevesien eli sade- ja sulamisvesien viemäröinnistä vastaa Tuusulan kunta. Asiakas seuraa edelleen itse vedenkulutustaan ja mahdollisia vuotoja, vaikka mittari luettaisiin etänä. Johtokunta hyväksyi esityksen."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Vesihuoltoliikelaitoksen johtokunta 18.11.2026 § 41 (verkkosivu)",
+   "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=EB1CF4F3X0D61X47FFX95A7X91ACAD8F80DB-3"
+  },
+  {
+   "nimi": "Vesihuoltoliikelaitoksen johtokunta 18.11.2026 § 41 (PDF)",
+   "url": "https://tuusula.oncloudos.com/kokous/EB1CF4F3X0D61X47FFX95A7X91ACAD8F80DB-3.PDF"
+  },
+  {
+   "nimi": "Liite: vesihuoltolaitoksen yleiset sopimus- ja toimitusehdot 1.4.2027 (PDF)",
+   "url": "https://tuusula.oncloudos.com/kokous/EB1CF4F3X0D61X47FFX95A7X91ACAD8F80DB-3-251462.PDF"
+  },
+  {
+   "nimi": "Liite: ehtojen vertailu johtokunnalle (PDF)",
+   "url": "https://tuusula.oncloudos.com/kokous/EB1CF4F3X0D61X47FFX95A7X91ACAD8F80DB-3-251463.PDF"
+  }
+ ]
+}
