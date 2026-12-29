@@ -1,0 +1,40 @@
+{
+ "kunta": "riihimaki",
+ "pvm": "2026-12-14",
+ "julkaistu": "2026-12-29",
+ "toimielin": "Kaupunginhallitus",
+ "pykala": "328 §",
+ "aiheet": [],
+ "otsikko": "Riihimäellä voi äänestää ennakkoon Atomissa, Merkoksessa ja kirjastossa",
+ "ingressi": "Riihimäen kaupunginhallitus päätti kevään 2027 eduskuntavaalien ennakkoäänestyspaikat. Ennakkoäänestys on 7.–13.4.2027.",
+ "merkitys": "Päätös koskee kaikkia, jotka haluavat äänestää ennakkoon Riihimäellä. Kauppakeskus Atomissa ja kauppakeskus Merkoksessa voi äänestää ennakkoäänestyksen jokaisena päivänä, kirjastossa ei sunnuntaina 11.4.",
+ "paivamaarat": [
+  {
+   "pvm": "2027-04-07",
+   "mita": "Ennakkoäänestys alkaa."
+  },
+  {
+   "pvm": "2027-04-13",
+   "mita": "Ennakkoäänestys päättyy."
+  },
+  {
+   "pvm": "2027-04-18",
+   "mita": "Eduskuntavaalien vaalipäivä."
+  }
+ ],
+ "teksti": [
+  "Kauppakeskus Atomi (Voimalankatu 2) ja kauppakeskus Merkos (Merkoksenkatu 5):\n- 7.–9.4. klo 10–20\n- 10.–11.4. klo 10–18\n- 12.–13.4. klo 10–20",
+  "Riihimäen kaupunginkirjasto (Kauppakatu 16):\n- 7.–9.4. klo 10–18\n- 10.4. klo 10–14\n- 12.–13.4. klo 10–18",
+  "Paikat ovat samat kuin viime vuosien vaaleissa. Varsinainen vaalipäivä on sunnuntai 18.4.2027."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kaupunginhallitus 14.12.2026 328 § (verkkosivu)",
+   "url": "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=7&docid=607878"
+  },
+  {
+   "nimi": "Kaupunginhallitus 14.12.2026 328 § (PDF)",
+   "url": "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=3&docid=607878"
+  }
+ ]
+}
