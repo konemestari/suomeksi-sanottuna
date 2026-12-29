@@ -1,0 +1,39 @@
+{
+ "kunta": "sipoo",
+ "pvm": "2026-11-23",
+ "julkaistu": "2026-12-29",
+ "toimielin": "Kunnanhallitus",
+ "pykala": "§ 323",
+ "aiheet": [
+  "talous"
+ ],
+ "otsikko": "Sipoo alkaa periä maksuja paperikopioista ja työläistä tietopyynnöistä",
+ "ingressi": "Sipoon kunnanhallitus hyväksyi uuden hinnaston asiakirjoille ja tietopyynnöille. Tällä hetkellä kunta ei peri niistä maksua, koska vuonna 2008 hyväksytty hinnasto on todettu vanhentuneeksi.",
+ "merkitys": "Julkisen sähköisen asiakirjan saa pääsääntöisesti maksutta sähköpostilla. Maksu voi tulla muun muassa, jos pyydät paljon paperikopioita tai skannauksia tai tietoa, jonka hakeminen on työlästä ja vie yli puoli tuntia.",
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-01",
+   "mita": "Hinnasto tulee voimaan."
+  }
+ ],
+ "teksti": [
+  "Paperisista ja skannatuista asiakirjoista saa maksutta kymmenen A4-sivua tai viisi A3-sivua. Sen jälkeen A4-sivu maksaa euron ja A3-sivu kaksi euroa. Yhdestä asiakirjasta peritään sivumaksuja enintään 70 euroa. Hinnat ovat arvonlisäverottomia. Julkisuuslain mukaisista tietopyynnöistä arvonlisäveroa ei peritä.",
+  "Työläs tiedonhaku koskee esimerkiksi laajaa aineistoa tai asiakirjaa, jota ei löydy kunnan rekistereistä. Ensimmäinen puoli tuntia on maksuton. Sen jälkeen hinnat ovat:\n- 0,5–2 tuntia: 50 euroa\n- 2–5 tuntia: 75 euroa\n- 5–10 tuntia: 100 euroa\n- tämän jälkeen 25 euroa tunnilta",
+  "Hinta kaksinkertaistuu, jos tieto halutaan viidessä arkipäivässä. Kunta kertoo maksusta ja antaa arvion työajasta etukäteen. Haku aloitetaan vasta, kun pyytäjä on hyväksynyt maksun. Lopullinen maksu määräytyy toteutuneen työajan mukaan.",
+  "Valmistelun mukaan tietopyyntöjen määrä ja niiden kustannukset ovat kasvussa. Kokouksessa hinnastoon lisättiin teknisenä korjauksena perustelu sille, miksi työläät pyynnöt sitovat työaikaa. Päätös oli yksimielinen."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kunnanhallitus 23.11.2026 § 323 (verkkosivu)",
+   "url": "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261178-13"
+  },
+  {
+   "nimi": "Kunnanhallitus 23.11.2026 § 323 (PDF)",
+   "url": "https://sipoofi.oncloudos.com/kokous/20261178-13.PDF"
+  },
+  {
+   "nimi": "Liite: asiakirjojen ja tietojen antamisesta perittävät maksut (PDF)",
+   "url": "https://sipoofi.oncloudos.com/kokous/20261178-13-70006.PDF"
+  }
+ ]
+}
