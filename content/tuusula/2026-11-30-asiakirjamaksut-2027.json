@@ -1,0 +1,40 @@
+{
+ "kunta": "tuusula",
+ "pvm": "2026-11-30",
+ "julkaistu": "2026-12-29",
+ "toimielin": "Kunnanhallitus",
+ "pykala": "§ 463",
+ "aiheet": [
+  "talous"
+ ],
+ "otsikko": "Tuusulan asiakirjamaksut 2027: työläs tiedonhaku maksaa 50 euroa tunnilta",
+ "ingressi": "Tuusulan kunnanhallitus hyväksyi maksut, joita kunta perii asiakirjoista vuonna 2027. Tavallisella haulla löytyvä julkinen sähköinen asiakirja lähetetään sähköpostilla maksutta.",
+ "merkitys": "Maksu voi tulla muun muassa silloin, jos pyydät kunnalta paperikopioita tai tietoa, jonka etsiminen vaatii tavallista enemmän työtä.",
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-01",
+   "mita": "Hyväksytyt maksut tulevat voimaan."
+  }
+ ],
+ "teksti": [
+  "Maksutonta on muun muassa, kun tieto annetaan suullisesti, asiakirjan voi lukea viranomaisen luona tai julkinen sähköinen asiakirja lähetetään sähköpostilla. Ehtona on, että asiakirja löytyy kunnan rekisteristä tavallisella haulla.",
+  "Työläästä tiedonhausta peritään 50 euroa tunnilta. Työtä voi lisätä esimerkiksi se, että pyyntö koskee pitkää ajanjaksoa tai että asiakirjassa on salassa pidettäviä tietoja tai henkilötietoja. Lisäksi jokaisesta sivusta peritään kopiointimaksu. Maksu voi kaksinkertaistua, jos tieto halutaan alle kahdessa päivässä.",
+  "Jos pyydät jäljennöstä omista henkilötiedoistasi uudelleen 12 kuukauden sisällä ilman asiallista perustetta, maksu on 75 euroa.",
+  "Laskuun lisätään 8 euron laskutuslisä, joka sisältää arvonlisäveron. Asiakirja- ja kopiointimaksut on ilmoitettu ilman arvonlisäveroa.",
+  "Kunnanhallituksen päätös oli yksimielinen."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kunnanhallitus 30.11.2026 § 463 (verkkosivu)",
+   "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=F0A7F02AX04CBX4E78XADF1X889B7A674B1A-7"
+  },
+  {
+   "nimi": "Kunnanhallitus 30.11.2026 § 463 (PDF)",
+   "url": "https://tuusula.oncloudos.com/kokous/F0A7F02AX04CBX4E78XADF1X889B7A674B1A-7.PDF"
+  },
+  {
+   "nimi": "Liite: asiakirjoista perittävät maksut 1.1.2027 alkaen (PDF)",
+   "url": "https://tuusula.oncloudos.com/kokous/F0A7F02AX04CBX4E78XADF1X889B7A674B1A-7-252962.PDF"
+  }
+ ]
+}
