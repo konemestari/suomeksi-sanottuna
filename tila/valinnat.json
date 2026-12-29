@@ -16382,5 +16382,77 @@
   "syy": "rutiini",
   "lajiteltu": "2026-12-25",
   "takautuva": true
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261031-1": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-17",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-29"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261031-2": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-17",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "odottaa",
+  "kriteeri": 2,
+  "syy": null,
+  "lajiteltu": "2026-12-29"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261031-3": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-17",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "poydalle",
+  "lajiteltu": "2026-12-29"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261031-4": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-17",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "yksityinen",
+  "lajiteltu": "2026-12-29"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261031-5": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-17",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-29"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261031-6": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-17",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-29"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261031-7": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-17",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-29"
+ },
+ "https://nurmijarvi10.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261031-8": {
+  "kunta": "nurmijarvi",
+  "pvm": "2026-12-17",
+  "toimielin": "Sivistyslautakunta",
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "rutiini",
+  "lajiteltu": "2026-12-29"
  }
 }
