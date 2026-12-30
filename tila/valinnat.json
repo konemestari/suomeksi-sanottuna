@@ -4316,9 +4316,9 @@
   "kunta": "riihimaki",
   "pvm": "2026-12-07",
   "toimielin": "Kaupunginvaltuusto",
-  "tila": "odottaa",
-  "kriteeri": 8,
-  "syy": null,
+  "tila": "ohitettu",
+  "kriteeri": null,
+  "syy": "sisainen",
   "lajiteltu": "2026-12-25",
   "takautuva": true
  },
