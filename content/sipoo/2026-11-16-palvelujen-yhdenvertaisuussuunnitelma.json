@@ -1,0 +1,55 @@
+{
+ "kunta": "sipoo",
+ "pvm": "2026-11-16",
+ "julkaistu": "2026-12-30",
+ "toimielin": "Valtuusto",
+ "pykala": "§ 86",
+ "aiheet": [
+  "vapaa-aika",
+  "koulut"
+ ],
+ "otsikko": "Sipoo suunnittelee häirintäilmoituksen käyttöönottoa kunnan palveluissa",
+ "ingressi": "Sipoon valtuusto hyväksyi suunnitelman, jonka tavoitteena on edistää tasa-arvoa ja yhdenvertaisuutta kaikissa kunnan palveluissa. Päätös oli yksimielinen.",
+ "merkitys": "Suunnitelma koskee kaikkia, jotka käyttävät Sipoon kunnan palveluja. Siinä luetellaan toimia, joita kunnan on tarkoitus tehdä.",
+ "teksti": [
+  "Palveluiden tasa-arvo- ja yhdenvertaisuussuunnitelman toimenpiteitä ovat muun muassa:\n- laaditaan suunnitelma häirintäilmoituksen käyttöönotosta kunnan palveluissa\n- seurataan, miten Nikkilän ja Söderkullan esteettömien kävelyreittien toimenpideohjelma toteutuu\n- laaditaan varhaiskasvatukseen suunnitelma kiusaamisen ehkäisemiseksi\n- koulutetaan henkilöstöä yhdenvertaisuudesta ja syrjinnän ehkäisystä\n- selvitetään, voidaanko kunnan verkkosivuja kehittää niin, että palvelut ovat paremmin saatavilla.",
+  "Kunnanhallitus lisäsi suunnitelmaan Sonja Hällforsin ehdotuksesta tavoitteen kaksikielisyyden vahvistamisesta. Sen mukaan kunta päivittää kielisääntönsä ja arvioi itse, miten kaksikielisyys toteutuu.",
+  "Valmistelussa kysyttiin asukkaiden kokemuksia. Vastauksissa kirjastoja pidettiin vahvuutena. Haasteina mainittiin muun muassa suomen- ja ruotsinkielisten asema, esteettömyyden puutteet, kokemukset syrjinnästä kouluissa ja nuorisopalveluissa sekä palvelujen keskittyminen Nikkilään.",
+  "Suunnitelma on voimassa toistaiseksi, ja sen toteutumista seurataan vuosittain."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Valtuusto 16.11.2026 § 86 (verkkosivu)",
+   "url": "https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261175-8"
+  },
+  {
+   "nimi": "Valtuusto 16.11.2026 § 86 (PDF)",
+   "url": "https://sipoofi.oncloudos.com/kokous/20261175-8.PDF"
+  },
+  {
+   "nimi": "Liite: Sipoon kunnan palveluiden tasa-arvo- ja yhdenvertaisuussuunnitelma (PDF)",
+   "url": "https://sipoofi.oncloudos.com/kokous/20261175-8-69724.PDF"
+  },
+  {
+   "nimi": "Valitusosoitus: Valtuusto 16.11.2026 § 86 (PDF)",
+   "url": "https://sipoofi.oncloudos.com/kokous/20261175-8-0.PDF"
+  },
+  {
+   "nimi": "Valtuuston koko pöytäkirja 16.11.2026 (PDF)",
+   "url": "https://sipoofi.oncloudos.com/kokous/20261175.PDF"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2026-12-31",
+   "mita": "Viimeinen päivä valittaa päätöksestä.",
+   "peruste": "Pöytäkirja on ollut nähtävillä 24.11.2026 alkaen. Kunnan jäsenen katsotaan saaneen päätöksestä tiedon 7 päivän kuluttua siitä, ja valitusaika on 30 päivää.",
+   "laskenta": {
+    "alku": "2026-11-24",
+    "tiedoksi": 7,
+    "paivia": 30,
+    "siirto": true
+   }
+  }
+ ]
+}
