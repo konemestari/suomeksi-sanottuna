@@ -2148,6 +2148,118 @@
    "pvm": "2026-12-17",
    "toimielin": "Sivistyslautakunta",
    "kasitelty": "2026-12-29"
+  },
+  {
+   "kunta": "askola",
+   "id": "2026456",
+   "pvm": "2026-12-14",
+   "toimielin": "Elinympäristölautakunta",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "askola",
+   "id": "2026426",
+   "pvm": "2026-12-10",
+   "toimielin": "Osaaminen ja elämänlaatu -lautakunta",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261763",
+   "pvm": "2026-12-17",
+   "toimielin": "Kasvun ja oppimisen lautakunta",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261919",
+   "pvm": "2026-12-07",
+   "toimielin": "Kaupunginhallituksen konsernijaosto",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261904",
+   "pvm": "2026-12-09",
+   "toimielin": "Kaupunginvaltuusto",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261820",
+   "pvm": "2026-12-08",
+   "toimielin": "Kaupunkikehityslautakunta",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261753",
+   "pvm": "2026-12-17",
+   "toimielin": "Nämnden för sysselsättningsområdet",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261764",
+   "pvm": "2026-12-17",
+   "toimielin": "Nämnden för växande och lärande",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261831",
+   "pvm": "2026-12-08",
+   "toimielin": "Revisionsnämnden",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261905",
+   "pvm": "2026-12-09",
+   "toimielin": "Stadsfullmäktige",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261920",
+   "pvm": "2026-12-07",
+   "toimielin": "Stadsstyrelsens koncernsektion",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261835",
+   "pvm": "2026-12-08",
+   "toimielin": "Stadsutvecklingsnämnden",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261845",
+   "pvm": "2026-12-08",
+   "toimielin": "Svenskspråkiga utbildningssektionen",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261752",
+   "pvm": "2026-12-17",
+   "toimielin": "Työllisyysalueen lautakunta",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261842",
+   "pvm": "2026-12-14",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261843",
+   "pvm": "2026-12-14",
+   "toimielin": "Stadsstyrelsen",
+   "kasitelty": "2026-12-30"
   }
  ],
  "taydennys": {
@@ -2436,6 +2548,69 @@
    "pvm": "2026-12-16",
    "toimielin": "Sivistyslautakunta",
    "kasitelty": "2026-12-22"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261705",
+   "pvm": "2026-12-08",
+   "toimielin": "Elinvoimalautakunta",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261958",
+   "pvm": "2026-12-21",
+   "toimielin": "Kaupunginhallitus",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261710",
+   "pvm": "2026-12-08",
+   "toimielin": "Livskraftsnämnden",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261814",
+   "pvm": "2026-12-15",
+   "toimielin": "Lupa- ja valvontalautakunta",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261786",
+   "pvm": "2026-12-10",
+   "toimielin": "Miljöhälsosektionen",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261959",
+   "pvm": "2026-12-21",
+   "toimielin": "Stadsstyrelsen",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20271972",
+   "pvm": "2027-01-14",
+   "toimielin": "Suomenkielinen koulutusjaosto",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261815",
+   "pvm": "2026-12-15",
+   "toimielin": "Tillstånds- och tillsynsnämnden",
+   "kasitelty": "2026-12-30"
+  },
+  {
+   "kunta": "porvoo",
+   "id": "20261768",
+   "pvm": "2026-12-10",
+   "toimielin": "Ympäristöterveysjaosto",
+   "kasitelty": "2026-12-30"
   }
  ],
  "vhp": {
