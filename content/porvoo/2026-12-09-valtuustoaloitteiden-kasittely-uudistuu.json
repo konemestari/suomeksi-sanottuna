@@ -1,0 +1,53 @@
+{
+ "kunta": "porvoo",
+ "pvm": "2026-12-09",
+ "julkaistu": "2026-12-30",
+ "toimielin": "Kaupunginvaltuusto",
+ "pykala": "§ 89",
+ "aiheet": [
+  "talous"
+ ],
+ "otsikko": "Porvoossa valtuusto käsittelee aloitteen, jos sillä on 10 allekirjoittajaa",
+ "ingressi": "Porvoo uudistaa valtuustoaloitteiden käsittelyn 1.1.2027. Aloite tulee valtuuston ratkaistavaksi, jos vähintään kymmenen valtuutettua on allekirjoittanut sen. Muut käsittelee kaupunginhallitus.",
+ "merkitys": "Muutos koskee valtuutettujen aloitteita, ei kuntalaisaloitteita. Valtuusto keskustelee aloitteesta jo silloin, kun se esitellään kokouksessa. Muutos koskee aloitteita, jotka jätetään 1.1.2027 alkaen.",
+ "teksti": [
+  "Aloitteen tekijä saa kolmen minuutin puheenvuoron, ja sen jälkeen aloitteesta käydään lähetekeskustelu minuutin puheenvuoroin. Tähän asti vain aloitteen tekijä on voinut esitellä aloitetta.",
+  "Valtuutetuilla on lähetekeskustelun jälkeen kaksi viikkoa aikaa allekirjoittaa aloite. Aloite on käsiteltävä kuuden kuukauden kuluessa. Kaupunginhallitus voi pidentää aikaa perustellusta syystä.",
+  "Jos aloite edellyttää talousarvion muuttamista, se on tehtävä maaliskuun loppuun mennessä. Myös varavaltuutettu voi tehdä aloitteen, kun hän osallistuu kokoukseen. Valtuusto lisäsi yksimielisesti, että varavaltuutettu voi silloin myös allekirjoittaa kokouksessa esiteltävän aloitteen.",
+  "**Äänestykset:** Outi Lankia esitti rajaksi viittä allekirjoitusta, ja Mies Blomqvist esitti, että valtuusto käsittelisi kaikki aloitteet. Lankian esitys voitti Blomqvistin esityksen äänin 29–2, ja 20 äänesti tyhjää. Sen jälkeen valtuusto hylkäsi Lankian esityksen äänin 35–16, joten raja on kymmenen.",
+  "Blomqvist esitti myös, että valtuutettujen kysymykset ja kaupunginjohtajan vastaukset kirjattaisiin pöytäkirjaan. Esitys hylättiin äänin 41–10. Kysymys liitetään pöytäkirjaan, mutta vastaus annetaan suullisesti.",
+  "Samalla hallintosääntöön tehtiin muita muutoksia. Suuri osa niistä johtuu siitä, että ateria- ja puhtauspalvelujen liikelaitos lakkaa ja toiminta siirtyy kaupungin toimitilajohdon alaisuuteen."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kaupunginvaltuusto 9.12.2026 § 89 (verkkosivu)",
+   "url": "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261904-8"
+  },
+  {
+   "nimi": "Kaupunginvaltuusto 9.12.2026 § 89 (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261904-8.PDF"
+  },
+  {
+   "nimi": "Liite: Hallintosäännön muutokset (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261904-8-123111.PDF"
+  },
+  {
+   "nimi": "Liite: Äänestystulosraportti 1/3 (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261904-8-124861.PDF"
+  },
+  {
+   "nimi": "Liite: Äänestystulosraportti 2/3 (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261904-8-124862.PDF"
+  },
+  {
+   "nimi": "Liite: Äänestystulosraportti 3/3 (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261904-8-124863.PDF"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-01",
+   "mita": "Uusi tapa käsitellä valtuustoaloitteita tulee voimaan."
+  }
+ ]
+}

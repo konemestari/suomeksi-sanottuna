@@ -1,0 +1,40 @@
+{
+ "kunta": "porvoo",
+ "pvm": "2026-12-08",
+ "julkaistu": "2026-12-30",
+ "toimielin": "Kaupunkikehityslautakunta",
+ "pykala": "§ 214",
+ "aiheet": [
+  "vapaa-aika"
+ ],
+ "otsikko": "Venepaikan vuokraajalta voidaan vaatia asiantuntijan selvitys veneen kunnosta",
+ "ingressi": "Porvoon kaupungin venepaikkojen vuokrausehdot muuttuvat 1.1.2027. Jos veneen turvallisuudesta tai käyttökunnosta on perusteltu epäily, kaupunki voi vaatia siitä asiantuntijan selvityksen.",
+ "merkitys": "Ehdot koskevat kaikkia, jotka vuokraavat kaupungilta laituripaikan tai talvisäilytyspaikan. Kaupungin saamien tarjousten mukaan suppea tarkastus maksaa noin 240–300 euroa.",
+ "teksti": [
+  "Vuokraajan on tähänkin asti pitänyt pystyä kaupungin vaatiessa todistamaan, että vene on merikelpoinen ja hyväkuntoinen. Uusien ehtojen mukaan kaupungille on toimitettava asiantuntijan selvitys tai tarkastusasiakirja, jos veneen kunnosta tai turvallisuudesta syntyy perusteltu epäily. Valmistelun mukaan ehdoista on puuttunut menettely tällaisiin tilanteisiin.",
+  "Valmistelun mukaan huonokuntoinen tai pitkään käyttämätön vene voi uppoamalla aiheuttaa turvallisuus- ja ympäristöriskin. Tarkastuksen voi tehdä esimerkiksi venekerhon katsastaja tai riippumaton venetarkastaja.",
+  "Ehtoihin tuli muitakin muutoksia. Joustimet kiinnitysköysissä ovat pakolliset kaikilla kylkikiinnityspaikoilla, ja peräpoijupaikalla vene on kiinnitettävä kahdella köydellä laituriin ja kahdella poijuun. Jos vuokraaja hankkii uuden veneen, joka ei kokonsa vuoksi sovi nykyiselle paikalle, hakemus uudesta paikasta käsitellään uutena varauksena.",
+  "Ennallaan säilyvät esimerkiksi sääntö, jonka mukaan paikkoja vuokrataan vain käyttökuntoisille veneille, ja vaatimus yli 20 tonnia painavan veneen runkokatsastustodistuksesta.",
+  "Myöskään hakuajat eivät muuttuneet: kunkin vuoden laituripaikkoja voi hakea aikaisintaan 1.1. ja talvisäilytyspaikkoja 1.5. Viikoilla 1–12 tulleet laituripaikkahakemukset käsitellään viikolla 12 saapumisjärjestyksessä."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kaupunkikehityslautakunta 8.12.2026 § 214 (verkkosivu)",
+   "url": "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261820-18"
+  },
+  {
+   "nimi": "Kaupunkikehityslautakunta 8.12.2026 § 214 (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261820-18.PDF"
+  },
+  {
+   "nimi": "Liite: Venepaikkojen vuokrasopimusehdot 1.1.2027 alkaen (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261820-18-123123.PDF"
+  }
+ ],
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-01",
+   "mita": "Uudet vuokrausehdot tulevat voimaan, ja vuoden 2027 laituripaikkojen haku alkaa."
+  }
+ ]
+}
