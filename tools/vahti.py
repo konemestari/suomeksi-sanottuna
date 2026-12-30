@@ -17,7 +17,7 @@ Jokaiselle pöytäkirjan pykälälle vahti merkitsee:
 - rutiini: otsikko on rutiinilistalla (TYYLIOPAS kohta 2) -> ohitetaan, kirjataan silti
 - liput: päätösosassa "äänest", "palautet", "pöydälle" tai "eriävä" (merkki erimielisyydestä)
 - seurattu: asia on kunnan Tulossa päätettäväksi -listalla (seuranta, TOIMITUS.md)
-Jos kunnan haku epäonnistuu, se kerrotaan virheenä. Tyhjää tulosta ei tulkita "ei uusia".
+Jos kunnan haku epäonnistuu tai sen kokouslista on kokonaan tyhjä, se kerrotaan virheenä. Tyhjää tulosta ei tulkita "ei uusia".
 EI SAATAVILLA: kunta ei julkaise viranhaltijapäätösten luetteloa (ei hakuvirhe, mutta ei myöskään "ei uusia").
 KIRJAAMATTA: käsitellyksi merkityssä kokouksessa on pykäliä, joita ei ole tila/valinnat.json-tiedostossa.
 Päivittäin tarkistetaan 3 viime päivän aikana käsitellyt kokoukset, --vhp-ajossa 8 viime päivän aikana käsitellyt.
@@ -94,7 +94,8 @@ def _dyn(host, polku):
 
 
 def dynasty_kokoukset(host):
-    t = _dyn(host, "page=meeting_frames")
+    # Osassa kunnista linkin tekstin edessä on kuvake (<img>), joka estäisi linkin tunnistamisen.
+    t = re.sub(r"(?is)<img\b[^>]*>", "", _dyn(host, "page=meeting_frames"))
     tulos, toimielin = [], ""
     for rivi in re.split(r"(?i)<tr\b", t):
         m = re.search(r"page=meetings&id=\d+'>([^<]+)</a>", rivi)
@@ -171,9 +172,12 @@ def hae_kunta(kunta, kasitellyt, vhp_mukaan):
     epj_tehty = {k["id"] for k in kasitellyt.get("esityslistat", []) if k["kunta"] == slug}
     kokoukset = []  # {"id","toimielin","pvm","tyyppi","pykalat":[...]}
     alku = TANAAN - datetime.timedelta(days=30)
+    listalla = 0  # kunnan kokouslistan koko ennen käsiteltyjen karsimista
 
     if jar == "dynasty":
-        for k in dynasty_kokoukset(host):
+        lista = dynasty_kokoukset(host)
+        listalla = len(lista)
+        for k in lista:
             if (k["tyyppi"] == "pk" and k["id"] in pk_tehty) or (k["tyyppi"] == "epj" and k["id"] in epj_tehty):
                 continue
             if k["pvm"] and k["pvm"] < alku.isoformat():
@@ -184,7 +188,9 @@ def hae_kunta(kunta, kasitellyt, vhp_mukaan):
         a, b = alku.strftime("%d.%m.%Y"), TANAAN.strftime("%d.%m.%Y")
         for tyyppi in ("pk", "epj"):
             tehty = pk_tehty if tyyppi == "pk" else epj_tehty
-            for k in hae_ktweb.kokoukset(host, "", a, b, tyyppi=tyyppi):
+            lista = hae_ktweb.kokoukset(host, "", a, b, tyyppi=tyyppi)
+            listalla += len(lista)
+            for k in lista:
                 if k["bid"] in tehty:
                     continue
                 p = hae_ktweb.pykalat(host, k["bid"], tyyppi)
@@ -192,7 +198,9 @@ def hae_kunta(kunta, kasitellyt, vhp_mukaan):
                                   "pvm": pvm_iso(k["aika"]) or pvm_iso(k["kokous"]), "tyyppi": tyyppi,
                                   "pykalat": [{"nro": r["pykala"], "otsikko": r["otsikko"], "url": r["url"]} for r in p["pykalat"]]})
     elif jar == "cloudnc":
-        for k in hae_cloudnc.uudet(host):
+        lista = hae_cloudnc.uudet(host)
+        listalla = len(lista)
+        for k in lista:
             kid = k["url"].split("/fi-FI/Toimielimet/", 1)[1]
             tyyppi = "pk" if k["tyyppi"] == "pöytäkirja" else "epj"
             if (tyyppi == "pk" and kid in pk_tehty) or (tyyppi == "epj" and kid in epj_tehty):
@@ -203,7 +211,9 @@ def hae_kunta(kunta, kasitellyt, vhp_mukaan):
                               "pvm": pvm_iso(k["nimi"]), "tyyppi": tyyppi,
                               "pykalat": [{"nro": "", "otsikko": r["otsikko"], "url": r["url"]} for r in p["pykalat"]]})
     elif jar == "docuware":
-        for k in hae_docuware.kokoukset(kunta["lahde"]):
+        lista = hae_docuware.kokoukset(kunta["lahde"])
+        listalla = len(lista)
+        for k in lista:
             if k["pvm"] and k["pvm"] < alku.isoformat():
                 continue
             if k["id"] in pk_tehty:
@@ -252,7 +262,7 @@ def hae_kunta(kunta, kasitellyt, vhp_mukaan):
             lista = [{"id": r["url"].split("/content/", 1)[1], "pvm": pvm_iso(r["pvm"]), "otsikko": r["otsikko"],
                       "viranhaltija": r["viranhaltija"], "url": r["url"]} for r in hae_cloudnc.viranhaltijapaatokset(host)]
         vhp = [v for v in lista if v["id"] not in nahty and (not v["pvm"] or v["pvm"] >= raja)]
-    return kokoukset, vhp, huom
+    return kokoukset, vhp, huom, listalla
 
 
 def kirjaamatta(kunta, kasitellyt, valinnat, kaikki):
@@ -305,7 +315,9 @@ def main():
     valinnat = lue("tila/valinnat.json", {})
     for k in kunnat:
         try:
-            kok, vhp, huom = hae_kunta(k, kasitellyt, vhp_mukaan)
+            kok, vhp, huom, listalla = hae_kunta(k, kasitellyt, vhp_mukaan)
+            if not listalla:
+                jono["virheet"].append(f"{k['slug']}: kokouslista on tyhjä. Sivun rakenne on voinut muuttua, tarkista lista käsin.")
             if huom:
                 jono["ei_saatavilla"].append(f"{k['slug']}: {huom}")
             merkitse_seuranta(k["slug"], kok)
