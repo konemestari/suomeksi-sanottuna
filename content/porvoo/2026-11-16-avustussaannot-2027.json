@@ -1,0 +1,39 @@
+{
+ "kunta": "porvoo",
+ "pvm": "2026-11-16",
+ "julkaistu": "2026-12-30",
+ "toimielin": "Kaupunginhallitus",
+ "pykala": "§ 271",
+ "aiheet": [
+  "talous",
+  "vapaa-aika"
+ ],
+ "otsikko": "Porvoon avustukset muuttuvat: kesätyöseteli mukaan, liikunnan ohjausavustus poistuu",
+ "ingressi": "Porvoon kaupunki uudisti yhdistysten ja muiden toimijoiden avustussäännöt 1.1.2027 alkaen. Nuorten kesätyöseteli on uusi avustuslaji, ja liikunnan ohjausavustus jää pois.",
+ "merkitys": "Muutokset koskevat yhdistyksiä, ryhmiä, yrityksiä ja muita, jotka hakevat kaupungin avustuksia. Valtaosaa avustuksista haetaan vuosittain maaliskuussa kaupungin verkkosivuilla.",
+ "paivamaarat": [
+  {
+   "pvm": "2027-01-01",
+   "mita": "Uudet avustussäännöt tulevat voimaan."
+  }
+ ],
+ "teksti": [
+  "Tärkeimpiä muutoksia ovat:",
+  "- **Liikunta:** ohjausavustusta sai alle 18-vuotiaiden liikuntaryhmien ohjaukseen. Se poistuu, mutta yleisavustus ja vuokra-avustus säilyvät.\n- **Nuoriso:** yleis-, palkkaus- ja projektiavustus yhdistetään yhdeksi nuorisotoiminnan avustukseksi.\n- **Kesätyöseteli:** avustusta voi saada yritys, yhteisö tai järjestö, joka palkkaa porvoolaisen nuoren. Nuoren pitää täyttää samana vuonna 16–18 vuotta.\n- **Kulttuuri:** projektiavustusta myönnetään ensisijaisesti yhdistyksille ja ryhmille ja toissijaisesti yksityishenkilöille.\n- **Hakemus:** yhdistysten, järjestöjen ja yhteisöjen pitää liittää hakemukseen myös toimintasuunnitelma. Vaatimus ei koske yksityisteiden avustuksia.",
+  "Avustuksia myönnettäessä otetaan huomioon myös se, miten toiminta lisää osallisuutta. Aamu- ja iltapäivätoiminnan avustuksiin ei tullut muutoksia. Sääntöihin kirjattiin lisäksi yksityisteiden avustuksia koskevat muutokset, jotka ovat jo voimassa."
+ ],
+ "lahteet": [
+  {
+   "nimi": "Kaupunginhallitus 16.11.2026 § 271 (verkkosivu)",
+   "url": "https://porvoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&id=20261836-6"
+  },
+  {
+   "nimi": "Kaupunginhallitus 16.11.2026 § 271 (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261836-6.PDF"
+  },
+  {
+   "nimi": "Liite: Porvoon kaupungin avustussäännöt 1.1.2027 alkaen (PDF)",
+   "url": "https://porvoofi.oncloudos.com/kokous/20261836-6-121049.PDF"
+  }
+ ]
+}
