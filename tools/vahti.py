@@ -85,6 +85,34 @@ def liput(teksti):
     return [k for k, r in LIPUT.items() if re.search(r, t)]
 
 
+# Porvoo julkaisee useimmat kokoukset myös ruotsiksi omina asiakirjoinaan. Ruotsinkielinen versio ohitetaan
+# vain, kun saman päivän suomenkielinen kokous löytyy. Svenskspråkiga utbildningssektionen ei ole listalla,
+# koska sen pöytäkirjoja ei julkaista suomeksi. Tuntematon toimielin tulee aina jonoon.
+RINNAKKAISET = {"porvoo": {
+    "Stadsfullmäktige": "Kaupunginvaltuusto",
+    "Stadsstyrelsen": "Kaupunginhallitus",
+    "Stadsstyrelsens koncernsektion": "Kaupunginhallituksen konsernijaosto",
+    "Stadsutvecklingsnämnden": "Kaupunkikehityslautakunta",
+    "Livskraftsnämnden": "Elinvoimalautakunta",
+    "Nämnden för växande och lärande": "Kasvun ja oppimisen lautakunta",
+    "Nämnden för sysselsättningsområdet": "Työllisyysalueen lautakunta",
+    "Tillstånds- och tillsynsnämnden": "Lupa- ja valvontalautakunta",
+    "Miljöhälsosektionen": "Ympäristöterveysjaosto",
+    "Revisionsnämnden": "Tarkastuslautakunta",
+    "Affärsverket Borgå vattens direktion": "Liikelaitos Porvoon veden johtokunta",
+    "Affärsverket Borgå kost- och städtjänsters direktion": "Liikelaitos Porvoon ateria- ja puhtauspalveluiden johtokunta",
+}}
+
+
+def ilman_rinnakkaisia(slug, lista, kasitellyt):
+    """Poistaa ruotsinkieliset versiot kokouksista, joiden suomenkielinen versio on listalla tai jo käsitelty."""
+    parit = RINNAKKAISET.get(slug, {})
+    suomeksi = {(k["pvm"], k["toimielin"]) for k in lista}
+    suomeksi |= {(k["pvm"], k["toimielin"]) for osa in ("kokoukset", "esityslistat")
+                 for k in kasitellyt.get(osa, []) if k["kunta"] == slug}
+    return [k for k in lista if not (k["pvm"] and (k["pvm"], parit.get(k["toimielin"])) in suomeksi)]
+
+
 # ---------- Dynasty ----------
 def _dyn(host, polku):
     t, ty = hae(f"https://{host}/cgi/DREQUEST.PHP?{polku}")
@@ -177,7 +205,7 @@ def hae_kunta(kunta, kasitellyt, vhp_mukaan):
     if jar == "dynasty":
         lista = dynasty_kokoukset(host)
         listalla = len(lista)
-        for k in lista:
+        for k in ilman_rinnakkaisia(slug, lista, kasitellyt):
             if (k["tyyppi"] == "pk" and k["id"] in pk_tehty) or (k["tyyppi"] == "epj" and k["id"] in epj_tehty):
                 continue
             if k["pvm"] and k["pvm"] < alku.isoformat():
