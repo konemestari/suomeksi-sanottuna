@@ -18038,5 +18038,23 @@
   "kriteeri": null,
   "syy": "muu",
   "lajiteltu": "2026-12-30"
+ },
+ "https://tuusula.oncloudos.com/vhp/04D596AEXBB54X40F2X92C0X9163E71BE0F7.PDF": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-29",
+  "toimielin": "Viranhaltija",
+  "tila": "julkaistu",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2027-01-01"
+ },
+ "https://tuusula.oncloudos.com/vhp/31F93379XAD4CX4F95X9EDEX77BD42266A2E.PDF": {
+  "kunta": "tuusula",
+  "pvm": "2026-12-29",
+  "toimielin": "Viranhaltija",
+  "tila": "julkaistu",
+  "kriteeri": 4,
+  "syy": null,
+  "lajiteltu": "2027-01-01"
  }
 }
